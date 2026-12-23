@@ -52,7 +52,7 @@ It passes when all three of these are true:
 2. The scores fit what the leads wrote down. Two interviewers can agree and both be wrong.
 3. Watching showed them something about how people direct or check an assistant that the first conversation had missed.
 
-Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot, the only round with an assistant in it. For your next few openings, add one short exercise with an assistant, and tell every candidate beforehand that it won't count for or against them. Write down what you'd count as worth seeing. Decide from the rounds you already have, and open the exercise scores afterward. When the policy next comes up for renewal, read them together. If the exercise showed you what you were looking for and the other rounds didn't, lift the ban.
+Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot, the only round with an assistant in it. For your next few openings, add one short exercise with an assistant, scored separately by two interviewers, and tell every candidate beforehand that it won't count for or against them. Write down what you'd count as worth seeing. Decide from the rounds you already have, and open the exercise scores afterward. When the policy next comes up for renewal, read them together. If the two interviewers agreed, and they saw what you were looking for where the other rounds didn't, lift the ban.
 
 I expect a great deal about this work to change by the end of 2027, and I expect this ban to be part of it. I'll be glad to delete it.
 

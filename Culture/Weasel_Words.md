@@ -43,7 +43,7 @@ This guide will help you spot the anti-patterns, but remember: fixing the words 
 
 ## What are Weasel Words?
 
-A [weasel word](https://en.wikipedia.org/wiki/Weasel_word) is defined as “a word and phrase aimed at creating an impression that something specific and meaningful has been said when in fact only a vague, ambiguous, or irrelevant claim has been communicated.” These words suck the meaning out of a sentence, leaving the reader to guess at the intended message, and the term dates back to at least Ovid’s [_Metamorphoses_](https://en.wikipedia.org/wiki/Metamorphoses).
+A [weasel word](https://en.wikipedia.org/wiki/Weasel_word) is defined as “a word and phrase aimed at creating an impression that something specific and meaningful has been said when in fact only a vague, ambiguous, or irrelevant claim has been communicated.” These words suck the meaning out of a sentence, leaving the reader to guess at the intended message, and the term first appeared in print in 1900, though the story behind it is sometimes traced to Ovid’s [_Metamorphoses_](https://en.wikipedia.org/wiki/Metamorphoses).
 
 When you catch yourself using weasel words, treat that as a signal: either you lack the data, or you are avoiding a precise claim.
 

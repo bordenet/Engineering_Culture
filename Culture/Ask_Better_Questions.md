@@ -52,7 +52,7 @@ Keep the set, because you'll want it again. In [an October 2026 study](https://a
 
 By now the engineer has real options. Leave the limit at three and add backoff. Go to five, but cap total retries so a slow API doesn't get buried. Leave the client alone and find out why the API is slow. An agent can lay out the trade-offs. Unless somebody has told it, it won't know that the biggest traffic day of the year is next week, or that the API team is halfway through a migration.
 
-The engineer knows both, so the engineer decides, and writes the decision down in a form the team can [reopen later](./Disagree_and_Commit.md). Save this for changes that behave differently under stress or are [hard to undo](./Bias_for_Action.md).
+The engineer knows both, so the engineer decides, and writes the decision down in a form the team can [reopen later](./Disagree_and_Commit.md). Save the write-up for changes that behave differently under stress or are [hard to undo](./Bias_for_Action.md).
 
 Then, when somebody in an incident review asks about the retry limit, the answer is "That was my call, and here's why." Agents may have done the digging, the arguing, and most of the typing. Nobody has to wonder who owns it. That's the person I try to hire, and it's the reason behind [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md).
 

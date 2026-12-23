@@ -40,7 +40,7 @@ Faster coding can make the total worse. If everyone produces changes several tim
 
 Fill in the table for the last feature you shipped. It takes about an hour, and nobody can give you a reliable figure for your team from outside.
 
-The researchers are finding it hard, too. METR, a research group, [watched 16 experienced open-source developers](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) in early 2025 and found that AI made them 19% *slower*. In February 2026 it [said](https://metr.org/blog/2026-02-24-uplift-update/) that AI was probably speeding developers up more by then, but that its new data was only very weak evidence of how much. One reason was that so many of them declined to work without AI.
+The researchers are finding it hard, too. METR, a research group, [watched 16 experienced open-source developers](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) in early 2025 and found that their tasks took 19% *longer* with AI. In February 2026 it [said](https://metr.org/blog/2026-02-24-uplift-update/) that AI was probably speeding developers up more by then, but that its new data was only very weak evidence of how much. One reason was that so many of them declined to work without AI.
 
 ---
 

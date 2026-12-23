@@ -24,7 +24,7 @@ Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis),
 ## AI Engineering
 * [What AI-First Engineering Looks Like](AIEngineering/What_AI-First_Engineering_Looks_Like.md) - *The mindset shift behind effective AI-native teams, and the anti-patterns that stall adoption*
 * [Building an AI-First Engineering Culture](AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *A practitioner's guide from assessment through scaling, with real examples and lessons from doing it wrong first*
-* [The Evolution of AI-First Thinking](AIEngineering/The_Evolution_of_AI-First_Thinking.md) - *What 2026 data shows about AI coding assistants: updating assumptions based on evidence*
+* [The Evolution of AI-First Thinking](AIEngineering/The_Evolution_of_AI-First_Thinking.md) - *What the data shows about AI coding assistants: updating assumptions based on evidence*
 
 ## Culture
 

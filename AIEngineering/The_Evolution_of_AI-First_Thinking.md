@@ -25,7 +25,7 @@ Here's what many of us assumed:
 
 These assumptions weren't unreasonable. They were based on the state of the tools at the time.
 
-## What the 2026 Data Shows
+## What the Data Shows
 
 The evidence now tells a more nuanced story:
 
@@ -33,7 +33,7 @@ Recent studies point in the same direction: AI improves throughput on well-scope
 
 | Finding | Source |
 |---------|--------|
-| **~26% more completed tasks** on average with AI coding assistants, with smaller gains for senior developers | [IT Revolution](https://itrevolution.com/articles/new-research-reveals-ai-coding-assistants-boost-developer-productivity-by-26-what-it-leaders-need-to-know/) |
+| **~26% more completed tasks** on average with AI coding assistants, with smaller gains for senior developers (2024) | [IT Revolution](https://itrevolution.com/articles/new-research-reveals-ai-coding-assistants-boost-developer-productivity-by-26-what-it-leaders-need-to-know/) |
 | **More than two-thirds** of survey respondents say their organizations use AI in more than one business function | [McKinsey, The State of AI 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025) |
 
 The [International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers) documents the rapid capability trajectory. [Claude Opus 4.6](https://www.anthropic.com/news/claude-opus-4-6) demonstrates what's now possible with extended thinking and improved reasoning.

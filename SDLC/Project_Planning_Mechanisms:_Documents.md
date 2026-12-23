@@ -65,7 +65,7 @@ The Press Release + Frequently Asked Questions (PR-FAQ) format forces you to thi
 
 The press release should read like something customers would actually want to share. If you're straining to make it exciting, you might be building the wrong thing.
 
-The FAQ section addresses internal concerns (feasibility, risks, dependencies), not customer questions. Common mistakes include:
+The FAQ section answers the questions customers would ask, and the internal ones about feasibility, risks, and dependencies. Common mistakes include:
 - Using FAQ as a requirements dump
 - Writing implementation details
 - Creating wish lists without constraints

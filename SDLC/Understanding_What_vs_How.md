@@ -22,7 +22,7 @@ The second is a "how." It may even be the right one. You can't tell, because not
 
 The same swap happens all over engineering. "Migrate to microservices" is a "how." The "what" behind it might be to let product teams ship without coordinating database changes, and there's more than one way to get that.
 
-A good "what" has a starting point, a target with a reason behind it, and a date. It also needs a second measure, because the first can be met badly. Tickets fall when the help link is hard to find. The five-minute measure catches that, as long as you time everyone from their first failed login to their next good one, and not only the people who wrote in.
+A good "what" has a starting point, a target with a reason behind it, and a date. It also needs a second measure, because the first can be met badly. Tickets fall when the help link is hard to find. The five-minute measure catches that, as long as you start the clock at the first failed login and count people who never get back in as misses, whether or not they wrote to you.
 
 ## A Prototype Is a Question
 

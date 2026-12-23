@@ -23,7 +23,7 @@ What AI-First means and what it's not. Covers the anti-patterns that kill AI ado
 How to build AI-First culture in your organization, from assessment through scaling. Covers the first four weeks of adoption, when fast, disposable internal tooling is a rational choice, mechanisms for scaling beyond individual experiments, and the math that's changed about tools vs. headcount. Includes real examples from my own tooling, including a [document generation framework](https://github.com/bordenet/genesis) I built to test AI-assisted development patterns. For the full backstory on that experiment (1,600+ commits, 9 repos, what worked and what didn't), see [the background doc](https://github.com/bordenet/genesis/blob/main/BACKGROUND.md).
 
 ### [The Evolution of AI-First Thinking](./The_Evolution_of_AI-First_Thinking.md)
-*What the 2026 data shows and how the approach must change*
+*What the data shows and how the approach must change*
 
 AI coding assistants have changed. This post examines recent productivity research, velocity trade-offs, and adoption patterns and what it means for how we work. Covers lessons from a [personal experiment in deterministic AI-assisted development](https://github.com/bordenet/genesis/blob/main/BACKGROUND.md) (1,600+ commits, 9 repos, conformity tooling pushed to its limits) and the principles that actually work: architecture-first design, automated verification at every layer, tooling that earns its keep, and human-AI feedback loops that compound over time.
 

@@ -10,7 +10,7 @@ Ask every candidate the same five questions, and allow about an hour. Real work 
 
 Interviewers score alone. Where they differ, they go back to what the candidate said, and the hiring manager settles what's left. The scores mean this:
 
-- **Strong:** a decision the candidate made, the reason for it, and how they checked it.
+- **Strong:** a decision the candidate made, the reason for it, and how they checked it. A test counts as a check, and so does a review by somebody who knows the area. A good argument on its own doesn't.
 - **Mixed:** one of those three is still missing.
 - **Weak:** two or more are missing. Opinions about AI land here, and so does a result with no story behind it.
 
@@ -34,13 +34,13 @@ A [major re-analysis of hiring research](https://www.siop.org/tip-article/is-cog
 
 **Ask:** "When did it give you an answer that looked right and wasn't? How did you find out?"
 
-**Strong:** "Some of the new tests passed because they'd stopped checking anything. I found out by breaking the code on purpose to see which tests failed. We do that for every batch now."
+**Strong:** "Some of the new tests passed because they'd stopped checking anything. A green run couldn't show me which ones, so I broke the code on purpose to see which tests failed. We do that for every batch now."
 
 **Weak:** "It makes mistakes all the time, so you have to be careful."
 
-**Follow up:** "What did you see first?" Then hand every candidate the same short piece of agent output with one mistake in it, one you haven't published, and ask what they'd check. Listen for what they'd try, why, and what result would prove them wrong: "I'd run it on an empty file, because it never says what happens with no rows. If I get a zero, I'm wrong about that."
+**Follow up:** "What did you see first?" Then hand every candidate the same short piece of agent output with one mistake in it, one you haven't published, and ask what they'd check. A rehearsed story won't help with that, so the exercise sets the score, even when nerves spoil the story. Somebody with no story at all gets a Weak.
 
-A rehearsed story won't help with that, so the exercise sets the score, even when nerves spoil the story. Somebody with no story at all gets a Weak.
+Score the check, and not whether they find the mistake you planted. A Strong picks something in this output that could matter, says why, and says what result would settle it: "I'd run it on an empty file, because it never says what happens with no rows. If I get a zero, I'm wrong about that." A check that would fit any output is a Mixed, and so is pointing at the mistake with no way to prove it. Taking the output as it stands is a Weak.
 
 ## 3. Something you learned
 
@@ -56,7 +56,7 @@ A rehearsed story won't help with that, so the exercise sets the score, even whe
 
 **Ask:** "Who else works differently because of something you figured out? If you've worked alone, what have you written that a new teammate could start from?"
 
-**Strong:** "Our tester. I gave her my steps for the migration and watched her run a batch without helping. She got stuck on the rollback, so I rewrote that part. She runs them all now."
+**Strong:** "Our tester. I gave her my steps for the migration and watched her run a batch without helping, because I wanted to know what I'd left out. She got stuck on the rollback, so I rewrote that part. She runs them all now."
 
 **Weak:** "I posted my setup in the team channel."
 
