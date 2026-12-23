@@ -1,8 +1,10 @@
 # What Should We Estimate When Code Is Cheap?
 
-*One feature, nine working days, and half a day of coding*
+*Why faster coding barely moves the delivery date, and what does*
 
-A logistics customer wants to export its delivery records to a spreadsheet, and only certain people should be able to do it. The numbers below are invented, but I doubt they'll shock you.
+Story points mostly measure how hard something is to build. Customers wait for everything else as well: the decisions, the reviews, the approvals, and the rollout. As agents shorten the building, those other steps become most of the wait.
+
+Take an export feature that needs a security decision. The numbers are invented to show the arithmetic.
 
 | Step | Working days |
 |:--|--:|
@@ -14,47 +16,34 @@ A logistics customer wants to export its delivery records to a spreadsheet, and 
 | Roll out in stages | 2 |
 | **Total** | **9** |
 
-By hand, the coding would have taken three days and the total would have been eleven and a half. The code arrived six times faster. The feature arrived about 22% sooner.
+If the coding took three days by hand, the total was eleven and a half. The code arrives six times faster and the feature arrives about 22% sooner. Doubling the coding speed again would save another quarter of a day. Halving the review and the wait for it would save a day and a quarter. Asking security on day one, while the customer is still choosing columns, could save two.
 
-During planning, the team spent ten minutes debating whether this was a three or a five. They were estimating row two.
+A planning meeting that debates whether this is a three or a five is estimating the second row.
 
-## Forecasting row seven
+## Forecast from finished work
 
-Whoever asked "when will it be ready?" was asking about the total. The most reliable way I know to answer is to look up how long similar work has taken, from the day somebody started to the day a customer could use it.
+When someone asks when it will be ready, answer from history. Take the last twenty comparable items and measure each one from the day somebody started to the day a customer could use it. If 17 of the 20 took eleven days or fewer, you can say, "We finish work like this within eleven days about 85% of the time." The review queue is already in there, along with the week that security was away.
 
-Take the last twenty comparable items and sort them. Suppose half were done within six working days, and 17 of the 20 within eleven. You can now say, "We finish work like this within eleven days about 85% of the time." The review queue is in there, along with the week that security was at a conference. Nobody had to guess, and nobody had to convert points into anything.
+Twenty items make a rough guide. If something has changed since then, ask which rows it changed. For a team that adopted agents in September, July's coding times are history. July's security queue may still be the best evidence you have.
 
-Twenty items make a rough guide, and only if they're recent. A team that adopted agents in September shouldn't be forecasting from July. Neither should one that switched to a much better model last month.
+## Keep the argument that estimating used to start
 
-## What the estimate was really for
+Pointing sessions do one thing well. Somebody says two, somebody else says eight, and the eight knows something. Ask for that directly:
 
-I'd miss one thing about pointing sessions: the moment when somebody says two and somebody else says eight. The eight usually knows something. Here, it's that one customer has four million deliveries.
+- **What would make this take three times as long?** One customer has four million deliveries. An engineer can try an export that size the same day.
+- **Who outside the team has to say yes?** Security does, so ask them now.
 
-You can go looking for that directly, with questions such as "What would make this take three times as long?" and "Who outside the team has to say yes?" The first one turns up the four million rows, and an engineer can try an export that size the same day instead of arguing about it. The second one turns up security.
+If points still start that conversation on your team, keep them, and give everyone else dates and likelihoods. Don't turn velocity into a target. When one five-point story takes an hour with an agent and the next takes three days, the number no longer describes the work. Ron Jeffries, who may have invented story points, has [said that he's sorry if he did](https://ronjeffries.com/articles/019-01ff/story-points/Index.html).
 
-Suppose the team asks both on day one. Security starts deciding while the customer is still choosing columns, so those two rows overlap. An agent does a first review within minutes and the routine problems are fixed before a person looks, so the wait and the review shrink. I'll guess at half.
+## Watch the queue
 
-| Step | Before | After |
-|:--|--:|--:|
-| Columns and rows, with security deciding alongside | 4 | 2 |
-| Write and test the code | 0.5 | 0.5 |
-| Wait for a review, review, fix | 2.5 | 1.25 |
-| Roll out in stages | 2 | 2 |
-| **Total** | **9** | **5.75** |
+Faster coding can make the total worse. If everyone produces changes several times faster and the same people review them, the waiting row grows until it eats the gains. Count what's been started and not finished, and when the count climbs, finish something before you start more. Keep changes small, too. DORA's researchers call [small batches](https://dora.dev/capabilities/working-in-small-batches/) a safety net for teams adopting AI, since a huge change is hard to review and test however quickly it was written.
 
-That's 36% sooner, and nobody typed any faster.
+## Measure your own speedup
 
-## Two things that will spoil it
+Nobody can give you a reliable figure for how much faster AI will make your team. METR, a research group, [watched 16 experienced open-source developers](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) in early 2025 and found that AI made them 19% *slower*. In February 2026 it [said](https://metr.org/blog/2026-02-24-uplift-update/) that developers were likely faster by then, but that its new data was only very weak evidence of how much. One reason was that so many of them declined to work without AI.
 
-**A longer queue.** If everyone produces changes several times faster and the same people review them, the waiting row grows until it eats the gains. Count what's been started and not finished, and when the count climbs, finish something. Keep changes small, too. DORA's researchers call [small batches](https://dora.dev/capabilities/working-in-small-batches/) a safety net for teams adopting AI, since a huge change is hard to review and test however quickly it was written.
-
-**A velocity target.** Velocity helps a team plan when points and effort move together. When one five-point story takes an hour with an agent and the next takes three days, they don't, and turning the number into a goal makes it worse. Ron Jeffries, who may have invented story points, has [said that he's sorry if he did](https://ronjeffries.com/articles/019-01ff/story-points/Index.html). If they start useful conversations on your team, keep them, and use dates and likelihoods with everyone else.
-
-## How far to trust any of this
-
-Be skeptical of anyone's figure for how much faster AI makes a team, mine included. METR, a research group, measured experienced developers taking 19% *longer* with early-2025 tools. In February 2026 it [reported](https://metr.org/blog/2026-02-24-uplift-update/) that developers were probably faster by then, and that it could no longer measure this well, partly because so many of them declined to work without AI.
-
-Your own table will tell you more than any of these studies. Fill it in for the last feature you shipped, then again next quarter. The slowest row will have moved, and it's the one to plan around.
+Fill in the table for the last feature you shipped. It takes an hour, and it will tell you more about your team than either study.
 
 ---
 
@@ -65,8 +54,8 @@ Your own table will tell you more than any of these studies. Fill it in for the 
 **Quick Links:** [🔝 Back to Top](#what-should-we-estimate-when-code-is-cheap) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related Topics:**
-- [Which Agile Rituals Still Earn Their Place?](./Which_Agile_Rituals_Still_Earn_Their_Place.md) - *A walk through one team's week, asking the same thing of every meeting*
-- [What vs. How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
+- [Which Agile Rituals Still Earn Their Place?](./Which_Agile_Rituals_Still_Earn_Their_Place.md) - *Sixteen hours a week that one team could get back, and the meetings worth protecting*
+- [What vs. How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 
 ---
 

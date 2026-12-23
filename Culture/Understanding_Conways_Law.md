@@ -205,7 +205,7 @@ Track metrics that reveal whether the team structure is supporting or hindering 
 
 ### Anti-Pattern 1: The Ivory Tower Architect
 
-**Problem**: Single architect dictates system design without meaningful input from implementation teams
+**Problem**: Single architect dictates system design without meaningful input from implementation teams ([who must be heard](./Tech_Lead_and_Engineering_Manager.md) on each kind of decision is worth writing down)
 
 **Result**: 
 - Teams implement exactly what they're told, producing fragile systems that don't handle real-world complexity
@@ -284,7 +284,7 @@ Track metrics that reveal whether the team structure is supporting or hindering 
 **Conway's Law at Work**: The passive-aggressive communication pattern creates systems with inconsistent interfaces that require specialized knowledge to integrate.
 
 **Solution**:
-- Make architectural disagreements explicit through structured debate processes
+- Make architectural disagreements explicit through structured debate processes, and then [disagree and commit](./Disagree_and_Commit.md)
 - Create shared implementation examples and reference architectures
 - Establish cross-team code review processes for architectural decisions
 - Implement system-wide integration tests that force consistency

@@ -160,7 +160,7 @@ Parallel structure makes your writing easier to parse and more professional.
 
 ## Phase 4: Revise Ruthlessly
 
-Great writing is rewriting. Your first draft gets the ideas out. Your revisions make them clear, compelling, and actionable.
+Great writing is rewriting. Your first draft gets the ideas out. Your revisions make them clear, compelling, and actionable. An agent can draft the prose, so write down first what you want the reader to decide, and revise against that.
 
 ### The Three-Pass Revision Method
 
@@ -330,13 +330,13 @@ The return shows up in better decisions, faster alignment, and stronger leadersh
 **Quick Links:** [🔝 Back to Top](#professional-writing-for-engineers-beyond-code-comments) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related in This Series:**
-- [Constructive Feedback: SBI Model](./Constructive_Feedback_SBI_Model.md) - *Structured communication for feedback*
+- [Constructive Feedback: SBI Model](./Constructive_Feedback_SBI_Model.md) - *How to give feedback that develops people instead of triggering their defenses*
 - [Weasel Words](./Weasel_Words.md) - *Clear, precise language guidelines*
 - [People-Process-Technology Triad](./People_-_Process_-_Technology_Triad.md) - *Communication as foundation*
 
 **Related Topics:**
 - [Project Planning Documents](../SDLC/Project_Planning_Mechanisms:_Documents.md) - *Applying writing skills to technical docs*
-- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Clear thinking for clear writing*
+- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 - [Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *AI-assisted documentation in practice*
 
 ---

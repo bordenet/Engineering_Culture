@@ -34,7 +34,7 @@ We've consolidated some of the team's tools, but we don't yet know whether a sin
 
 Using AI to avoid thinking rather than to amplify it. [Accepting the first output without critique](https://github.com/bordenet/superpowers-plus/blob/main/skills/engineering/progressive-harsh-review/skill.md). Generating code you don't understand. This is how you ship bugs at scale.
 
-AI-First means AI *augments* human judgment. The human is still responsible for the output. If you can't explain why the code works, you shouldn't ship it.
+AI-First means AI *augments* human judgment. The human is still responsible for the output. If you can't explain why the code works, you shouldn't ship it. [Ask Better Questions](../Culture/Ask_Better_Questions.md) shows what to ask before you do.
 
 ### The Big Bang
 
@@ -58,11 +58,11 @@ AI-First doesn't mean AI-always. Know when to reach for something else:
 
 **When you're in truly novel territory - at first.** AI models are trained on existing patterns. If you're solving a problem nobody's solved before, the first AI response may be a confident-sounding wrong answer. But that doesn't mean stop using AI. It means [decompose first](https://github.com/bordenet/superpowers-plus/blob/main/skills/productivity/plan-and-execute/skill.md). Break the novel problem into smaller pieces. If you get stuck, [step back and re-examine your assumptions](https://github.com/bordenet/superpowers-plus/blob/main/skills/productivity/think-twice/skill.md). Most sub-problems map to known patterns that AI handles well.
 
-**When you're learning fundamentals.** If you're a junior engineer learning how promises work, don't let AI write all your async code. You need to build intuition. AI accelerates experts; it can atrophy beginners.
+**When you're learning fundamentals.** If you're a junior engineer learning how promises work, don't let AI write all your async code. You need to build intuition. AI accelerates experts; it can atrophy beginners. [Growing Engineering Judgment](../Culture/Growing_Engineering_Judgment.md) covers what to do instead.
 
 **When human judgment is central.** Ethical decisions, personnel matters, customer trust situations. These require human accountability. AI can provide information, but humans must own the decision.
 
-That said, "human judgment required" doesn't mean "AI excluded." Code review is a good example. A human reviewer should always have the final say, but running [multi-agent AI reviewers](https://github.com/bordenet/superpowers-plus/blob/main/skills/engineering/code-review-battery/skill.md) in parallel can catch things humans miss: subtle race conditions, overlooked edge cases, security patterns buried in a large diff. The AI doesn't replace the human reviewer. It makes sure they're not the only line of defense.
+That said, "human judgment required" doesn't mean "AI excluded." Code review is a good example. A person decides which kinds of low-risk change can merge on an agent's review, and a human reviewer has the final say on the rest. Either way, running [multi-agent AI reviewers](https://github.com/bordenet/superpowers-plus/blob/main/skills/engineering/code-review-battery/skill.md) in parallel can catch things humans miss: subtle race conditions, overlooked edge cases, security patterns buried in a large diff. The AI doesn't replace the human reviewer. It makes sure they're not the only line of defense.
 
 ---
 

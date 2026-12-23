@@ -90,7 +90,7 @@ Hypercare focuses on responding to issues rather than preventing them. This lead
 
 - **Fire-fighting culture**: Teams become skilled at crisis response but poor at prevention
 - **Technical debt accumulation**: Root causes get band-aided rather than fixed
-- **Operational fatigue**: Unsustainable support models burn out teams
+- **Operational fatigue**: Unsustainable support models burn out teams (see [Heroics Are a Warning Sign](./Heroics_Are_a_Warning_Sign.md))
 
 **Better approach**: Invest in prevention through proper instrumentation, testing, and operational discipline from the start.
 

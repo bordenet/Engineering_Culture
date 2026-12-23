@@ -51,6 +51,10 @@ AI coding assistants have changed. This post examines recent productivity resear
 - [The Evolution of AI-First Thinking](./The_Evolution_of_AI-First_Thinking.md) - *2026 update with industry data*
 
 **Related Topics:**
+- [Ask Better Questions](../Culture/Ask_Better_Questions.md) - *Using agents without losing ownership*
+- [Growing Engineering Judgment](../Culture/Growing_Engineering_Judgment.md) - *Learning the craft when agents write the code*
+- [Hiring for an AI-First Team](../Culture/Hiring_for_an_AI-First_Team.md) - *Structured questions about real AI work*
+- [Why I'd Ban AI in Interviews Today](../Culture/Why_Ban_AI_in_Interviews_Today.md) - *What the ban costs, and what it buys*
 - [Mechanisms: Building Self-Correcting Systems](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md) - *Framework for scaling practices*
 - [People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) - *AI amplifies the Technology layer*
 - [Professional Writing Tips](../Culture/Professional_Writing_Tips.md) - *AI-assisted documentation*

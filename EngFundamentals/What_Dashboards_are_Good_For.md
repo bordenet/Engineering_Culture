@@ -40,7 +40,7 @@ Once you accept that dashboards are passive, here's what they *are* great at:
 
 Dashboards aren't the only passive monitoring approach that teams mistakenly rely on.
 
-All four of my most recent engineering teams used Slack or Teams for alerts. At one company, a few engineers carried the operational load because nobody else watched. At another, eight channels created a noise tsunami that numbed everyone. The alerts fired; they just didn't matter.
+All four of my most recent engineering teams used Slack or Teams for alerts. At one company, a few engineers carried the operational load because nobody else watched, which is [a warning sign](../Culture/Heroics_Are_a_Warning_Sign.md). At another, eight channels created a noise tsunami that numbed everyone. The alerts fired; they just didn't matter.
 
 ## Why Engineering Teams Still Need Dashboards
 

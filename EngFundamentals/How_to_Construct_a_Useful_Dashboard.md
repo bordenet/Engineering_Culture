@@ -128,7 +128,7 @@ Effective dashboards evolve through predictable stages. Don't try to build the p
 - **Time to resolution**: Good monitoring should help teams resolve issues faster
 - **Prevention vs. reaction**: Mature monitoring helps prevent problems rather than just detecting them
 
-> **Sustainability over heroics**: Every team at every company has to work through this with new services. There's no shortcut. The trick is continuous improvement, not martyrdom. At iStreamPlanet, some folks tried to shoulder all the alarms themselves. It didn't help. They burned out, the alarms kept coming, and the underlying problems didn't get fixed any faster. Those same people eventually helped lead us to a place of sustainability: spreading the load, tuning relentlessly, and accepting that Phase 5 is never really "done."
+> **Sustainability over heroics**: Every team at every company has to work through this with new services. There's no shortcut. The trick is continuous improvement, not martyrdom. At iStreamPlanet, some folks tried to shoulder all the alarms themselves. It didn't help. They burned out, the alarms kept coming, and the underlying problems didn't get fixed any faster. Those same people eventually helped lead us to a place of sustainability: spreading the load, tuning relentlessly, and accepting that Phase 5 is never really "done." See [Heroics Are a Warning Sign](../Culture/Heroics_Are_a_Warning_Sign.md).
 
 ## Common Dashboard Anti-Patterns
 

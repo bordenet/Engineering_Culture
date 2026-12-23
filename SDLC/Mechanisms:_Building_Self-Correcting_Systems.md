@@ -161,6 +161,8 @@ The most effective mechanism for turning failures into improvements is blameless
 - **Transparent**: Shared learning across the organization
 - **Measurable**: Track repeat incidents and time-to-resolution
 
+The same review works on [a rescue that went well](../Culture/Heroics_Are_a_Warning_Sign.md), and old COEs make [a good test for a code review agent](../Culture/Ask_Better_Questions.md#replay-your-historic-incidents).
+
 ### Visual Example: Amazon's COE
 
 | **Day 1: The Wheel of Blame** | **Day 2: The Path Forward** |
@@ -252,7 +254,7 @@ Start with one problem. Build one mechanism. Measure the results. The hardest pa
 **Quick Links:** [🔝 Back to Top](#mechanisms-building-self-correcting-systems) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related in This Series:**
-- [Understanding What vs How](./Understanding_What_vs_How.md) - *Foundational thinking for system design*
+- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 - [Project Planning Documents](./Project_Planning_Mechanisms:_Documents.md) - *Documentation as mechanism*
 - [The PR-FAQ Mechanism](./The_PR-FAQ.md) - *Working backwards from customer value*
 

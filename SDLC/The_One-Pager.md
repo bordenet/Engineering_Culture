@@ -50,7 +50,7 @@ The key to effective one-pager usage isn't following a rigid checklist. It's und
   * **Deeply Technical Specifications:** When detailed technical documentation is required.
   * **Comprehensive Project Plans:** When you need a detailed breakdown of tasks, timelines, and resource allocation.
   * **Bug Reports:** When a simple ticket with clear steps to reproduce is more effective.
-  * **Replacing a Conversation:** It should prompt discussion, not prevent it.
+  * **Replacing a Conversation:** It should prompt discussion, not prevent it. [Leading Without Authority](../Culture/Leading_Without_Authority.md) shows the conversations that come first.
 
 A good test: If you can't explain the core idea on a single page, the idea itself may not be focused enough yet.
 
@@ -158,7 +158,7 @@ The discipline of the One-Pager pays off: clearer proposals, faster decisions, f
 **Related in This Series:**
 - [Project Planning Documents](./Project_Planning_Mechanisms:_Documents.md) - *Choosing the right document type*
 - [The PR-FAQ Mechanism](./The_PR-FAQ.md) - *Working backwards from customer value*
-- [Understanding What vs How](./Understanding_What_vs_How.md) - *Foundational thinking for clear communication*
+- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 
 **Related Topics:**
 - [Professional Writing Tips](../Culture/Professional_Writing_Tips.md) - *Writing techniques for maximum impact*

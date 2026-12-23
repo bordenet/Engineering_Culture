@@ -1,40 +1,40 @@
 # Leading Without Authority
 
-*Two messages about the same idea*
+*Getting three teams to change when none of them report to you*
 
-A senior engineer has noticed that every team retires old API versions in its own way, and that last quarter this broke two customers. The fix is obvious: ninety days' notice, one format, and a list of who's still calling the old version. Three teams would have to change what they do. None of them report to this engineer.
+An idea that needs other teams to change is a request for their time, and they get to decide whether it's worth it. AI makes it easier than ever to skip that part. In one morning, an engineer with agents can write a twelve-page standard and open a pull request in every repository it touches. The teams on the other end now have a document they didn't ask for and code that's theirs to look after.
 
-Here's the first message.
+Suppose the idea is a good one. Each team retires old API versions in its own way, and last quarter that broke two customers. A shared approach would give ninety days' notice, use one format, and list who's still calling the old version. Three teams would have to change: Orders, Identity, and Reporting. This is what it takes to get there.
 
-> **Subject: New standard for API deprecation**
->
-> Hi all, I've put together a standard for retiring API versions (12 pages, attached). It covers notice periods, templates, approvals, and exceptions. I also had agents open pull requests in each of your repositories to get you started. Please review by Friday so we can roll this out next sprint. Happy to answer questions!
+## Listen before there's anything to defend
 
-It's friendly, thorough, and correct. An agent helped, so the whole package took a morning. I'd expect it to get one thumbs-up and no replies.
+Have an agent do the preparation: a year of version changes, who called what, and where each team's habits differ. Then spend 45 minutes with each team asking why they do it their way.
 
-Here's the second, sent three weeks later to the same people.
+There will be reasons. Orders already emails customers, from a list that's three years old. Identity can't promise ninety days when it's closing a security hole. Reporting likes the idea and is late on a migration.
 
-> **Subject: The two customers we broke in Q3**
->
-> Hi Orders, Identity, and Reporting. Thanks for the time you each gave me. Here's what I heard, on one page.
->
-> Orders already emails customers, but the list is three years old. Identity can't promise ninety days when they're closing a security hole, so Tom wrote an exception for that. Reporting likes the idea and has two engineers and a late migration.
->
-> So Reporting and I built a small report together that finds who's still calling an old version. It took them an hour to review, and it's already turned up a caller they'd forgotten. Jin can tell you how it's going.
->
-> Would you try it on your next deprecation? I'll do the setup with whoever you choose. I've dropped the approval form. You were all very polite about it.
+Raised against a finished standard, those would be objections, and you'd be explaining them away. Raised first, they're the design. The security exception belongs in it, and a standard written in a morning would have left it out. What comes back to the teams should fit on [one page](../SDLC/The_One-Pager.md) and use their words.
 
-The second one took longer, and it's worth looking at where the time went.
+## Be useful to one team
 
-**Into listening, before there was anything to defend.** Each team had a good reason for doing what it did. Had those reasons come up in response to a finished standard, they'd have arrived as objections, and the engineer would have been explaining them away. Heard first, they became the design. An agent did a good deal of the preparation, reading a year of version changes and tracing who called what, so that the conversations could start at the interesting part.
+Ask one team what would help, and build that with them. For Reporting it's a small report that finds who's still calling an old version. This is where AI changes what a person without authority can offer. A few years ago you could bring advice. Now you can bring working code for a codebase you'd never opened, and stay for the review.
 
-**Into being useful to one team.** The first message gave three teams a pull request that none of them had asked for. The code might have been excellent. It was still somebody else's code to understand, and theirs to look after from then on. In the second, the engineer asked Reporting what would help, built it with them, and stayed for the review. What a person can offer has grown enormously. A few years ago, this engineer could have offered advice, and now they can turn up with working code for a codebase they'd never opened. It lands as help when it's been asked for.
+One team using it is worth more to the other two than any argument you could make.
 
-**Into other people's names.** Tom wrote the exception, and Jin will vouch for the report. When Identity's own team asks where this came from, Tom can say "I worked on part of it." The engineer won't be in the room when that happens and doesn't need to be.
+## Put other people's names on it
 
-One more message doesn't appear above, because it went to the engineer's manager, early on. It said what the engineer was trying to do, how much time it would take, what would wait in the meantime, and that two customers had been broken last quarter. "Without authority" never quite means without anyone's. Will Larson's advice on [staying aligned with it](https://staffeng.com/guides/staying-aligned-with-authority/) is mostly about not surprising the person who's backing you. If Orders and Identity end up wanting different things, that's also who you'll need, and it goes better when all of you walk in together and each side would sign the way you've described it.
+Identity writes the security exception, because it knows the subject, and its name goes on it. Reporting tells the others how the report is working out. When someone asks later where this came from, several people should be able to say they built part of it.
 
-You might object that this is a lot of diplomacy for a deprecation notice, and that agents will soon spot the broken pattern, propose the fix, and handle the objections overnight. I hope so. I'd still send the second message's questions first, whoever or whatever is doing the asking, because the exception for security holes wasn't in any codebase. Tom knew it.
+## Borrow authority for what you can't settle
+
+"Without authority" never quite means without anyone's. Tell your own manager early: what you're trying to do, how much time it will take, and what will wait. Will Larson's advice on [staying aligned with authority](https://staffeng.com/guides/staying-aligned-with-authority/) is to keep that conversation going all the time, so that the backing is there when you need it.
+
+You'll need it when priorities collide. Reporting can help only if its migration slips another week, and that isn't yours to grant. Write down both costs, the slipped week and the next broken customer, fairly enough that Reporting agrees with every word. Then the two managers can decide in ten minutes.
+
+## Count the cost, and accept a no
+
+Doing it this way takes about three weeks and perhaps four days of your own time. The twelve-page version takes a morning, and then however long you spend chasing three teams who never agreed to it.
+
+It may still end with a no. If Orders decides that its own process is good enough, ask what would change its mind, write that down, and carry on with the two teams who said yes. Two teams doing it well is a better result than three doing it to be polite. If Orders is the team that breaks the next customer, you'll have a report ready to offer. If it never does, Orders was right.
 
 ---
 
@@ -45,7 +45,7 @@ You might object that this is a lot of diplomacy for a deprecation notice, and t
 **Quick Links:** [🔝 Back to Top](#leading-without-authority) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related Topics:**
-- [Disagree and Commit](./Disagree_and_Commit.md) - *One decision, from first argument to second thoughts*
+- [Disagree and Commit](./Disagree_and_Commit.md) - *How a team commits to a decision that some of them argued against*
 - [Understanding Conway's Law](./Understanding_Conways_Law.md) - *Why team structure shapes systems*
 - [The One-Pager](../SDLC/The_One-Pager.md) - *A forcing function for clarity*
 

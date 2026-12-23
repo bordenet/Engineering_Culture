@@ -2,25 +2,23 @@
 
 *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 
-A product manager opens the Monday meeting by sharing their screen. Over the weekend, with the help of a coding agent, they built a new login page. It has single sign-on, it looks great, and it works. "Can we ship this by the end of the month?"
+A team can build a solution beautifully and leave the problem exactly where it was. It happens when a solution (the "how") arrives dressed as a problem (the "what"), and everyone starts work before anyone notices.
 
-It's an impressive piece of work, and everyone in the room starts talking about identity providers. Twenty minutes later somebody asks what was wrong with the old login page.
-
-In my observation, a lot of engineering disasters begin this way: a solution (the "how") arrives dressed as a problem (the "what"). The team builds it beautifully, then discovers that it doesn't solve the thing that was hurting. What's new is that the solution can now arrive already running.
+It used to arrive as a sentence in a planning document. Now it can arrive already running. A product manager spends a weekend with a coding agent and brings a new login page to the Monday meeting. It has single sign-on, it looks great, and it works. "Can we ship this by the end of the month?" The room starts comparing identity providers, and nobody has asked what was wrong with the old login page.
 
 ## The What: The Outcome You Want
 
 **The "what" is the outcome, and it leaves the solution open.** What problem are we solving, for whom, and how will we know it's solved?
 
-For the login page, it turns out to be this:
+For the login page, support has the answer. Customers open about 500 tickets a month because they can't get in. The support team can handle about 300 without pulling people off other work. So:
 
-> Reduce customer support tickets about login by 40% by the end of the second quarter.
+> Cut login tickets from 500 a month to 300 by the end of June, and get more locked-out customers back in within five minutes.
 
-Compare that with the version the team was handed:
+Compare that with what the team was handed:
 
-> Build single sign-on with OAuth 2.0 and integrate it with our services.
+> Build single sign-on with OpenID Connect and integrate it with our services.
 
-The second one is a "how." It may even be the right one. You can't tell, because nothing in it says what would be better afterward.
+The second is a "how." It may even be the right one. You can't tell, because nothing in it says what would be better afterward.
 
 The same swap happens all over engineering:
 
@@ -30,68 +28,46 @@ The same swap happens all over engineering:
 | Migrate to microservices | Let product teams ship without coordinating database changes |
 | Build a real-time dashboard | Spot system problems before customers do |
 
-A good "what" has a number, a date, and room for more than one answer.
+A good "what" has a starting point, a target with a reason behind it, and a date. It also needs a second measure, because the first can be met badly. Tickets fall when the help link is hard to find. The five-minute measure catches that.
 
-## A Prototype Is a Great Question
+## A Prototype Is a Question
 
-Should the product manager have stayed away from the keyboard? I hope not. A working prototype can show in thirty seconds what a requirements document struggles to explain in five pages. It lets people react to something real, and it's a wonderful development that anyone with an idea can now make one.
+The product manager was right to build the page. A working prototype shows in thirty seconds what a requirements document struggles to explain in five pages, and anyone with an idea can now make one. The mistake would be to treat it as the answer.
 
-Treat it as a question. "Is this the experience customers need?" is something you can take to five customers this afternoon. When the team does, three of them say they already know their password. They're locked out because the reset email takes ten minutes to arrive, and by then they've asked for two more.
+As a question, it's useful the same day. The team shows it to five customers. Three of them say they already know their password. They were locked out because the reset email took ten minutes to arrive, and by then they'd asked for two more. The team counts last month's tickets, and 240 of the 500 mention that email.
 
-Single sign-on wouldn't have touched that. The prototype still did its job. It got the team in front of customers on Monday.
+Single sign-on wouldn't have fixed it. The prototype got the team in front of customers, and that did. (Before a prototype reaches all of your customers, read [Bias for Action](../Culture/Bias_for_Action.md).)
 
 ## The How: Several Ways to Get There
 
-Now that the "what" is clear, look for more than one way to reach it. For the login tickets, there are at least three:
+With the "what" settled, look for more than one way to reach it.
 
-1. **Fix the reset flow.** Send the email right away, and write error messages that say what to do next. About a week, with little risk.
-2. **Add single sign-on.** This helps large customers most, and it's several weeks of integration and support work, whoever writes the code.
-3. **Do the first now and plan the second.** Measure what's left after the reset fix, then decide.
+1. **Fix the reset flow.** Send the email right away, and write error messages that say what to do next. It's the smallest change and the quickest to measure.
+2. **Add single sign-on.** This helps large customers most. It takes several weeks of integration and support work, whoever writes the code.
+3. **Do the first now and decide on the second later.** Measure what's left after the reset fix.
 
-Agents make this step much better than it used to be. You can ask for five approaches, with the trade-offs of each, and have rough versions of two of them by tomorrow. Teams used to settle for the first workable idea because exploring a second one was expensive.
+Teams used to settle for the first workable idea because exploring another was expensive. An agent can lay out five, with the trade-offs of each, and have rough versions of two by tomorrow. Choose the technology last. [The People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) explains why.
 
-When you choose, take the constraints in order: what the business needs, what the team can support, what the existing systems allow, and then what you'd enjoy building. Most of us feel the pull to start from the bottom of that list. New technology is fun, and curiosity is much of what makes engineers good. It just works better when it's pointed at the problem.
+Product usually owns the "what" and engineering usually owns the "how," which is also how [planning documents](./Project_Planning_Mechanisms:_Documents.md#the-golden-rules) divide up. "The reset email should arrive within thirty seconds, even on Monday mornings" is a requirement. "Use a Redis queue" is a design, and the engineers who'll be paged about it should choose it. Either side can cross the line if it brings evidence.
 
-## Tell the Agent the What
+## Give the Agent the What, Too
 
-The distinction also decides how much good you get from an agent.
+"Add single sign-on to the login page" will get you single sign-on. Nothing in that request invites the agent to mention the slow email. This does:
 
-"Add single sign-on to the login page" will get you single sign-on. The agent has no reason to mention the slow email. Try this instead:
+> Customers open about 500 login tickets a month, and we want 300 by the end of June. Here are last month's tickets and the login code. What would you try, and what would each option cost us?
 
-> Customers are opening too many support tickets about login. We want 40% fewer by the end of June. Here are last month's tickets and the login code. What's causing them, and what are our options? Stop there, so we can choose one together.
+Add the limits: what has to stay the same, what you can't spend, and which customers can't be disrupted. Include the reasons, and keep them [where your agents will read them](../AIEngineering/The_Evolution_of_AI-First_Thinking.md#human-ai-feedback-loops). An agent that knows only the "how" can't tell you when it has stopped making sense.
 
-Now you've given it a problem, and there's a fair chance it finds the email queue before you do. Put the limits in as well: what has to stay the same, what you can't spend, and which customers can't be disrupted.
+## Finish the Story
 
-Write those down somewhere the next person and the next agent can both read. An instruction with no reason behind it gets followed right up to the point where it stops making sense, and a reader who only has the "how" can't tell when that is.
+The team takes the third option. The reset fix ships in the second week of May. In June there are 290 login tickets, and most locked-out customers are back in within five minutes. The "what" is met.
 
-## Who Holds Which Part
-
-Product usually owns the "what," and engineering usually owns the "how." With prototypes flying in both directions, it pays to be clear about where one ends.
-
-If a product manager needs customers to get a reset email quickly, "it should arrive within thirty seconds, even on Monday mornings" is a requirement. "Use a Redis queue" is a design. The first leaves engineers free to find the simplest answer, and they're the ones who'll be paged about it. If a requirement shows up with a design inside, ask kindly what the design is meant to achieve. There's usually a good reason in there.
-
-It goes the other way, too. When engineers say "customers don't need that," they've stepped into the "what," and they should bring evidence like anyone else.
-
-## Keeping Them in Order
-
-Before the technical discussion starts, ask:
-
-- What problem are we solving, and who has it?
-- What happens if we do nothing?
-- How will we know it worked, and when will we look?
-- What are two other ways to get the same result?
-
-Then build something, measure it against the first three answers, and change the "how" if it isn't getting you there. Sometimes what you learn changes the "what" as well. That's healthy, provided you say so and write down the new one.
-
-The more of the "how" your agents can take on, the more rides on that list. It's the part they'll be working from.
-
-So lead with what, and then figure out how. And in the next Monday meeting, be the one who asks about the old login page in the first minute instead of the twentieth.
+So is single sign-on dead? The remaining tickets say no. Several of the largest customers can't remove a departing employee's access in one place, and that worries their security teams. That's a different problem with a different owner, and it deserves its own "what." The weekend prototype is a good start on the "how."
 
 ## Additional Reading
 
 - **[The PR-FAQ Mechanism](./The_PR-FAQ.md)** - Amazon's approach to defining "what" before exploring "how"
 - **[The One-Pager](./The_One-Pager.md)** - Getting both what and how onto a single page
-- **[Working Backwards](https://www.workingbackwards.com/)** by Colin Bryar and Bill Carr - Starting from the customer and working back to the implementation
 - **[Escaping the Build Trap](https://melissaperri.com/book)** by Melissa Perri - What happens when shipping becomes the goal
 
 ---
@@ -103,7 +79,7 @@ So lead with what, and then figure out how. And in the next Monday meeting, be t
 **Quick Links:** [🔝 Back to Top](#what-vs-how-the-critical-distinction-in-engineering-leadership) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related Topics:**
-- [What Should We Estimate When Code Is Cheap?](./What_to_Estimate_When_Code_Is_Cheap.md) - *One feature, nine working days, and half a day of coding*
+- [What Should We Estimate When Code Is Cheap?](./What_to_Estimate_When_Code_Is_Cheap.md) - *Why faster coding barely moves the delivery date, and what does*
 - [The PR-FAQ Mechanism](./The_PR-FAQ.md) - *Working backwards from the customer*
 - [The One-Pager](./The_One-Pager.md) - *A forcing function for clarity*
 - [People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) - *Getting the order right*

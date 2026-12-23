@@ -87,7 +87,7 @@ CITY, STATE — Date — Company X today announced [significant outcome]...
 > "We're excited to announce our new product that will help teams work better."
 
 ✅ **Strong opening:**
-> "SAN FRANCISCO, January 15, 2026 — Apex DevTools today announced FlowSync Agent, an AI tool that syncs GitHub PRs to Linear and Jira automatically, helping engineering teams reclaim 15+ hours weekly and cut sprint delays by 40%."
+> "SAN FRANCISCO, January 15, 2027 — Apex DevTools today announced FlowSync Agent, an AI tool that syncs GitHub PRs to Linear and Jira automatically, helping engineering teams reclaim 15+ hours weekly and cut sprint delays by 40%."
 
 The opening paragraph should immediately convey:
 - **Who** is making the announcement
@@ -102,7 +102,7 @@ Every press release must answer the **5 Ws** in the first few paragraphs. This i
 |-------|--------------|-------------|
 | **WHO** | Who is the company/organization? | "Apex DevTools, a developer tools company founded by former GitHub and Linear engineers..." |
 | **WHAT** | What product/service/action? | "...today announced FlowSync Agent, an AI tool that syncs GitHub PRs to Linear and Jira..." |
-| **WHEN** | When is this happening? | "...available starting February 1, 2026..." |
+| **WHEN** | When is this happening? | "...available starting February 1, 2027..." |
 | **WHERE** | Where is this relevant? | "...for engineering teams using GitHub, Linear, Jira, Slack, and Microsoft Teams..." |
 | **WHY** | Why does this matter? | "...reclaiming 15+ hours per week and cutting sprint delays by 40%." |
 
@@ -175,13 +175,13 @@ Most PR-FAQ customer quotes are useless. They say things like "This product is g
 
 ### Words to Avoid
 
-Marketing fluff undermines credibility. These words signal that you're selling rather than informing. For a deeper dive on this topic, see [Weasel Words: The Silent Credibility Killer](../Culture/Weasel_Words.md).
+Marketing fluff undermines credibility. These words signal that you're selling rather than informing. For a deeper dive on this topic, see [Clear Communication: Avoiding Weasel Words and Clichés](../Culture/Weasel_Words.md).
 
 | **🚫 Avoid** | **✅ Replace With** |
 |--------------|---------------------|
 | Revolutionary | Specific improvement: "reduces time by 40%" |
 | Game-changing | Concrete outcome: "eliminates manual review" |
-| Cutting-edge | Specific capability: "uses GPT-4 for analysis" |
+| Cutting-edge | Specific capability: "flags duplicate tickets with 95% precision" |
 | Best-in-class | Comparative data: "outperforms alternatives by 2x" |
 | World-class | Customer evidence: "trusted by 500+ enterprises" |
 | Innovative | What it actually does: "automatically detects..." |
@@ -307,9 +307,9 @@ Below is a complete PR-FAQ example with annotations explaining why each element 
 
 *Engineering teams reclaim 15+ hours weekly as AI eliminates manual status updates across GitHub, Jira, and Linear*
 
-**SAN FRANCISCO, February 1, 2026** — Apex DevTools today announced the general availability of FlowSync Agent, an AI-powered tool that automatically syncs work status across GitHub, Jira, Linear, Slack, and Microsoft Teams. Early adopters report 40% faster sprint delivery and 15+ hours per week reclaimed from manual status updates and backlog grooming.
+**SAN FRANCISCO, February 1, 2027** — Apex DevTools today announced the general availability of FlowSync Agent, an AI-powered tool that automatically syncs work status across GitHub, Jira, Linear, Slack, and Microsoft Teams. Early adopters report 40% faster sprint delivery and 15+ hours per week reclaimed from manual status updates and backlog grooming.
 
-Engineering teams lose an estimated 15 hours per developer per week to "status sync tax": updating Jira tickets when PRs merge, grooming stale backlogs, and chasing teammates for updates in standups. A 2025 LinearB study found that 73% of engineering managers consider their backlog "partially or mostly inaccurate," contributing to a 25% sprint completion miss rate industry-wide.
+Engineering teams lose an estimated 15 hours per developer per week to "status sync tax": updating Jira tickets when PRs merge, grooming stale backlogs, and chasing teammates for updates in standups. In our own customer survey, 73% of engineering managers called their backlog "partially or mostly inaccurate," and their teams missed 25% of sprint commitments.
 
 FlowSync Agent connects to GitHub, Jira, Linear, Slack, and Microsoft Teams. When a PR is opened, it automatically creates or links the corresponding issue. When code merges, tickets advance to the next status. Meeting transcripts and Slack/Teams threads generate new issues tagged to the right epic. Engineers review suggestions via daily digest or real-time notifications. The agent learns from approvals and rejections, improving accuracy over time.
 
@@ -319,7 +319,7 @@ FlowSync Agent connects to GitHub, Jira, Linear, Slack, and Microsoft Teams. Whe
 
 "Engineers should be shipping code, not updating Jira tickets," said David Reimer, CEO of Apex DevTools. "We built FlowSync Agent because we lived this problem ourselves. Your issue tracker should reflect reality automatically, not because someone remembered to click a button."
 
-FlowSync Agent is available today for teams using GitHub with Linear or Jira, with GitLab support planned for Q2 2026. Pricing starts at $25 per seat per month. Teams can connect their workspace and see the first auto-synced issues within 15 minutes at www.apexdevtools.io/flowsync.
+FlowSync Agent is available today for teams using GitHub with Linear or Jira, with GitLab support planned for Q2 2027. Pricing starts at $25 per seat per month. Teams can connect their workspace and see the first auto-synced issues within 15 minutes at www.apexdevtools.io/flowsync.
 
 **About Apex DevTools**
 
@@ -353,9 +353,9 @@ Apex DevTools builds AI tools that eliminate engineering toil. Founded in 2024 b
 
 **OPENING PARAGRAPH**
 
-> SAN FRANCISCO, February 1, 2026 — Apex DevTools today announced the general availability of FlowSync Agent, an AI-powered tool that automatically syncs work status across GitHub, Jira, Linear, Slack, and Microsoft Teams. Early adopters report 40% faster sprint delivery and 15+ hours per week reclaimed from manual status updates and backlog grooming.
+> SAN FRANCISCO, February 1, 2027 — Apex DevTools today announced the general availability of FlowSync Agent, an AI-powered tool that automatically syncs work status across GitHub, Jira, Linear, Slack, and Microsoft Teams. Early adopters report 40% faster sprint delivery and 15+ hours per week reclaimed from manual status updates and backlog grooming.
 
-- ✓ Dateline: "SAN FRANCISCO, February 1, 2026"
+- ✓ Dateline: "SAN FRANCISCO, February 1, 2027"
 - ✓ WHO: "Apex DevTools"
 - ✓ WHAT: "FlowSync Agent, an AI-powered tool"
 - ✓ Measurable outcomes: "40% faster", "15+ hours per week"
@@ -363,7 +363,7 @@ Apex DevTools builds AI tools that eliminate engineering toil. Founded in 2024 b
 
 **PROBLEM PARAGRAPH**
 
-> Engineering teams lose an estimated 15 hours per developer per week to "status sync tax": updating Jira tickets when PRs merge, grooming stale backlogs, and chasing teammates for updates in standups. A 2025 LinearB study found that 73% of engineering managers consider their backlog "partially or mostly inaccurate," contributing to a 25% sprint completion miss rate industry-wide.
+> Engineering teams lose an estimated 15 hours per developer per week to "status sync tax": updating Jira tickets when PRs merge, grooming stale backlogs, and chasing teammates for updates in standups. In our own customer survey, 73% of engineering managers called their backlog "partially or mostly inaccurate," and their teams missed 25% of sprint commitments.
 
 - ✓ WHY this matters: "15 hours per developer per week"
 - ✓ Specific problem data: "73% inaccurate", "25% miss rate"
@@ -406,10 +406,10 @@ Apex DevTools builds AI tools that eliminate engineering toil. Founded in 2024 b
 
 **AVAILABILITY & CALL TO ACTION**
 
-> FlowSync Agent is available today for teams using GitHub with Linear or Jira, with GitLab support planned for Q2 2026. Pricing starts at $25 per seat per month. Teams can connect their workspace and see the first auto-synced issues within 15 minutes at www.apexdevtools.io/flowsync.
+> FlowSync Agent is available today for teams using GitHub with Linear or Jira, with GitLab support planned for Q2 2027. Pricing starts at $25 per seat per month. Teams can connect their workspace and see the first auto-synced issues within 15 minutes at www.apexdevtools.io/flowsync.
 
 - ✓ WHEN: "available today"
-- ✓ Roadmap transparency: "GitLab support Q2 2026"
+- ✓ Roadmap transparency: "GitLab support Q2 2027"
 - ✓ Pricing transparency
 - ✓ Fast time-to-value: "within 15 minutes"
 
@@ -534,7 +534,7 @@ The hardest part isn't writing. It's killing projects when the PR-FAQ reveals th
 **Related in This Series:**
 - [Project Planning Documents](./Project_Planning_Mechanisms:_Documents.md) - *Complete guide to planning documents*
 - [The One-Pager](./The_One-Pager.md) - *Quick decision-making documentation*
-- [Understanding What vs How](./Understanding_What_vs_How.md) - *Separating outcomes from implementation*
+- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 
 **Related Topics:**
 - [Mechanisms: Building Self-Correcting Systems](./Mechanisms:_Building_Self-Correcting_Systems.md) - *Amazon's systematic approach*

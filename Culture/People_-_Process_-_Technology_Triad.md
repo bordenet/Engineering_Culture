@@ -14,9 +14,9 @@ These elements are interconnected, and the order of investment matters. Start wi
 
 ## Table of Contents
 
-- [The Foundation: People First](#the-foundation-people-first)
-- [The Enabler: Process Second](#the-enabler-process-second)  
-- [The Amplifier: Technology Third](#the-amplifier-technology-third)
+- [The Foundation: People First](#1-the-foundation-people-first)
+- [The Enabler: Process Second](#2-the-enabler-process-second)  
+- [The Amplifier: Technology Third](#3-the-amplifier-technology-third)
 - [How They Work Together](#how-they-work-together)
 - [Common Anti-Patterns and Mistakes](#common-anti-patterns-and-mistakes)
 - [Practical Implementation Guide](#practical-implementation-guide)
@@ -124,7 +124,7 @@ Each element strengthens the others:
 ### Anti-Pattern 2: Process Theater  
 **Symptom**: Elaborate ceremonies that consume time without creating value  
 **Problem**: Process exists to satisfy compliance rather than serve people  
-**Fix**: Regularly audit processes. Eliminate anything that doesn't directly help people succeed.
+**Fix**: Regularly audit processes. Eliminate anything that doesn't directly help people succeed. [Which Agile Rituals Still Earn Their Place?](../SDLC/Which_Agile_Rituals_Still_Earn_Their_Place.md) does this for a week of meetings.
 
 ### Anti-Pattern 3: People as Replaceable Parts
 **Symptom**: "We need more resources" rather than "we need to develop our team"  
@@ -186,7 +186,7 @@ Each element strengthens the others:
 
 ### Process Metrics  
 - **Lead time** (idea to production)
-- **Cycle time** (start to finish for individual work items)
+- **Cycle time** (start to finish for individual work items, and [a better forecast than story points](../SDLC/What_to_Estimate_When_Code_Is_Cheap.md))
 - **Change failure rate** (how often changes cause problems)
 - **Recovery time** (how quickly problems get resolved)
 
@@ -235,7 +235,7 @@ The magic happens when all three work together: great people designing effective
 
 **Related Topics:**
 - [Mechanisms: Building Self-Correcting Systems](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md) - *Framework for organizational improvement*
-- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Separating outcomes from implementation*
+- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 - [What AI-First Engineering Looks Like](../AIEngineering/What_AI-First_Engineering_Looks_Like.md) - *AI as technology amplifier in practice*
 - [Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *Scaling AI adoption through mechanisms*
 

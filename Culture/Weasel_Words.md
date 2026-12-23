@@ -28,7 +28,7 @@ Early in my post-Amazon career, I joined a startup to help them scale engineerin
 
 This common pattern was hard to miss for a new-hire with fresh eyes. The flagship product's logs and operator-facing metrics were universally dismissed as "inaccurate" and "misleading," so much so that the most successful operators ran our live transcoders by intuition rather than trusted telemetry. We built, tested, and maintained an ASP.NET site presenting metrics literally nobody on the team trusted. Curious as to how the product was working? Operators would watch and listen to the video coming out of the service. That's not sustainable at scale.
 
-Worse, when something went wrong, we'd hear "the source is good," a claim that turned out to be wrong more than once. Operators weren't measuring packet loss or jitter. They were looking at video thumbnails and making dangerous assumptions or even outright guessing. Those assumptions cost the company and our customers dearly on numerous occasions. This wasn't a dev environment. We were transcoding live broadcasts for major US networks. Not surprising then, that the first six or seven [COEs](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#the-coe-correction-of-error-framework) I wrote with the team had "Data & Graphs" sections consisting of nothing but TODO-style placeholders with corresponding action items. We were building on quicksand, and the folks I spoke with who'd been there a while seemed not to notice anymore. They'd moved mountains to get the company through an acquisition, but our teams often felt as if we had stalled out.
+Worse, when something went wrong, we'd hear "the source is good," a claim that turned out to be wrong more than once. Operators weren't measuring packet loss or jitter. They were looking at video thumbnails and making dangerous assumptions or even outright guessing. Those assumptions cost the company and our customers dearly on numerous occasions. This wasn't a dev environment. We were transcoding live broadcasts for major US networks. Not surprising then, that the first six or seven [COEs](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#blameless-post-incident-review) I wrote with the team had "Data & Graphs" sections consisting of nothing but TODO-style placeholders with corresponding action items. We were building on quicksand, and the folks I spoke with who'd been there a while seemed not to notice anymore. They'd moved mountains to get the company through an acquisition, but our teams often felt as if we had stalled out.
 
 This was much deeper than word choice. It was fundamental engineering culture. The team hadn't demanded rigor from its members and thus hadn't invested in the groundwork to produce credible data. We couldn't write "reduced latency by 40%" because nobody was tracking latency. We couldn't commit to "3-day turnaround" because nobody had baselined the current state. Vague language breeds mediocrity; precise language demands precise measurement. Both were missing. The fix was straightforward: establish measurement discipline first, then demand precision in language.
 
@@ -67,7 +67,7 @@ When you catch yourself using weasel words, treat that as a signal: either you l
 | It is what it is | This is nonsensical. Backspace over this and figure out what you really intend to say. |
 | This is above my pay grade | Escalate it or own it. Shrugging isn't a strategy. |
 | It’s all good | Is it? Name what's actually bothering you. |
-| Let’s agree to disagree | Use this only if you wish to stifle debate ASAP and close the door on further communication. Do so at your own peril. |
+| Let’s agree to disagree | Use this only if you wish to stifle debate ASAP and close the door on further communication. Do so at your own peril. [Disagree and commit](./Disagree_and_Commit.md) instead. |
 | Studies have shown… | Which study? Summarize the findings. Otherwise it's just "because I said so." |
 
 ## The Power of Active Voice
@@ -119,11 +119,11 @@ These books shaped how I think about precise communication in engineering organi
 
 **Related in This Series:**
 - [Professional Writing Tips](./Professional_Writing_Tips.md) - *Comprehensive writing framework*
-- [Constructive Feedback: SBI Model](./Constructive_Feedback_SBI_Model.md) - *Specific, actionable communication*
+- [Constructive Feedback: SBI Model](./Constructive_Feedback_SBI_Model.md) - *How to give feedback that develops people instead of triggering their defenses*
 
 **Related Topics:**
 - [Project Planning Documents](../SDLC/Project_Planning_Mechanisms:_Documents.md) - *Clear documentation principles*
-- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Precise thinking and communication*
+- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 
 ---
 

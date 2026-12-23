@@ -1,58 +1,80 @@
 # Hiring for an AI-First Team
 
-*Five questions I'd ask, what I'd listen for, and one contradiction*
+*Five structured questions, with examples of strong and weak answers*
 
-This is an interview guide, dated December 2026. Take it, change it, and put your own date on it. Before each new opening, run the questions past the current models and replace any that have stopped telling candidates apart.
+Use this guide to find engineers who are curious about AI, learn from it, and stay responsible for the result. ([Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are) covers why that matters.) A list of tools on a résumé won't tell you. A conversation about real work will tell you a good deal.
 
-It assumes that you want what I want: engineers who use AI with curiosity, to get better at what they do, and who stay responsible for the result. I've written elsewhere that I [hire for AI fluency](../AIEngineering/Building_an_AI-First_Engineering_Culture.md). A list of tools on a résumé won't show it to you. A conversation about real work usually will.
+Ask every candidate the same five questions and allow about ten minutes for each. Interviewers score alone, before they compare notes:
 
-Two pieces of housekeeping first. Ask every candidate the same questions, and agree beforehand on what a strong answer contains. It feels stiff, and it works: a [major re-analysis of hiring research](https://www.siop.org/tip-article/is-cognitive-ability-the-best-predictor-of-job-performance) found structured interviews to be the best single predictor of job performance, on average. And give each question about ten minutes. The first answer has been rehearsed, as it should be. The good part starts around the third follow-up.
+- **Strong:** a specific piece of work, a decision the candidate made, the reason for it, and how they checked the result.
+- **Mixed:** a specific piece of work, with the decision or the check still missing after a follow-up.
+- **Weak:** opinions about AI, or a result with no account of who decided anything.
+
+Enthusiasm and polish don't score. A quiet, exact answer beats an excited, vague one.
+
+The structure matters. A [major re-analysis of hiring research](https://www.siop.org/tip-article/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/) found that structured interviews predict job performance better, on average, than any other method it compared. The results also varied a good deal from one interview to the next, so treat these five questions as a starting point and check your scores against how people do once they've joined.
 
 ## 1. Something you built
 
 **Ask:** "Tell me about something you built recently where AI did a good share of the work."
 
-**Listen for:** where they drew the line. Say a candidate moved 2,000 tests to a new framework. You'd like to hear that they tried forty first, and which parts they kept for themselves, and why those.
+**Strong:** "We moved 2,000 tests to a new framework. I had it do forty first and read every one. It handled the simple ones well, so I gave it those. I kept the payment tests, because I couldn't have explained a mistake in them."
 
-**Then ask:** "What would you hand over now that you didn't then?" People who are paying attention have an answer, because the tools have moved since they did it.
+**Weak:** "It wrote about 90% of the code, and we finished in a week."
+
+**Follow up:** "What would you hand over now that you didn't then?"
 
 ## 2. Something it got wrong
 
 **Ask:** "When did it give you an answer that looked right and wasn't? How did you find out?"
 
-**Listen for:** a method. In the test migration, perhaps some tests passed only because their assertions had become weaker, and the candidate caught it by breaking the code deliberately to see what failed. Finding out from a customer is also an honest answer, if something changed afterward.
+**Strong:** "Some of the new tests passed because they'd stopped checking anything. I found out by breaking the code on purpose to see which tests failed. We do that for every batch now."
 
-**Be careful with:** candidates who can't think of an example. They may be nervous, or modest. Offer one of your own and ask again.
+**Weak:** "It makes mistakes all the time, so you have to be careful."
+
+**If nothing comes to mind,** give everyone the same second try: "What kind of mistake would you expect in your own work, and how would you catch it?"
 
 ## 3. Something you learned
 
-**Ask:** "What do you understand better now than you did a year ago because you had AI to work with?"
+**Ask:** "What do you understand better than you did a year ago because you had AI to work with?"
 
-This is my favorite of the five. Curious people light up. They'll tell you about the evening they finally understood how their database plans a query, because they could keep asking. It's hard to prepare for, and it tells you what they do when nobody has assigned anything.
+**Strong:** "How our database plans a query. I kept asking why it had ignored an index until I could predict when it would. Then I fixed two slow reports without help."
 
-**Listen for:** detail, and enjoyment.
+**Weak:** "I've learned so much. It's like having an expert on call."
+
+**Follow up:** "Explain it to me." Two minutes is enough to hear whether it stuck.
 
 ## 4. Somebody you brought along
 
 **Ask:** "Who else works differently because of something you figured out?"
 
-**Listen for:** a name, or a role, and what that person does now. One engineer with a brilliant private setup makes one engineer faster. Someone who sat down with a doubtful teammate for an hour has done more than that.
+**Strong:** "Our tester. I showed her how I set up the migration, and she now runs the batches herself and has improved the instructions."
 
-**Leave room for:** people who've worked alone, or on a team where the tools were blocked. Ask what they'd teach first.
+**Weak:** "I posted my setup in the team channel."
+
+A brilliant setup that nobody else can use is the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem. Someone who has worked alone can tell you what they'd teach first, and to whom.
 
 ## 5. A decision that was yours
 
 **Ask:** "Tell me about a time you overruled it, or it talked you out of something."
 
-Either half is a good story. You're listening for someone who can say "I decided," give the reasons, and describe what happened next, including when the agent turned out to be right. If the word "I" has gone missing from the whole account, ask directly: "Which part of that was your call?"
+**Strong:** "It wanted to retry failed payments automatically. I said no, because our provider sometimes takes the money and then times out. I was right about that one. I was wrong about caching, and it changed my mind with a test."
+
+**Weak:** "We went with what it suggested, and it worked out fine."
+
+**Follow up:** "Which part of that was your call?"
 
 ## If they haven't had the chance
 
-Some excellent engineers have spent the last two years somewhere that didn't allow any of this. Don't score them zero on five questions. Ask what they've tried at home, what made them skeptical, and what evidence would change their mind. Someone who says "it kept missing daylight saving time in my scheduler, so here's how I'd test it" is already doing the job.
+Some excellent engineers work at companies that don't allow any of this, and experience is uneven even where it's allowed. When we [surveyed our engineers at Telepathy.ai](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are), over half were at the first of four stages.
 
-## The contradiction
+Replace the five questions with one, and score it the same way: "Pick something from your current work. What would you hand to an agent first, what would you keep, and how would you check it?" A strong answer names the part most likely to go wrong and says how they'd know.
 
-You may have noticed that every question is *about* AI, and that the candidate isn't using any. I'd ban it from the interview entirely. Hiring for a skill while forbidding people to demonstrate it is a contradiction, and I've made my case for it in [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md).
+## Before each new opening
+
+Run the questions past the current models, and replace any that no longer tell candidates apart. This set dates from December 2026.
+
+Candidates answer all of this without an assistant. [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md) explains that choice.
 
 ---
 
@@ -63,8 +85,8 @@ You may have noticed that every question is *about* AI, and that the candidate i
 **Quick Links:** [🔝 Back to Top](#hiring-for-an-ai-first-team) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related Topics:**
-- [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md) - *I hire for AI fluency and ban AI from the interview. Why that contradiction is worth living with*
-- [Ask Better Questions](./Ask_Better_Questions.md) - *How to use agents to ask what an experienced engineer would ask, and keep the decision yourself*
+- [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md) - *I hire for AI fluency, and I'd still leave the assistant outside*
+- [Ask Better Questions](./Ask_Better_Questions.md) - *Why every piece of agent output needs a person's name on it, and what that person owes the team*
 - [Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *From assessment through scaling*
 
 ---

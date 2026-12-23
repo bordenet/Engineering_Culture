@@ -33,9 +33,9 @@ Recent studies point in the same direction: AI improves throughput on well-scope
 
 | Finding | Source |
 |---------|--------|
-| **~26% productivity boost** from AI coding assistants (well-scoped tasks) | [IT Revolution](https://itrevolution.com/articles/new-research-reveals-ai-coding-assistants-boost-developer-productivity-by-26-what-it-leaders-need-to-know/) |
-| **19% slower** on complex tasks for experienced developers, despite perceiving speedups | [METR study via Ars Technica](https://arstechnica.com/ai/2025/07/study-finds-ai-tools-made-open-source-software-developers-19-percent-slower/) |
-| **60%+ of companies** now using AI across multiple functions | [McKinsey via LinkedIn](https://www.linkedin.com/pulse/5-ai-predictions-executives-cant-ignore-2026-dmitry-sverdlik-igqlf) |
+| **~26% more completed tasks** on average with AI coding assistants, with smaller gains for senior developers | [IT Revolution](https://itrevolution.com/articles/new-research-reveals-ai-coding-assistants-boost-developer-productivity-by-26-what-it-leaders-need-to-know/) |
+| **19% slower** in early 2025 for experienced developers in codebases they knew well, despite perceiving speedups ([METR's 2026 follow-up](../SDLC/What_to_Estimate_When_Code_Is_Cheap.md#measure-your-own-speedup) points the other way) | [METR study via Ars Technica](https://arstechnica.com/ai/2025/07/study-finds-ai-tools-made-open-source-software-developers-19-percent-slower/) |
+| **More than two-thirds** of survey respondents say their organizations use AI in more than one business function | [McKinsey, The State of AI 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025) |
 
 The [International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers) documents the rapid capability trajectory. [Claude Opus 4.6](https://www.anthropic.com/news/claude-opus-4-6) demonstrates what's now possible with extended thinking and improved reasoning.
 
@@ -51,7 +51,7 @@ Define structure upfront. Let AI handle implementation details. The conformity t
 
 ### Automated Verification at Every Layer
 
-Tests are necessary but not sufficient. Static analysis, linting, type checking, and custom diffing tools catch what tests miss. The goal: **[machines verify machines](https://github.com/bordenet/superpowers-plus/blob/main/skills/engineering/code-review-battery/skill.md), humans review outcomes.**
+Tests are necessary but not sufficient. Static analysis, linting, type checking, and custom diffing tools catch what tests miss. The goal: **[machines verify machines](https://github.com/bordenet/superpowers-plus/blob/main/skills/engineering/code-review-battery/skill.md), humans review outcomes.** People still choose the questions the machines check, and [Ask Better Questions](../Culture/Ask_Better_Questions.md) is about finding them.
 
 I learned this the hard way. I built project-diff tools that caught divergence across 9 repositories, problems that tests alone would never surface. The lesson: if you're relying solely on test coverage to validate AI-generated code, you're missing entire categories of issues.
 
@@ -75,7 +75,7 @@ But here's the caveat: **compounding works in both directions.** Sloppy prompts,
 
 ### Speed vs. Quality Trade-offs Are Real
 
-Know when you're prototyping (accept risk) vs. shipping (mitigate it). The 16-26% velocity gains are real, for the right contexts. The 10-19% slowdown on complex logic is also real. In my experience, pretending otherwise leads to either over-engineering prototypes or under-reviewing production code.
+Know when you're prototyping (accept risk) vs. shipping (mitigate it). The gains in that table are real, for the right contexts. So was the early-2025 slowdown for experts in code they knew well, though the tools have changed a good deal since. In my experience, pretending otherwise leads to either over-engineering prototypes or under-reviewing production code.
 
 ## What's Next
 
