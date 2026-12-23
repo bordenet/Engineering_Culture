@@ -46,7 +46,7 @@ The misses are the useful part. For each one, write down the question that would
 
 Look at the pattern, too. If four of the ten come down to the same question, bring it to your next quarterly COE review. It may point to a gap in how the team designs and tests, and a longer prompt won't fix that.
 
-Keep the set, because you'll want it again. In [an October 2026 study](https://arxiv.org/abs/2610.13668) of code review agents, the best setup caught about 72% of the benchmark's known bugs in its top five findings. The same researchers got 48% from a model released roughly five months earlier. Results dropped on private company code, which is a good reason to test on your own. Ten incidents is a small sample, but run it with every new model, and give the agent more room as it earns it.
+Keep the set, because you'll want it again. In [an October 2026 study](https://arxiv.org/abs/2610.13668) of code review agents, the best setup caught about 72% of the known bugs in a public benchmark in its top five findings. The same researchers got 48% from a model released roughly five months earlier. Results dropped on private company code, which is a good reason to test on your own. Ten incidents is a small sample, but run it with every new model, and give the agent more room as it earns it.
 
 ## Keep the Decision
 

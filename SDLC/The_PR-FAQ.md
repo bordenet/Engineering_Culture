@@ -296,7 +296,7 @@ The FAQ section addresses hard questions and hidden assumptions. Often more valu
 
 ## Complete Annotated Example
 
-Below is a complete PR-FAQ example with annotations explaining why each element works. First, read the PR-FAQ as a reader would see it, then walk through the dissection.
+Below is a complete press release, the "PR" half, with annotations explaining why each element works. First, read it as a reader would see it, then walk through the dissection.
 
 <details>
 <summary><strong>📄 Read the full PR-FAQ first (click to expand)</strong></summary>

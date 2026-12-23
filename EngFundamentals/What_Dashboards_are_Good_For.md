@@ -73,7 +73,7 @@ We didn't fix availability by staring at dashboards harder. We fixed it by using
 
 **🏠 [Engineering Culture](../README.md)** → **📂 [Engineering Fundamentals](../README.md#engineering-fundamentals)** → **📄 What Dashboards Are Good For**
 
-**Quick Links:** [🔝 Back to Top](#what-dashboards-are-good-for-and-what-theyre-not) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
+**Quick Links:** [🔝 Back to Top](#-what-dashboards-are-good-for-and-what-theyre-not) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related in This Series:**
 - [How to Construct a Useful Dashboard](./How_to_Construct_a_Useful_Dashboard.md) - *Practical implementation guide*

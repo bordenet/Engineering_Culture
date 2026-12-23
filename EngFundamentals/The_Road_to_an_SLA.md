@@ -169,7 +169,7 @@ Example:
 Commitment: 99.9% API availability during business hours
 Measurement: Monthly rolling window, business hours (8 AM - 6 PM local time)
 Exclusions: Scheduled maintenance with 48-hour notice
-Remedy: 10% service credit for each 0.1% below target
+Remedy: 10% service credit for each 0.1% below target, up to 100% of the monthly fee
 ```
 
 ## The Buffer Zone: Why SLOs Should Exceed SLAs
@@ -258,7 +258,7 @@ Start with measurement, build operational confidence through SLOs, then make com
 
 **🏠 [Engineering Culture](../README.md)** → **📂 [Engineering Fundamentals](../README.md#engineering-fundamentals)** → **📄 The Road to an SLA**
 
-**Quick Links:** [🔝 Back to Top](#the-road-to-an-sla-from-metrics-to-customer-commitments) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
+**Quick Links:** [🔝 Back to Top](#the-road-to-an-sla-from-metrics-to-customer-commitments) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related in This Series:**
 - [SOA & Microservices](./SOA_and_Microservices.md) - *Understanding service architectures that need SLAs*

@@ -199,7 +199,7 @@ Dashboards exist to tell you what your system is doing. As your business scales 
 
 **🏠 [Engineering Culture](../README.md)** → **📂 [Engineering Fundamentals](../README.md#engineering-fundamentals)** → **📄 How to Construct a Useful Dashboard**
 
-**Quick Links:** [🔝 Back to Top](#how-to-construct-a-useful-dashboard) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
+**Quick Links:** [🔝 Back to Top](#-how-to-construct-a-useful-dashboard) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related in This Series:**
 - [What Dashboards Are Good For](./What_Dashboards_are_Good_For.md) - *Understanding dashboard purpose and limitations*

@@ -42,12 +42,12 @@ Some ladders have picked up a line like this in the last couple of years. Take i
 
 ## One year, read both ways
 
-Take a hypothetical year. The engineer who knows a partner integration best wrote three design documents for complex features, and redid one of them after support saw it. They shipped one mid-sized feature late, and spent the spring on a complaint from that partner that nobody could pin down. It turned out to be three separate faults, and two other engineers fixed two of them from this engineer's notes.
+Take a hypothetical year. The engineer who knows a partner integration best wrote three design documents for complex features, and redid one of them after support saw it. They shipped one large feature late, and spent the spring on a complaint from that partner that nobody could pin down. It turned out to be three separate faults, and two other engineers fixed two of them from this engineer's notes.
 
 | Line | Old wording | New wording |
 |:--|:--|:--|
 | Design | Met. Three clear documents. | Not shown. Support wasn't asked until one design was finished, and it had to be redone. |
-| Delivery | Not met. One feature, mid-sized and late. | Met. A vague complaint became three clear faults. |
+| Delivery | Not met. One large feature, and it was late. | Met. A vague complaint became three clear faults. |
 | Expertise | Met. Knows the partner integration better than anyone. | Met. Two other engineers fixed faults in it from this engineer's notes. |
 
 The old wording says this engineer writes well and delivered late. The new wording says they can be trusted with a harder problem, and that they should spend more time with the people their designs affect. A manager can act on that. The late feature still matters, so find out why it was late. One year isn't a promotion case either way.

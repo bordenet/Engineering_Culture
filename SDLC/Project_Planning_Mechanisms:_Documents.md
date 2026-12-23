@@ -219,7 +219,7 @@ These sources provide frameworks for effective project planning and documentatio
 
 **🏠 [Engineering Culture](../README.md)** → **📂 [SDLC](../README.md#sdlc)** → **📄 Project Planning Mechanisms: Documents**
 
-**Quick Links:** [🔝 Back to Top](#sdlc-project-planning-mechanisms-a-practical-guide-to-documents) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
+**Quick Links:** [🔝 Back to Top](#-sdlc-project-planning-mechanisms-a-practical-guide-to-documents) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related in This Series:**
 - [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
