@@ -158,7 +158,7 @@ The discipline of the One-Pager pays off: clearer proposals, faster decisions, f
 **Related in This Series:**
 - [Project Planning Documents](./Project_Planning_Mechanisms:_Documents.md) - *Choosing the right document type*
 - [The PR-FAQ Mechanism](./The_PR-FAQ.md) - *Working backwards from customer value*
-- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
+- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
 
 **Related Topics:**
 - [Professional Writing Tips](../Culture/Professional_Writing_Tips.md) - *Writing techniques for maximum impact*

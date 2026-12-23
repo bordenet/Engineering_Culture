@@ -18,7 +18,7 @@ Three weeks later, p90 latency increased but there were no failures. Every SDK c
 
 However, did we solve the right problem? The coding agent decided to address the timeouts. The reviewer determined the new code was technically correct, and the tests answered the question they were specifically written to answer. "What happens to the service once it starts to degrade?" was a question never asked, and each green check made it look as though somebody else had thought about it.
 
-Before AI, an engineer (and even more likely a reviewer) would probably have considered that question from experience. Understanding the context, reading the code around it, and wondering why someone had picked three retries in the first place all take time, and that’s where healthy doubt creeps in. My question is whether your coding agents or code reviewer agents are sophisticated and reliable enough to cover you and your team.
+An experienced engineer or reviewer might well have asked it, given the time. Understanding the context, reading the code around it, and wondering why someone had picked three retries in the first place all take time, and that’s where healthy doubt creeps in. My question is whether your coding agents or code reviewer agents are sophisticated and reliable enough to cover you and your team.
 
 ## Ask Before You Fix
 
@@ -40,13 +40,13 @@ Where do questions like those come from? Experience, mostly, and your team has a
 
 Do this only for incidents that resulted from a code regression, where something worked, a code change was merged, and then it didn't. Those come with a diff that a reviewer could have stopped. Leave out capacity problems, vendor outages, configuration mistakes, and operator error, where there was no code change to catch. Our retry limit qualifies.
 
-Pick ten, if you have that many. For each one, check out the code as it was just before the merge, so the agent can't read the fix or the write-up. Give your reviewer agent what a reviewer had that day, and nothing written since. Run it a few times, because the answers will vary. Then compare what it said with the COE. Did it raise the actual failure? Would it have stopped the merge, or was it the ninth comment?
+Pick ten, if you have that many, and set two of them aside before you start. For each one, check out the code as it was just before the merge, so the agent can't read the fix or the write-up. Give your reviewer agent what a reviewer had that day, and nothing written since. Run it a few times, because the answers will vary. Then compare what it said with the COE. Did it raise the actual failure? Would it have stopped the merge, or was it the ninth comment?
 
-The misses are the useful part. For each one, write down the question that would have caught it. "What happens when this dependency is slow instead of down?" does more for your reviewer agent than "be careful with retries." [Add the question to its instructions](../AIEngineering/The_Evolution_of_AI-First_Thinking.md#human-ai-feedback-loops) and run the set again, with some harmless changes mixed in to make sure it hasn't started objecting to everything. Hold two incidents back until the end, so you can tell a better reviewer from one that has learned your ten answers.
+The misses are the useful part. For each one, write down the question that would have caught it. "What happens when this dependency is slow instead of down?" does more for your reviewer agent than "be careful with retries." [Add the question to its instructions](../AIEngineering/The_Evolution_of_AI-First_Thinking.md#human-ai-feedback-loops) and run the set again, with some harmless changes mixed in to make sure it hasn't started objecting to everything. Then try the two you set aside. They'll help you tell a better reviewer from one that has learned your answers.
 
 Look at the pattern, too. If four of the ten come down to the same question, bring it to your next quarterly COE review. It may point to a gap in how the team designs and tests, and a longer prompt won't fix that.
 
-Keep the set, because you'll want it again. In [an October 2026 study](https://arxiv.org/abs/2610.13668) of code review agents, the best setup caught about 72% of known bugs in its top five findings. The same researchers got 48% from a model released roughly five months earlier. Results dropped on private company code, which is a good reason to test on your own. Ten incidents is a small sample, but run it with every new model, and give the agent more room as it earns it.
+Keep the set, because you'll want it again. In [an October 2026 study](https://arxiv.org/abs/2610.13668) of code review agents, the best setup caught about 72% of the benchmark's known bugs in its top five findings. The same researchers got 48% from a model released roughly five months earlier. Results dropped on private company code, which is a good reason to test on your own. Ten incidents is a small sample, but run it with every new model, and give the agent more room as it earns it.
 
 ## Keep the Decision
 

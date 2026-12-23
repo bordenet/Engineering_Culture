@@ -534,7 +534,7 @@ The hardest part isn't writing. It's killing projects when the PR-FAQ reveals th
 **Related in This Series:**
 - [Project Planning Documents](./Project_Planning_Mechanisms:_Documents.md) - *Complete guide to planning documents*
 - [The One-Pager](./The_One-Pager.md) - *Quick decision-making documentation*
-- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
+- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
 
 **Related Topics:**
 - [Mechanisms: Building Self-Correcting Systems](./Mechanisms:_Building_Self-Correcting_Systems.md) - *Amazon's systematic approach*

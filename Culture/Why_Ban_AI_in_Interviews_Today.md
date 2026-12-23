@@ -4,11 +4,11 @@
 
 I want to hire people who use AI every day. I also want AI banned from the interview: every live round, from the first phone screen to the last conversation.
 
-Those two pull against each other, and I chose them both. The live rounds show me what a person notices, questions, and decides without help. A conversation about their past work tells me how they use AI. That split has a price, so here it is.
+Those two pull against each other, and I chose them both. The live rounds show me what a person notices, questions, and decides without help. A conversation about their past work tells me how they use AI.
 
 ## What I give up
 
-I don't get to watch a candidate direct an assistant, check its work, or overrule it. That's a large part of the job now. I can ask about it, and I have [five questions](./Hiring_for_an_AI-First_Team.md) that do, but hearing about a skill is weaker evidence than seeing it.
+I don't get to watch a candidate direct an assistant, check its work, or overrule it. That's a large part of the job now. I can ask about it, and every candidate has to pass [five questions](./Hiring_for_an_AI-First_Team.md) that do, but hearing about a skill is weaker evidence than seeing it.
 
 ## What I get
 
@@ -20,7 +20,7 @@ It should be possible to score that with the assistant in the room. Until two in
 
 ## The case against me
 
-The strongest objection is that I'm testing people under conditions they'll never work in. Meta makes that argument for its [pilot of interviews with an AI assistant built in](https://coderpad.io/blog/hiring-developers/ai-in-the-interview-is-not-cheating-it-is-the-job-according-to-meta/), as told by the company that supplies the software. Google is [reported to be running a pilot](https://careers.northeastern.edu/blog/2026/05/13/googles-ai-assisted-coding-interview-2026-guide/) of its own. They may well be right before I am. A company that runs thousands of interviews can find out whether its scores mean anything. A team that hires six people a year has much less to learn from.
+The strongest objection is that I'm testing people under conditions they'll never work in. In October 2025, Meta made that argument for a [pilot of interviews with an AI assistant built in](https://coderpad.io/blog/hiring-developers/ai-in-the-interview-is-not-cheating-it-is-the-job-according-to-meta/), as told by the company that supplies the software. In May 2026, Google was [reported to be running one](https://careers.northeastern.edu/blog/2026/05/13/googles-ai-assisted-coding-interview-2026-guide/), too. They may well be right before I am. A company that runs thousands of interviews can find out whether its scores mean anything. A team that hires six people a year has much less to learn from.
 
 Others would allow a little: syntax, say, but no design. I like the instinct, but it punishes the wrong person. The careful candidate stays well back from the line and looks slow, while someone else reads the rule generously. A complete ban fits in one sentence, and nobody has to guess where the line is.
 
@@ -30,11 +30,11 @@ Candidates should hear about it before they apply, along with the reason and wha
 
 > We use AI all day here, and we'd like you to leave it out of our conversations. We know that's an odd thing to ask. It means we won't see how you work with it, so please tell us. We'd like to get to know how you think first. If you need an accommodation, let us know at any point and we'll work it out together.
 
-The accommodation is a real offer. Some assistive technology includes AI, employers have [legal duties](https://www.eeoc.gov/laws/guidance/job-applicants-and-ada) here, and the ban doesn't override them. Settle that with your HR or legal partner beforehand, so that no interviewer has to improvise.
+The accommodation is a real offer. Some assistive technology includes AI, employers in the United States have [legal duties](https://www.eeoc.gov/laws/guidance/job-applicants-and-ada) here, and the ban doesn't override them. Settle that with your HR or legal partner beforehand, so that no interviewer has to improvise.
 
 They're owed the same candor from us. If we use AI to sort applications or summarize notes, we should say so, and a person should make the decision.
 
-They're also owed an interview worth having. Reciting an algorithm from memory tells you nothing you need to know. Solve something together, with the documentation open, and change a requirement halfway through.
+They're also owed an interview worth having. Reciting an algorithm from memory says little about the job. Solve something together, with the documentation open, and change a requirement halfway through.
 
 And they're owed the benefit of the doubt. A long pause and a glance to the side might be a hidden assistant. It might be nerves, a second language, or a page of careful notes. Ask one more question about what they just said, and then another. Write down what you heard and leave your suspicions out of it.
 
@@ -42,7 +42,15 @@ And they're owed the benefit of the doubt. A long pause and a glance to the side
 
 Write this policy with an expiry date and make somebody renew it every six months, on the evidence. The renewal question is this: can two interviewers now watch the same person work with an assistant and agree, for good reasons, on whether that person was directing the work or going along with it?
 
-You can test that without risking anyone's job prospects. Ask a few people who already work with you to do a short exercise with the same assistant. Have two interviewers separately score what each person asked for, checked, and threw away. If the scores agree, and they tell you something the ban was hiding, lift it.
+You can test that without risking anyone's job prospects. Ask at least eight people who already work with you to volunteer, including some who are new to this, and promise that the results will never touch a performance review. Each does the same short exercise with the same assistant. Two interviewers who don't work with them score separately, using the [strong, mixed, and weak key](./Hiring_for_an_AI-First_Team.md), on what each person asked for, checked, and threw away.
+
+It passes when all three of these are true:
+
+1. The two interviewers give the same score to at least seven of the eight, and are never two levels apart.
+2. The scores fit what their own leads already know about how those people work. Two interviewers can agree and both be wrong.
+3. Watching showed them something about how people direct or check an assistant that a conversation about past work had missed.
+
+Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot. For your next few openings, tell every candidate about it beforehand, keep the rounds you have, and add one short exercise with an assistant. Lift the ban when that exercise has changed your mind about people, for reasons that both interviewers can point to.
 
 I expect a great deal about this work to change by the end of 2027, and I expect this ban to be part of it. I'll be glad to delete it.
 
@@ -56,7 +64,7 @@ I expect a great deal about this work to change by the end of 2027, and I expect
 
 **Related Topics:**
 - [Ask Better Questions](./Ask_Better_Questions.md) - *Why every piece of agent output needs a person's name on it, and what that person owes the team*
-- [Hiring for an AI-First Team](./Hiring_for_an_AI-First_Team.md) - *Five structured questions, with examples of strong and weak answers*
+- [Hiring for an AI-First Team](./Hiring_for_an_AI-First_Team.md) - *Five structured questions, and the bar for passing them*
 - [Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *From assessment through scaling*
 
 ---

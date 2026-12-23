@@ -186,7 +186,7 @@ Each element strengthens the others:
 
 ### Process Metrics  
 - **Lead time** (idea to production)
-- **Cycle time** (start to finish for individual work items, and [a better forecast than story points](../SDLC/What_to_Estimate_When_Code_Is_Cheap.md))
+- **Cycle time** (start to finish for individual work items)
 - **Change failure rate** (how often changes cause problems)
 - **Recovery time** (how quickly problems get resolved)
 
@@ -235,7 +235,8 @@ The magic happens when all three work together: great people designing effective
 
 **Related Topics:**
 - [Mechanisms: Building Self-Correcting Systems](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md) - *Framework for organizational improvement*
-- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
+- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
+- [What Should We Estimate When Code Is Cheap?](../SDLC/What_to_Estimate_When_Code_Is_Cheap.md) - *Forecasting with cycle time*
 - [What AI-First Engineering Looks Like](../AIEngineering/What_AI-First_Engineering_Looks_Like.md) - *AI as technology amplifier in practice*
 - [Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *Scaling AI adoption through mechanisms*
 

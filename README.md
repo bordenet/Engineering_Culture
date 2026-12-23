@@ -13,7 +13,12 @@ Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis),
 
 **Acknowledgments**: I've been lucky to learn from great mentors at Amazon and iStreamPlanet, and from teammates across every company I've worked with who challenged my thinking and made me better. I publish these essays to help engineering leaders think through these problems before they show up in production.
 
-**New here?** Start with [What AI-First Engineering Looks Like](AIEngineering/What_AI-First_Engineering_Looks_Like.md), then [Heroics Are a Warning Sign](Culture/Heroics_Are_a_Warning_Sign.md).
+**New here?** Start with [What AI-First Engineering Looks Like](AIEngineering/What_AI-First_Engineering_Looks_Like.md), then [Heroics Are a Warning Sign](Culture/Heroics_Are_a_Warning_Sign.md). If you have something specific in mind:
+
+* **Planning a product:** [What vs. How](SDLC/Understanding_What_vs_How.md), then [What Should We Estimate When Code Is Cheap?](SDLC/What_to_Estimate_When_Code_Is_Cheap.md)
+* **Hiring:** [Hiring for an AI-First Team](Culture/Hiring_for_an_AI-First_Team.md) and [Why I'd Ban AI in Interviews Today](Culture/Why_Ban_AI_in_Interviews_Today.md)
+* **Developing people:** [Growing Engineering Judgment](Culture/Growing_Engineering_Judgment.md) and [Constructive Feedback](Culture/Constructive_Feedback_SBI_Model.md)
+* **Running production:** [The Myth of "Hypercare"](Culture/The_Myth_of_Hypercare.md) and [How to Construct a Useful Dashboard](EngFundamentals/How_to_Construct_a_Useful_Dashboard.md)
 
 ## AI Engineering
 * [What AI-First Engineering Looks Like](AIEngineering/What_AI-First_Engineering_Looks_Like.md) - *The mindset shift behind effective AI-native teams, and the anti-patterns that stall adoption*
@@ -28,7 +33,7 @@ Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis),
 
 ### People and careers
 * [Growing Engineering Judgment When AI Writes the Code](Culture/Growing_Engineering_Judgment.md) - *A letter to an engineer about two years in, with a note for their manager*
-* [Hiring for an AI-First Team](Culture/Hiring_for_an_AI-First_Team.md) - *Five structured questions, with examples of strong and weak answers*
+* [Hiring for an AI-First Team](Culture/Hiring_for_an_AI-First_Team.md) - *Five structured questions, and the bar for passing them*
 * [Why I'd Ban AI in Interviews Today](Culture/Why_Ban_AI_in_Interviews_Today.md) - *I hire for AI fluency, and I'd still leave the assistant outside*
 * [A Career Ladder Is a Compass](Culture/A_Career_Ladder_Is_a_Compass.md) - *What to do with the lines that AI has made too easy to satisfy*
 * [Constructive Feedback: The SBI Model](Culture/Constructive_Feedback_SBI_Model.md) - *How to give feedback that develops people instead of triggering their defenses*
@@ -49,13 +54,13 @@ Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis),
 * [Clear Communication: Avoiding Weasel Words and Clichés](Culture/Weasel_Words.md) - *Eliminate imprecise language and build a culture where ideas are judged on merit, not clever phrasing*
 
 ## SDLC
-* [What vs. How: The Critical Distinction in Engineering Leadership](SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
+* [What vs. How: The Critical Distinction in Engineering Leadership](SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
 * [Mechanisms: Building Self-Correcting Systems](SDLC/Mechanisms:_Building_Self-Correcting_Systems.md) - *How to replace ad-hoc processes with systems that find and fix their own problems*
 * [Project Planning: A Practical Guide to Documents](SDLC/Project_Planning_Mechanisms:_Documents.md) - *Know which document to create, when to use it, and why it matters in the age of AI-generated specs*
 * [Project Planning: The PR-FAQ Mechanism](SDLC/The_PR-FAQ.md) - *Amazon's "Working Backwards" approach: when to use this powerful tool and when to skip it*
 * [Distilling Clarity: The One-Pager](SDLC/The_One-Pager.md) - *A forcing function for clarity - if you can't fit it on one page, you don't understand it well enough*
-* [What Should We Estimate When Code Is Cheap?](SDLC/What_to_Estimate_When_Code_Is_Cheap.md) - *Why faster coding barely moves the delivery date, and what does*
-* [Which Agile Rituals Still Earn Their Place?](SDLC/Which_Agile_Rituals_Still_Earn_Their_Place.md) - *Sixteen hours a week that one team could get back, and the meetings worth protecting*
+* [What Should We Estimate When Code Is Cheap?](SDLC/What_to_Estimate_When_Code_Is_Cheap.md) - *Why much faster coding moves the delivery date less than you'd hope*
+* [Which Agile Rituals Still Earn Their Place?](SDLC/Which_Agile_Rituals_Still_Earn_Their_Place.md) - *Which meetings to shrink, which to protect, and how to count what you save*
 
 ## Engineering Fundamentals
 * [SOA & Microservices: Clearing the Confusion](EngFundamentals/SOA_and_Microservices.md) - *Why understanding Service-Oriented Architecture is a prerequisite to getting microservices right*

@@ -2,9 +2,9 @@
 
 *What a rescue tells you about the system that needed one*
 
-At iStreamPlanet, a few people [took on all the alarms themselves](../EngFundamentals/How_to_Construct_a_Useful_Dashboard.md#phase-5-implement-production-alerting). They burned out, and the alarms kept coming. What worked was spreading the load, and those same people helped lead us there.
+At iStreamPlanet, the people who [took on all the alarms themselves](../EngFundamentals/How_to_Construct_a_Useful_Dashboard.md#phase-5-implement-production-alerting) burned out.
 
-Teams review failures. A rescue usually gets a thank-you message, so the thing that made it necessary is still there the next time. Review the rescue too. The example below is fictional and uses roughly the shape of a [COE](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#blameless-post-incident-review). The incident under review is that it took a hero.
+Teams review failures. A rescue usually gets a thank-you message, so the thing that made it necessary is still there the next time. Review the rescue too. This fictional one uses roughly the shape of a [COE](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#blameless-post-incident-review), and the incident under review is that it took a hero.
 
 ---
 
@@ -22,7 +22,7 @@ Sam was on call. Sam did everything the runbook said. The runbook says "restart 
 
 **Where we got lucky**
 
-Elena looked at her phone. (Google's [example postmortem](https://sre.google/sre-book/example-postmortem/) has this heading. Borrow it.)
+Elena looked at her phone. If she'd left it in her coat, orders would have been stuck until Monday. Google's [example postmortem](https://sre.google/sre-book/example-postmortem/) has a heading for luck, and this is what it's for.
 
 **Impact**
 
@@ -38,21 +38,21 @@ The knowledge was in one place. Nobody hid it, and Elena would happily have told
 
    Owner: Elena, for thirty minutes. Due Wednesday.
 
-2. *Have Sam do it.* Same failure, test environment, a quiet afternoon. Elena may watch and may not touch the keyboard. Wherever Sam gets stuck, fix the runbook, the access, or the test environment. Then have an agent try the same drill and write down how far it gets. It will improve, and the team will know when it's ready to take the first ten minutes of a real one.
+2. *Have Sam do it.* Same failure, test environment, a quiet afternoon. Elena may watch and may not touch the keyboard. Wherever Sam gets stuck, fix the runbook, the access, or the test environment.
 
    Owner: Sam. Due next Thursday.
 
-3. *Make the order stop mattering.* Two changes. Each service waits for the ones it depends on instead of failing when they aren't up yet. The warehouse checks every order's ID and ignores one it already has, so sending an order twice does no harm. After that, a cold restart in any order is safe, and most of the runbook can go.
+3. *Make the order stop mattering.* Two changes. Each service waits for the ones it depends on instead of failing when they aren't up yet. The warehouse checks every order's ID and ignores one it already has, so sending an order twice does no harm. If that works, the order stops mattering and most of the runbook can go.
 
-   Owner: one engineer, by name, who isn't Elena. Two weeks, starting Monday. The returns report moves back two weeks to make room, and the product manager has agreed. It's done when Sam restarts the services in three different orders in the test environment and every order ships once.
+   Owner: one engineer, by name, who isn't Elena. Two weeks, starting Monday. The returns report moves back two weeks to make room, and the product manager has agreed. It's done when Sam has restarted the three services in all six orders in the test environment, and killed each one partway through, and every order has shipped exactly once.
 
-4. *Find the next one.* Ask everybody whose vacation makes them nervous. Count the daytime rescues, too: the only person who can repair the team's agent setup, and the reviewer who reads twice their share because so much more is being written.
+4. *Find the next one.* Ask everybody whose vacation makes them nervous. Count the daytime rescues, too: the [only person who can repair the team's agent setup](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf), and the reviewer who reads twice their share because so much more is being written.
 
    Owner: the engineering manager. Due at the next one-on-ones.
 
 ---
 
-Read the review out to the team, and start with what went well. In a month, when action 3 is done, thank that engineer in front of the same people. It won't make as good a story as Saturday night, so tell it on purpose.
+Read the review out to the team, and start with what went well. When action 3 is done, thank that engineer in front of the same people. It won't make as good a story as Saturday night, so tell it on purpose.
 
 ---
 

@@ -1,16 +1,20 @@
 # Hiring for an AI-First Team
 
-*Five structured questions, with examples of strong and weak answers*
+*Five structured questions, and the bar for passing them*
 
-Use this guide to find engineers who are curious about AI, learn from it, and stay responsible for the result. ([Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are) covers why that matters.) A list of tools on a résumé won't tell you. A conversation about real work will tell you a good deal.
+If you aren't fluent in AI by now, you aren't competitive for an engineering job on my team, full stop. That goes for every level.
 
-Ask every candidate the same five questions and allow about ten minutes for each. Interviewers score alone, before they compare notes:
+Fluent doesn't mean knowing a lot of tools. It means you can say what you handed over, what you kept, and how you checked the result. This guide tests for that. ([Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are) covers why it matters to the rest of the team.)
+
+Ask every candidate the same five questions, and allow about ten minutes for each. Real work from anywhere counts, including side projects and open source, so an employer that doesn't allow AI doesn't rule anybody out. Say all of this in the job posting. Interviewers score alone, before they compare notes:
 
 - **Strong:** a specific piece of work, a decision the candidate made, the reason for it, and how they checked the result.
-- **Mixed:** a specific piece of work, with the decision or the check still missing after a follow-up.
+- **Mixed:** a specific piece of work, with the decision or the check still missing after the follow-up. Expect most first answers to land here.
 - **Weak:** opinions about AI, or a result with no account of who decided anything.
 
-Enthusiasm and polish don't score. A quiet, exact answer beats an excited, vague one.
+**To pass, a candidate needs Strong on at least three of the five, including questions 2 and 5, and no Weak on any.** Those two show whether someone checks the work and owns the call.
+
+Enthusiasm and polish don't score. Neither does a well-rehearsed first answer, and since these questions are public, some will be rehearsed. Ask the follow-up every time, and score what you hear after it.
 
 The structure matters. A [major re-analysis of hiring research](https://www.siop.org/tip-article/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/) found that structured interviews predict job performance better, on average, than any other method it compared. The results also varied a good deal from one interview to the next, so treat these five questions as a starting point and check your scores against how people do once they've joined.
 
@@ -18,11 +22,11 @@ The structure matters. A [major re-analysis of hiring research](https://www.siop
 
 **Ask:** "Tell me about something you built recently where AI did a good share of the work."
 
-**Strong:** "We moved 2,000 tests to a new framework. I had it do forty first and read every one. It handled the simple ones well, so I gave it those. I kept the payment tests, because I couldn't have explained a mistake in them."
+**Strong:** "We moved 2,000 tests to a new framework. I had it do forty first, from the messiest corner of the suite, and read every one. If it could handle those, I'd trust it with the rest. I kept the payment tests myself, because a silent mistake there costs customers money."
 
-**Weak:** "It wrote about 90% of the code, and we finished in a week."
+**Weak:** "It wrote about 90% of the code, and we finished early."
 
-**Follow up:** "What would you hand over now that you didn't then?"
+**Follow up:** "What did you see in the first batch that changed how you did the rest?"
 
 ## 2. Something it got wrong
 
@@ -32,7 +36,7 @@ The structure matters. A [major re-analysis of hiring research](https://www.siop
 
 **Weak:** "It makes mistakes all the time, so you have to be careful."
 
-**If nothing comes to mind,** give everyone the same second try: "What kind of mistake would you expect in your own work, and how would you catch it?"
+**Follow up:** "Take me through the last one you caught. What did you see first?" "Nothing comes to mind" is a Weak. Anyone who uses AI for real work has one of these stories.
 
 ## 3. Something you learned
 
@@ -42,37 +46,41 @@ The structure matters. A [major re-analysis of hiring research](https://www.siop
 
 **Weak:** "I've learned so much. It's like having an expert on call."
 
-**Follow up:** "Explain it to me." Two minutes is enough to hear whether it stuck.
+**Follow up:** "Explain it to me." Then change one detail and ask what would happen.
 
 ## 4. Somebody you brought along
 
 **Ask:** "Who else works differently because of something you figured out?"
 
-**Strong:** "Our tester. I showed her how I set up the migration, and she now runs the batches herself and has improved the instructions."
+**Strong:** "Our tester. I showed her how I set up the migration, and she now runs the batches herself."
 
 **Weak:** "I posted my setup in the team channel."
 
-A brilliant setup that nobody else can use is the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem. Someone who has worked alone can tell you what they'd teach first, and to whom.
+**Follow up:** "What did they change about it once it was theirs?"
+
+A brilliant setup that nobody else can use is the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem. If someone has only worked alone, ask what they'd teach a teammate first, and score that.
 
 ## 5. A decision that was yours
 
 **Ask:** "Tell me about a time you overruled it, or it talked you out of something."
 
-**Strong:** "It wanted to retry failed payments automatically. I said no, because our provider sometimes takes the money and then times out. I was right about that one. I was wrong about caching, and it changed my mind with a test."
+**Strong:** "It wanted to cache customer permissions for an hour. I said no, because when somebody leaves, their access has to end right away. It did talk me out of a second database, with a load test."
 
 **Weak:** "We went with what it suggested, and it worked out fine."
 
-**Follow up:** "Which part of that was your call?"
+**Follow up:** "What would have had to be different for you to decide the other way?"
 
-## If they haven't had the chance
+## Two answers that are easy to misjudge
 
-Some excellent engineers work at companies that don't allow any of this, and experience is uneven even where it's allowed. When we [surveyed our engineers at Telepathy.ai](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are), over half were at the first of four stages.
+**Polished, and Mixed at best:** "I treat AI as a junior partner. On the migration I defined clear guardrails, validated its output at every stage, and we shipped three weeks early." Every phrase is right, and there's nothing in it you could check. Ask what one of the guardrails stopped. If the answer is another principle, the score stays where it is.
 
-Replace the five questions with one, and score it the same way: "Pick something from your current work. What would you hand to an agent first, what would you keep, and how would you check it?" A strong answer names the part most likely to go wrong and says how they'd know.
+**Clumsy, and Strong:** "It was kind of a mess, honestly. The date tests all passed and I didn't believe it, so I set the clock to February 29 and half of them should've failed. They didn't. So I did the date ones by hand." There's a doubt, a check, a result, and a decision, all in one untidy answer.
+
+Have your interviewers score these two before their first real candidate, and talk about any difference.
 
 ## Before each new opening
 
-Run the questions past the current models, and replace any that no longer tell candidates apart. This set dates from December 2026.
+Give the questions and follow-ups to a current model and read its answers. If one of them would score Strong, rewrite the follow-up. Once people have been in the job for six months, compare their scores with how they're doing, and drop any question that told you nothing. This set dates from December 2026.
 
 Candidates answer all of this without an assistant. [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md) explains that choice.
 

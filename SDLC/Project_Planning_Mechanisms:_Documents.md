@@ -43,7 +43,7 @@ Quick reference for the most common planning documents:
 Four principles that apply to every document type:
 
 1. **Less is more**: Every document should earn its existence by preventing more confusion than it creates
-2. **Stay in your lane**: Product defines the "why" and "what," Engineering owns the "how" (more in [What vs. How](./Understanding_What_vs_How.md))
+2. **Stay in your lane**: Product defines the "why" and "what," Engineering owns the "how," and either can [challenge the other with evidence](./Understanding_What_vs_How.md)
 3. **Write for outcomes**: Documents succeed when they help ship the right thing, not when they're "complete"
 4. **Maintain one source of truth**: Overlapping documents breed contradictions
 
@@ -222,7 +222,7 @@ These sources provide frameworks for effective project planning and documentatio
 **Quick Links:** [🔝 Back to Top](#sdlc-project-planning-mechanisms-a-practical-guide-to-documents) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related in This Series:**
-- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
+- [Understanding What vs How](./Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
 - [The PR-FAQ Mechanism](./The_PR-FAQ.md) - *Detailed walkthrough of Amazon's working backwards approach*
 - [The One-Pager](./The_One-Pager.md) - *Quick decision-making documentation*
 

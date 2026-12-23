@@ -123,7 +123,7 @@ These books shaped how I think about precise communication in engineering organi
 
 **Related Topics:**
 - [Project Planning Documents](../SDLC/Project_Planning_Mechanisms:_Documents.md) - *Clear documentation principles*
-- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
+- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
 
 ---
 

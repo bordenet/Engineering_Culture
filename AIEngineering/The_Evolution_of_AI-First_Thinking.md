@@ -29,12 +29,11 @@ These assumptions weren't unreasonable. They were based on the state of the tool
 
 The evidence now tells a more nuanced story:
 
-Recent studies point in the same direction: AI improves throughput on well-scoped tasks, produces mixed results on complex logic, and is now mainstream in enterprise settings. The precise percentages vary, but the direction is consistent.
+Recent studies point in the same direction: AI improves throughput on well-scoped tasks, produces mixed results on complex logic, and is now mainstream in enterprise settings. They measure different things, so don't add them up. For experienced developers in code they already know, see [What Should We Estimate When Code Is Cheap?](../SDLC/What_to_Estimate_When_Code_Is_Cheap.md#measure-your-own-speedup).
 
 | Finding | Source |
 |---------|--------|
 | **~26% more completed tasks** on average with AI coding assistants, with smaller gains for senior developers | [IT Revolution](https://itrevolution.com/articles/new-research-reveals-ai-coding-assistants-boost-developer-productivity-by-26-what-it-leaders-need-to-know/) |
-| **19% slower** in early 2025 for experienced developers in codebases they knew well, despite perceiving speedups ([METR's 2026 follow-up](../SDLC/What_to_Estimate_When_Code_Is_Cheap.md#measure-your-own-speedup) points the other way) | [METR study via Ars Technica](https://arstechnica.com/ai/2025/07/study-finds-ai-tools-made-open-source-software-developers-19-percent-slower/) |
 | **More than two-thirds** of survey respondents say their organizations use AI in more than one business function | [McKinsey, The State of AI 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025) |
 
 The [International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers) documents the rapid capability trajectory. [Claude Opus 4.6](https://www.anthropic.com/news/claude-opus-4-6) demonstrates what's now possible with extended thinking and improved reasoning.
@@ -75,7 +74,7 @@ But here's the caveat: **compounding works in both directions.** Sloppy prompts,
 
 ### Speed vs. Quality Trade-offs Are Real
 
-Know when you're prototyping (accept risk) vs. shipping (mitigate it). The gains in that table are real, for the right contexts. So was the early-2025 slowdown for experts in code they knew well, though the tools have changed a good deal since. In my experience, pretending otherwise leads to either over-engineering prototypes or under-reviewing production code.
+Know when you're prototyping (accept risk) vs. shipping (mitigate it). The gains are real, for the right contexts. So are the slowdowns on complex logic. In my experience, pretending otherwise leads to either over-engineering prototypes or under-reviewing production code.
 
 ## What's Next
 

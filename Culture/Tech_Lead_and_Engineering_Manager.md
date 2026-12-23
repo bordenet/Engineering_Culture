@@ -12,11 +12,11 @@ That sounds clear until a project runs late. Then each of them assumes that a de
 | Whether it's technically ready | Tech lead | The engineers, manager |
 | When customers get it | Product manager | Tech lead, manager |
 | Who works on it | Manager | Tech lead, and the engineer |
-| What gets dropped to make room | Manager, with product | Tech lead |
+| What gets dropped to make room | Manager | Product manager, tech lead |
 | How someone is doing | Manager | Tech lead |
 | Which kinds of change agents may merge alone | Tech lead | Manager |
 
-Your answers may differ. What matters is one name in the middle column, and that the people on the right hear about it before the decision and not after.
+Your answers may differ. What matters is one name in the middle column, and that the people on the right get their say before the decision is made.
 
 ## The rows that cause trouble
 
@@ -28,15 +28,17 @@ Your answers may differ. What matters is one name in the middle column, and that
 
 ## Two views of the same late project
 
-Put them together and they see more. Say the search project is three weeks late and the engineer running it has gone quiet. The tech lead asks what's wrong with the results. She finds one bug, one open question, and a design review, her own, that never asked for a comparison with the old index. The manager asks what's going on with the engineer. It turns out that he found the problem two weeks ago and thought he needed an answer before he could raise it.
+Say the search project is three weeks late and the engineer running it has gone quiet. The tech lead asks what's wrong with the results. She finds one bug, one open question, and a design review, her own, that never asked for a comparison with the old index. The manager asks what's going on with the engineer. It turns out that he found the problem two weeks ago and thought he needed an answer before he could raise it.
 
-Fix only the bug, and the next problem stays hidden for two weeks as well. Fix only the silence, and search is still wrong. They need to compare notes every week, while things are going well, so that neither has to guess.
+Neither of them had the whole story. The bug explains why the project is late, and the silence explains why nobody knew. They should compare notes every week, while things are going well, so that neither has to guess.
 
 ## When one person does both
 
-On a small team it's often one person, and it's hard. Technical work goes best in long, quiet stretches. Managing goes best when people feel free to interrupt you. Agents can take over some of the reporting, which helps, and the conflict over your attention remains. Charity Majors recommends [moving between the roles over a career](https://charity.wtf/p/the-engineer-manager-pendulum) instead of trying to do both at once, and she's right about most teams.
+On a small team it's often one person, and it's hard. Technical work goes best in long, quiet stretches. Managing goes best when people feel free to interrupt you.
 
-If you hold both for now, say which one is talking: "I'm asking as your manager." Hand the technical decisions on one project to a senior engineer, and don't take them back. Keep track of which job you drop in a bad week. If it's the same one every time, that's the role to fill next.
+If you hold both for now, say which one is talking: "I'm asking as your manager." Hand the technical decisions on one project to a senior engineer, and don't take them back. Notice which job you drop in a bad week, because that's the one to hire for.
+
+Don't plan to hold both for long. Charity Majors recommends [moving between the roles over a career](https://charity.wtf/p/the-engineer-manager-pendulum) instead of trying to do both at once. I agree with her.
 
 ---
 

@@ -1,10 +1,10 @@
 # Which Agile Rituals Still Earn Their Place?
 
-*Sixteen hours a week that one team could get back, and the meetings worth protecting*
+*Which meetings to shrink, which to protect, and how to count what you save*
 
-A meeting earns its place when something gets decided or changed in it that wouldn't have been otherwise. Moving information from one head to another used to be a second good reason, and agents can now do much of that. A meeting with nothing else in it is [process theater](../Culture/People_-_Process_-_Technology_Triad.md#anti-pattern-2-process-theater).
+A meeting earns its place when something gets decided or changed in it that wouldn't have been otherwise. Learning something that nobody had written down counts, too. Reading out what's already on the board doesn't, now that an agent can summarize it. A meeting with nothing else in it is [process theater](../Culture/People_-_Process_-_Technology_Triad.md#anti-pattern-2-process-theater).
 
-Here's that test applied to an invented team of eight. The figures are person-hours in an average week.
+Here's that test applied to an invented team of eight, which has already bent Scrum to suit itself. The figures are person-hours in an average week.
 
 | Meeting | Now | After | What changes |
 |:--|--:|--:|:--|
@@ -32,7 +32,7 @@ There's a cost. New engineers learn how a system fits together by listening to r
 
 **The demo** is where the team watches somebody use what it built. Hand the mouse to a person from support and stay quiet. A recording can show the feature working. It can't show the visitor hesitating over the wrong button, and that hesitation can change next week's priorities.
 
-**The retrospective** improves the most. A team used to work from whatever it could remember. An agent can read two weeks of tickets, review comments, and failed builds, and report that eleven builds failed on one unreliable test, up from three. The team still has to explain why nobody said anything. Pick one change, write down what you expect it to do, and open the next retrospective by checking.
+**The retrospective** gets better evidence. A team used to work from whatever it could remember. An agent can read two weeks of tickets, review comments, and failed builds, and report that eleven builds failed on one unreliable test, up from three. The team still has to explain why nobody said anything. Pick one change, write down what you expect it to do, and open the next retrospective by checking.
 
 ## Change one thing at a time
 
@@ -47,7 +47,7 @@ Change one or two meetings, wait a month, and ask what people miss. If they no l
 **Quick Links:** [🔝 Back to Top](#which-agile-rituals-still-earn-their-place) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related Topics:**
-- [What Should We Estimate When Code Is Cheap?](./What_to_Estimate_When_Code_Is_Cheap.md) - *Why faster coding barely moves the delivery date, and what does*
+- [What Should We Estimate When Code Is Cheap?](./What_to_Estimate_When_Code_Is_Cheap.md) - *Why much faster coding moves the delivery date less than you'd hope*
 - [Mechanisms: Building Self-Correcting Systems](./Mechanisms:_Building_Self-Correcting_Systems.md) - *Turning good intentions into systems*
 
 ---

@@ -25,6 +25,14 @@ Here's the same feedback, using SBI:
 
 ![Simple SBI diagram: Situation, Behavior, Impact](./img/e8e17829-2387-4c10-a958-291a8c4ccf2e.png)
 
+## Before You Start
+
+Check your motives first. If you're venting, scoring a point, or building a file, wait. If you noticed four things, pick one, because four at once feels like a trial.
+
+Then test your draft. Ask an agent which words are observations and which are guesses. It may well catch "you were bored" before he does. Leave out names and private details unless your company has approved the tool for them, and have the conversation yourself.
+
+Within a day or two is best, in private, while you both remember it. "Can I give you some feedback about this morning?" takes five seconds, and it lets him say "yes, but after lunch."
+
 ## Then Ask
 
 Three sentences in, stop talking and find out what you've missed. The Center for Creative Leadership adds a fourth step, [asking about intent](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/), and it's the most valuable one.
@@ -41,7 +49,7 @@ A week later there's another planning meeting, and he does what he said he'd do.
 
 Now he knows exactly what to do again. "Great meeting, thanks" would have been pleasant, and he'd have had to guess.
 
-Use SBI for praise more often than for correction. It's good practice, and it means that a private chat with you isn't automatically bad news.
+If SBI is new to you, begin here. Praise is good practice, and it means that a private chat with you isn't automatically bad news.
 
 ## When the Work Was Done With AI
 
@@ -52,20 +60,6 @@ Suppose the same engineer brings a design to review. It's long, well written, an
 > "In today's design review, when Sarah asked why the numbers refresh hourly, you said you'd have to check. We couldn't tell whether customers would be acting on old numbers, so we didn't approve it."
 
 The team needed an answer and didn't get one, and that would be true however the document was written. Asked what was going on, he may say that he'd questioned the agent about everything except that. Next time he can bring the two or three choices that matter most, with his reasons.
-
-## Before You Start
-
-**Check your motives.** If you're venting, scoring a point, or building a file, wait.
-
-**Rehearse with an agent.** Give it your draft and ask which words are observations and which are guesses. It will catch "you were bored" before he does. Have it play someone who's surprised and a little hurt, and try your opening again. Leave out names and private details unless your company has approved the tool for them. Then have the conversation yourself, because part of the message is that a person who works with him noticed and wants to help.
-
-**Ask when.** "Can I give you some feedback about this morning?" takes five seconds, and it lets someone say "yes, but after lunch."
-
-**Choose the time and place.** Within a day or two is best, while you both remember it. Corrections belong in private. If you're still angry, wait until tomorrow.
-
-**Pick one thing.** You may have noticed four. Four at once feels like a trial.
-
-If this is new to you, begin with praise. Thank someone this week with a situation, a behavior, and an impact, and do it a few more times until it sounds like you. Don't announce the letters.
 
 ## Additional Reading
 

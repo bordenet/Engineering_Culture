@@ -2,19 +2,17 @@
 
 *What to do with the lines that AI has made too easy to satisfy*
 
-Many engineering ladders reward things you can point to: a design document, a shipped feature, a system someone knows inside out. A thorough document was never proof that its author had thought hard. It was decent evidence, because writing one took real effort.
-
-An agent can now help almost anyone produce a thorough design document. That's wonderful, and it leaves those ladders with weaker evidence than they had. An engineer can honestly tick every box for the next level and still not know whether they're ready, and neither will their manager.
-
-Keep the ladder, because people deserve to know which direction to walk in, and change what it asks for. Here are four lines of the kind you'll find in many ladders, edited.
-
----
-
 > ~~Writes clear design documents for complex features.~~
->
+
+A line like this is in many engineering ladders. A thorough document was never proof that its author had thought hard, but it was decent evidence, because writing one took real effort. Now an agent can help almost anyone produce one. An engineer can honestly tick the box and still not know whether they're ready for the next level, and neither will their manager.
+
+People still deserve to know which direction to walk in, so keep the ladder and change what it asks for:
+
 > **Makes design decisions that hold up with the people they affect.**
 
-The first version is satisfied by a file. The second needs a story, and the story is easy to ask for: who did you talk to, and what did you change, or decide to keep, because of it? Suppose an engineer designing a new returns page spends two afternoons with the support team, discovers that they reprint shipping labels dozens of times a day, and fixes the labels first. The document that comes out of it might be short. The work was better.
+The first version is satisfied by a file. The second needs a story, and the story is easy to ask for: who did you talk to, and what did you change, or decide to keep, because of it? An engineer designing a returns page might spend two afternoons with the support team, discover that they reprint shipping labels dozens of times a day, and fix the labels first. The document that comes out of it might be short. The work was better.
+
+Here are three more lines, edited the same way.
 
 ---
 
@@ -38,7 +36,7 @@ Size used to be a fair stand-in for difficulty. It's a poor one when a large fea
 >
 > *(deleted)*
 
-Some ladders have picked up a line like this in the last couple of years. Take it out, for the same reason to [measure outcomes instead of AI adoption](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#scale-through-mechanisms): good use of AI shows up in the other three lines. If someone's results are falling behind because they won't use AI, have that conversation about the results.
+Some ladders have picked up a line like this in the last couple of years. Take it out. It measures use, and the other three lines [measure what came of it](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#scale-through-mechanisms). If someone's results are falling behind because they won't use AI, have that conversation about the results.
 
 ---
 
@@ -52,7 +50,7 @@ Take a hypothetical year. An engineer wrote three design documents, shipped one 
 | Delivery | Not met. One feature, and it was late. | Met. A vague complaint became three pieces of work that others could finish. |
 | Expertise | Met. Knows the partner integration better than anyone. | Met. Two other engineers fixed faults in it from this engineer's notes. |
 
-The old wording says this engineer writes well and misses dates. The new wording says they're ready for harder problems and should spend more time with the people their designs affect. A manager can act on the second reading.
+The old wording says this engineer writes well and misses dates. The new wording says they can be trusted with a harder problem, and that they should spend more time with the people their designs affect. A manager can act on that. The late feature still matters, so find out why it was late. One year isn't a promotion case either way.
 
 Then ask who else had the chance. This engineer happened to be on call the week the complaint came in. If somebody just as capable spent the year on a migration that nobody wanted, look through the migration for the same kinds of evidence, and give that person the next vague problem.
 
@@ -62,7 +60,7 @@ Attach two or three real examples to each line, and have managers score the same
 
 Be good to the people who followed the old wording. They did what you asked. Tell them which evidence was strong and which was weaker than it looked, and own the fact that the ladder should have said so.
 
-Keep the ladder in version control, give it one owner, and record why each line changed. Publish edits well before review season, so that nobody learns about them during a promotion conversation.
+Changes should be published well before review season, with the reason for each one. Nobody should learn about them during a promotion conversation.
 
 ---
 

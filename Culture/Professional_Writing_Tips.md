@@ -336,7 +336,7 @@ The return shows up in better decisions, faster alignment, and stronger leadersh
 
 **Related Topics:**
 - [Project Planning Documents](../SDLC/Project_Planning_Mechanisms:_Documents.md) - *Applying writing skills to technical docs*
-- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
+- [Understanding What vs How](../SDLC/Understanding_What_vs_How.md) - *Why confusing outcomes with implementation kills projects before they start*
 - [Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *AI-assisted documentation in practice*
 
 ---

@@ -205,7 +205,7 @@ Track metrics that reveal whether the team structure is supporting or hindering 
 
 ### Anti-Pattern 1: The Ivory Tower Architect
 
-**Problem**: Single architect dictates system design without meaningful input from implementation teams ([who must be heard](./Tech_Lead_and_Engineering_Manager.md) on each kind of decision is worth writing down)
+**Problem**: Single architect dictates system design without meaningful input from implementation teams
 
 **Result**: 
 - Teams implement exactly what they're told, producing fragile systems that don't handle real-world complexity
@@ -217,6 +217,7 @@ Track metrics that reveal whether the team structure is supporting or hindering 
 
 **Solution**: 
 - Establish [architectural decision records (ADRs)](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) with input from implementation teams. See [MADR template examples](https://adr.github.io/madr/#example) and [comprehensive ADR guidance](https://github.com/joelparkerhenderson/architecture-decision-record) for implementation approaches.
+- Write down [who decides, and who must be heard](./Tech_Lead_and_Engineering_Manager.md), for each kind of decision
 - Create regular architecture review sessions where teams can propose alternatives
 - Implement "architecture by experiment" where teams can prove better approaches
 - Measure architectural success by system behavior, not compliance with documents
