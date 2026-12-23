@@ -4,7 +4,7 @@
 
 A team can build a solution beautifully and leave the problem exactly where it was. It happens when a solution (the "how") arrives dressed as a problem (the "what"), and everyone starts work before anyone notices.
 
-These days the solution may arrive already running. A product manager spends a weekend with a coding agent and brings a new login page to the Monday meeting. It has single sign-on, it looks great, and it works. "Can we ship this by the end of the month?" The room starts comparing identity providers, and nobody has asked what was wrong with the old login page.
+These days the solution may arrive already running. Say a product manager spends a weekend with a coding agent and brings a new login page to the Monday meeting. It has single sign-on, it looks great, and it works. "Can we ship this by the end of the month?" The room starts comparing identity providers, and nobody has asked what was wrong with the old login page.
 
 ## The What: The Outcome You Want
 
@@ -22,7 +22,7 @@ The second is a "how." It may even be the right one. You can't tell, because not
 
 The same swap happens all over engineering. "Migrate to microservices" is a "how." The "what" behind it might be to let product teams ship without coordinating database changes, and there's more than one way to get that.
 
-A good "what" has a starting point, a target with a reason behind it, and a date. It also needs a second measure, because the first can be met badly. Tickets fall when the help link is hard to find. The five-minute measure catches that.
+A good "what" has a starting point, a target with a reason behind it, and a date. It also needs a second measure, because the first can be met badly. Tickets fall when the help link is hard to find. The five-minute measure catches that, as long as you count everyone who was locked out and not only the ones who wrote in.
 
 ## A Prototype Is a Question
 
@@ -40,7 +40,7 @@ With the "what" settled, look for more than one way to reach it.
 2. **Add single sign-on.** This helps large customers most. It takes several weeks of integration and support work, whoever writes the code.
 3. **Do the first now and decide on the second later.** Measure what's left after the reset fix.
 
-Teams used to settle for the first workable idea because exploring another was expensive. Trying two is now affordable. Choose between them on what customers get, what it costs, and what your team can support. If the strongest argument for an option is the technology in it, read [The People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) first.
+Don't settle for the first workable idea, now that trying two is affordable. Choose between them on what customers get, what it costs, and what your team can support. If the strongest argument for an option is the technology in it, read [The People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) first.
 
 Product usually owns the "what" and engineering usually owns the "how," which is also how [planning documents](./Project_Planning_Mechanisms:_Documents.md#the-golden-rules) divide up. "The reset email should arrive within thirty seconds, even on Monday mornings" is a requirement. "Use a Redis queue" is a design, and the engineers who'll be paged about it should choose it. Either side can cross the line if it brings evidence.
 

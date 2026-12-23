@@ -2,7 +2,7 @@
 
 *Find what survives a rollback, then move fast on everything else*
 
-Rolling back a release restores the code. It doesn't restore what the code did while it was running.
+Rolling back a release brings back the old code. It doesn't undo what the new code did while it was running.
 
 "It's behind a flag, so it's safe" answers half the question. The other half is what will still be different after the flag goes off. Once you have that list, you know where to be careful, and you can move quickly everywhere else.
 
@@ -20,9 +20,9 @@ Jeff Bezos calls decisions you can walk back [two-way doors](https://www.sec.gov
 
 ## Get the list, then go
 
-Ask an agent to read the change and list everything that would outlast a rollback: messages sent, money moved, records changed or deleted, files handed to another system. It will follow the calls further than most of us have the patience to. Have someone who knows the business read the list, because the code won't say which customers will mind. Tell any team that might notice what you're trying and when it ends.
+Ask an agent to read the change and list everything that would outlast a rollback: messages sent, money moved, records changed or deleted, files handed to another system. It will follow the calls further than most of us have the patience to, though it can miss a job that runs somewhere else. Have someone who knows the business read the list and add to it, because the code won't say which customers will mind. Tell any team that might notice what you're trying and when it ends.
 
-Work that puts nothing on the list rarely needs a meeting. Build it with made-up data, show it to five colleagues, and see. [Scrappy internal tools](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#when-fast-disposable-internal-tooling-is-appropriate) belong here, for as long as they can't send, charge, or delete anything.
+Work that puts nothing on the list rarely needs a meeting. Build it with made-up data, show it to five colleagues, and see. [Scrappy internal tools](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#when-fast-disposable-internal-tooling-is-appropriate) belong here, for as long as nothing they do would go on the list.
 
 ---
 

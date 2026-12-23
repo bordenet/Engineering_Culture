@@ -2,7 +2,7 @@
 
 *How a team commits to a decision that some of them argued against*
 
-**Tuesday.** The team needs feature flags. Nadia wants to buy a service. Theo wants to build a small one. They've worked together for three years and they like each other, which helps.
+**A Tuesday in January.** The team needs feature flags. Nadia wants to buy a service. Theo wants to build a small one. They've worked together for three years and they like each other, which helps.
 
 "We'll regret depending on a vendor," says Theo.
 
@@ -20,7 +20,7 @@ Theo was wrong about the danger he'd described, and in chasing it he found one t
 
 She chooses the vendor. There's a payments deadline in the spring, and she doesn't want to spend any of the time until then building flags.
 
-Then she writes a page. It says what they chose and why, what Theo found, what they gave up, and what would make her reconsider: a price increase of more than half, or two checkout incidents traced to the vendor. It goes in the repository, where people will find it, and where the team's agents will read it before one of them helpfully proposes building a small in-house flag service.
+Then she writes a page. It says what they chose and why, what Theo found, what they gave up, and what would make her reconsider: a price increase of more than half, or two incidents at checkout that start with the vendor. It goes in the repository, where people will find it, and where the team's agents will read it before one of them helpfully proposes building a small in-house flag service.
 
 **Friday.** Theo has a bad afternoon. He made a good argument and it lost.
 
@@ -34,7 +34,7 @@ At lunch, somebody from another team asks him what he thinks of the vendor. "I a
 
 **Week six.** The vendor's library doesn't work with one of their older services. This is the sort of thing Theo had meant on that first Tuesday. He could point that out. He fixes the library instead, and asks Nadia to review it.
 
-**March.** The vendor has an outage, and two of the team's servers happen to restart in the middle of it. Theo's fallback starts them with the last saved flags. Checkout stays up, but for forty minutes it honors a discount that ended that morning. Ana writes it on the page: one.
+**March.** The vendor has an outage, and two of the team's servers happen to restart in the middle of it. Theo's fallback starts them with the last saved flags. Checkout stays up, but for forty minutes it honors a discount that ended that morning. The outage was the vendor's, so Ana writes it on the page: one.
 
 **April.** An update to the vendor's library slows checkout for an hour. That makes two, and the page says what happens at two.
 
@@ -48,7 +48,7 @@ They reopen the decision. Nadia, as it happens, now thinks they should build it.
 
 Jeff Bezos made "disagree and commit" widely known in his [2016 letter to shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders), and he points out there that sometimes it's the boss who has to do it.
 
-Wednesday's load test settled one question. It couldn't settle Theo's larger worry, about depending on a vendor at all. The page is what kept that one alive. It said in advance what would count as evidence, so Theo could commit completely without pretending to agree, and Ana could change her mind without anyone having lost. Theo's free weekend leads somewhere else, to an [architecture that agreed to disagree](./Understanding_Conways_Law.md#anti-pattern-6-agree-to-disagree-architecture).
+Wednesday's load test settled one question. It couldn't settle Theo's larger worry, about depending on a vendor at all. The page is what kept that one alive. It said in advance what would count as evidence, so Theo could commit completely without pretending to agree, and Ana could change her mind without anyone having lost. If Theo had spent that weekend building, they might have ended up with an [architecture that agreed to disagree](./Understanding_Conways_Law.md#anti-pattern-6-agree-to-disagree-architecture).
 
 ---
 

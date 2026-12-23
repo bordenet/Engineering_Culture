@@ -9,16 +9,17 @@ Across telecom, broadcast, fintech, and AI, I've seen many of the same structura
 
 AI is an amplifier. It accelerates everything: good and bad. A team with crisp requirements, clear expectations and accountability for every employee, and unobstructed ownership can ship in days what used to take weeks. A team with weak requirements puts themselves at risk of producing buggy code or building the wrong product just as fast. AI hasn't changed the organizational dynamics [Conway's Law](Culture/Understanding_Conways_Law.md) describes, the damage from unclear ownership, or how technical debt compounds. It just makes the consequences arrive sooner. The [AI Engineering](AIEngineering/README.md) section explores what it takes to build teams that use AI effectively: culture change, not just tool adoption.
 
-Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis), an archived experiment in guardrails for AI-assisted development ([background](https://github.com/bordenet/genesis/blob/main/BACKGROUND.md)). Its successor is [DocForge AI](https://github.com/bordenet/docforge-ai).
-
-**Acknowledgments**: I've been lucky to learn from great mentors at Amazon and iStreamPlanet, and from teammates across every company I've worked with who challenged my thinking and made me better. I publish these essays to help engineering leaders think through these problems before they show up in production.
-
 **New here?** Start with [What AI-First Engineering Looks Like](AIEngineering/What_AI-First_Engineering_Looks_Like.md), then [Heroics Are a Warning Sign](Culture/Heroics_Are_a_Warning_Sign.md). If you have something specific in mind:
 
 * **Planning a product:** [What vs. How](SDLC/Understanding_What_vs_How.md), then [What Should We Estimate When Code Is Cheap?](SDLC/What_to_Estimate_When_Code_Is_Cheap.md)
 * **Hiring:** [Hiring for an AI-First Team](Culture/Hiring_for_an_AI-First_Team.md) and [Why I'd Ban AI in Interviews Today](Culture/Why_Ban_AI_in_Interviews_Today.md)
 * **Developing people:** [Growing Engineering Judgment](Culture/Growing_Engineering_Judgment.md) and [Constructive Feedback](Culture/Constructive_Feedback_SBI_Model.md)
+* **Leading and deciding:** [Disagree and Commit](Culture/Disagree_and_Commit.md) and [Leading Without Authority](Culture/Leading_Without_Authority.md)
 * **Running production:** [The Myth of "Hypercare"](Culture/The_Myth_of_Hypercare.md) and [How to Construct a Useful Dashboard](EngFundamentals/How_to_Construct_a_Useful_Dashboard.md)
+
+Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis), an archived experiment in guardrails for AI-assisted development ([background](https://github.com/bordenet/genesis/blob/main/BACKGROUND.md)). Its successor is [DocForge AI](https://github.com/bordenet/docforge-ai).
+
+**Acknowledgments**: I've been lucky to learn from great mentors at Amazon and iStreamPlanet, and from teammates across every company I've worked with who challenged my thinking and made me better. I publish these essays to help engineering leaders think through these problems before they show up in production.
 
 ## AI Engineering
 * [What AI-First Engineering Looks Like](AIEngineering/What_AI-First_Engineering_Looks_Like.md) - *The mindset shift behind effective AI-native teams, and the anti-patterns that stall adoption*

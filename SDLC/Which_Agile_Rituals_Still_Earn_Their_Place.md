@@ -28,7 +28,7 @@ There's a cost. New engineers learn how a system fits together by listening to r
 
 ## Protect planning, the demo, and the retrospective
 
-**Planning** gets harder when building gets faster. Limited capacity used to settle a lot of arguments, and a team that can build twice as much has to say no on purpose. The [Scrum Guide](https://www.scrumguides.org/scrum-guide.html) starts with why the sprint is valuable. Spend the half hour there.
+**Planning** gets harder when building gets faster. Limited capacity used to settle a lot of arguments. Now more ideas look affordable, and the team has to say no on purpose. The [Scrum Guide](https://www.scrumguides.org/scrum-guide.html) starts with why the sprint is valuable. Start your half hour there, too.
 
 **The demo** is where the team watches somebody use what it built. Hand the mouse to a person from support and stay quiet. A recording can show the feature working. It can't show the visitor hesitating over the wrong button, and that hesitation can change next week's priorities.
 

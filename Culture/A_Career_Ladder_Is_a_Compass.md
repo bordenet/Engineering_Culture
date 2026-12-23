@@ -20,7 +20,7 @@ Here are three more lines, edited the same way.
 >
 > **Takes on problems that arrive unclear, and leaves them clear enough for others to act on.**
 
-Size used to be a fair stand-in for difficulty. It's a poor one when a large feature can be built in a week. How muddled the problem was at the start tells you more. "Add a field to the form" and "partners keep complaining about the integration and nobody knows why" might produce the same amount of code. The second takes far more judgment.
+Size used to be a rough stand-in for difficulty. It's a poor one when a large feature can be built in a week. How muddled the problem was at the start tells you more. "Add a field to the form" and "partners keep complaining about the integration and nobody knows why" might produce the same amount of code. The second takes far more judgment.
 
 ---
 
@@ -36,7 +36,7 @@ Size used to be a fair stand-in for difficulty. It's a poor one when a large fea
 >
 > *(deleted)*
 
-Some ladders have picked up a line like this in the last couple of years. Take it out. It measures use, and the other three lines [measure what came of it](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#scale-through-mechanisms). If someone's results are falling behind because they won't use AI, have that conversation about the results.
+Some ladders have picked up a line like this in the last couple of years. Take it out. Fluency is the [bar for getting hired](./Hiring_for_an_AI-First_Team.md). A promotion is about [what came of it](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#scale-through-mechanisms), and the other three lines ask for that. If someone's results are falling behind because they won't use AI, have that conversation about the results.
 
 ---
 

@@ -42,7 +42,7 @@ And they're owed the benefit of the doubt. A long pause and a glance to the side
 
 Write this policy with an expiry date and make somebody renew it every six months, on the evidence. The renewal question is this: can two interviewers now watch the same person work with an assistant and agree, for good reasons, on whether that person was directing the work or going along with it?
 
-You can test that without risking anyone's job prospects. Ask at least eight people who already work with you to volunteer, including some who are new to this, and promise that the results will never touch a performance review. Each does the same short exercise with the same assistant. Two interviewers who don't work with them score separately, using the [strong, mixed, and weak key](./Hiring_for_an_AI-First_Team.md), on what each person asked for, checked, and threw away.
+You can test that without risking anyone's job prospects. Ask eight people at your company to volunteer, some who are very good with AI and some who are new to it, and promise that the results will never touch a performance review. A small team will have to borrow some of the eight, and probably the interviewers, from the team next door. If it can't, the ban stays for now. Each volunteer does the same short exercise with the same assistant. Two interviewers who don't work with them score separately, using the [strong, mixed, and weak key](./Hiring_for_an_AI-First_Team.md), on what each person asked for, checked, and threw away.
 
 It passes when all three of these are true:
 
@@ -50,7 +50,7 @@ It passes when all three of these are true:
 2. The scores fit what their own leads already know about how those people work. Two interviewers can agree and both be wrong.
 3. Watching showed them something about how people direct or check an assistant that a conversation about past work had missed.
 
-Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot. For your next few openings, tell every candidate about it beforehand, keep the rounds you have, and add one short exercise with an assistant. Lift the ban when that exercise has changed your mind about people, for reasons that both interviewers can point to.
+Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot, the only round with an assistant in it. For your next few openings, add one short exercise with an assistant, and tell every candidate beforehand that it won't count for or against them. Decide from the rounds you already have, and open the exercise scores afterward. Lift the ban when those scores keep showing you something that mattered and that the other rounds missed.
 
 I expect a great deal about this work to change by the end of 2027, and I expect this ban to be part of it. I'll be glad to delete it.
 

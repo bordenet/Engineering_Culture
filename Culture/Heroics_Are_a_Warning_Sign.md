@@ -22,7 +22,7 @@ Sam was on call. Sam did everything the runbook said. The runbook says "restart 
 
 **Where we got lucky**
 
-Elena looked at her phone. If she'd left it in her coat, orders would have been stuck until Monday. Google's [example postmortem](https://sre.google/sre-book/example-postmortem/) has a heading for luck, and this is what it's for.
+Elena looked at her phone. If she'd left it in her coat, Sam had nobody else to call. Google's [example postmortem](https://sre.google/sre-book/example-postmortem/) has a heading for luck, and this is what it's for.
 
 **Impact**
 
@@ -44,7 +44,7 @@ The knowledge was in one place. Nobody hid it, and Elena would happily have told
 
 3. *Make the order stop mattering.* Two changes. Each service waits for the ones it depends on instead of failing when they aren't up yet. The warehouse checks every order's ID and ignores one it already has, so sending an order twice does no harm. If that works, the order stops mattering and most of the runbook can go.
 
-   Owner: one engineer, by name, who isn't Elena. Two weeks, starting Monday. The returns report moves back two weeks to make room, and the product manager has agreed. It's done when Sam has restarted the three services in all six orders in the test environment, and killed each one partway through, and every order has shipped exactly once.
+   Owner: one engineer, by name, who isn't Elena. Two weeks, starting Monday. The returns report moves back two weeks to make room, and the product manager has agreed. It's done when Sam has restarted the three services in all six orders in the test environment, and killed each one partway through, with no order lost and none shipped twice.
 
 4. *Find the next one.* Ask everybody whose vacation makes them nervous. Count the daytime rescues, too: the [only person who can repair the team's agent setup](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf), and the reviewer who reads twice their share because so much more is being written.
 

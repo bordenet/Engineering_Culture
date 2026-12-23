@@ -29,7 +29,7 @@ Here's the same feedback, using SBI:
 
 Check your motives first. If you're venting, scoring a point, or building a file, wait. If you noticed four things, pick one, because four at once feels like a trial.
 
-Then test your draft. Ask an agent which words are observations and which are guesses. It may well catch "you were bored" before he does. Leave out names and private details unless your company has approved the tool for them, and have the conversation yourself.
+Then test your draft. Ask an agent which words are observations and which are guesses. It will probably flag "you were bored." Leave out names and private details unless your company has approved the tool for them, and have the conversation yourself.
 
 Within a day or two is best, in private, while you both remember it. "Can I give you some feedback about this morning?" takes five seconds, and it lets him say "yes, but after lunch."
 

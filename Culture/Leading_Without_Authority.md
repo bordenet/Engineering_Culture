@@ -12,13 +12,13 @@ Read the last year of version changes first, so you know who called what and whi
 
 There will be reasons. Orders already emails customers, from a list that's three years old. Identity can't promise ninety days when it's closing a security hole. Reporting likes the idea and is late on a migration.
 
-Raised against a finished standard, those would be objections, and you'd be explaining them away. Raised first, they're the design. The security exception belongs in it, and a standard written in a morning would have left it out. What comes back to the teams should fit on [one page](../SDLC/The_One-Pager.md) and use their words.
+If the standard were already written, you'd be explaining these away. Instead they go into it. A standard written in a morning would have left out the security exception. What comes back to the teams should fit on [one page](../SDLC/The_One-Pager.md) and use their words.
 
 ## Be useful to one team
 
-Ask one team what would help, and build that with them. Reporting asks for a small report that finds who's still calling an old version. This is where AI changes what a person without authority can offer. A few years ago you could bring advice. Now you can bring working code for a codebase you'd never opened, and stay for the review.
+Ask one team what would help, and build that with them. Reporting asks for a small report that finds who's still calling an old version. This is where AI changes what a person without authority can offer. With an agent's help, you can bring working code to a codebase you'd never opened, and stay for the review. Keep it small, because Reporting will own it once it's merged.
 
-When the other two teams ask whether it works, they can ask Reporting.
+The first run finds four callers that weren't on anybody's list, and one of them is a customer. When the other two teams ask whether it works, they can ask Reporting.
 
 ## Put other people's names on it
 
@@ -34,9 +34,11 @@ You'll need it when priorities collide. Reporting can help only if its migration
 
 Expect weeks, most of them spent waiting for a gap in other people's calendars, and several days of your own time. The twelve-page version takes a morning, and then however long you spend chasing three teams who never agreed to it.
 
-It may still end with a no. If Orders decides that its own process is good enough, [ask what would change its mind](./Disagree_and_Commit.md), and carry on with the two teams who said yes.
+It may still end with a no. Say Orders decides that its own process is good enough. [Ask what would change its mind](./Disagree_and_Commit.md), and carry on with the two teams who said yes.
 
 That's fine for a shared format. It isn't fine for the list of customers that's three years out of date, because a customer who's missing from it can be broken without warning. A team can decline your standard. It can't quietly accept that risk for the whole company. Take it to the person who can, with the cost of fixing it, and let them decide in the open.
+
+Here that's the director, who gives Orders a month to fix the list and lets it keep its own format. You set out to change three teams. You have two on a shared standard, and customers of all three will hear before something they use goes away.
 
 ---
 

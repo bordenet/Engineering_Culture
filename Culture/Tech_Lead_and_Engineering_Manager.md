@@ -9,6 +9,7 @@ That sounds clear until a project runs late. Then each of them assumes that a de
 | Decision | Decides | Must be heard |
 |:--|:--|:--|
 | Which design to use | Tech lead | The engineers building it |
+| Whether to build it or buy it | Manager | Tech lead, the engineers |
 | Whether it's technically ready | Tech lead | The engineers, manager |
 | When customers get it | Product manager | Tech lead, manager |
 | Who works on it | Manager | Tech lead, and the engineer |
@@ -24,13 +25,13 @@ Your answers may differ. What matters is one name in the middle column, and that
 
 **Who works on it.** The tech lead sees who would finish fastest. The manager also sees who needs the practice and who has carried the last three deadlines. When they disagree, the manager decides and tells the tech lead what it will cost the schedule.
 
-**What agents may merge.** This is the newest row. Agents can merge low-risk changes, as long as a person decides which kinds qualify and answers for the list. That's a judgment about technical risk, so it belongs to the tech lead: dependency updates with good tests, perhaps, and nothing that touches payments. It also changes what several people do all day, which is why the manager has to be heard first. Everything off the list waits for a human reviewer.
+**What agents may merge.** This is the newest row. Agents can merge low-risk changes, as long as a person decides which kinds qualify and answers for the list. That's a judgment about technical risk, so it belongs to the tech lead: small dependency updates that the tests cover and a rollback would undo, perhaps, and nothing that touches payments. It also changes what several people do all day, which is why the manager has to be heard first. Everything off the list waits for a human reviewer.
 
 ## Two views of the same late project
 
 Say the search project is three weeks late and the engineer running it has gone quiet. The tech lead asks what's wrong with the results. She finds one bug, one open question, and a design review, her own, that never asked for a comparison with the old index. The manager asks what's going on with the engineer. It turns out that he found the problem two weeks ago and thought he needed an answer before he could raise it.
 
-Neither of them had the whole story. The bug explains why the project is late, and the silence explains why nobody knew. They should compare notes every week, while things are going well, so that neither has to guess.
+The bug explains why the project is late, and the silence explains why nobody knew. They should compare notes every week, while things are going well, so that neither has to guess.
 
 ## When one person does both
 
@@ -38,7 +39,7 @@ On a small team it's often one person, and it's hard. Technical work goes best i
 
 If you hold both for now, say which one is talking: "I'm asking as your manager." Hand the technical decisions on one project to a senior engineer, and don't take them back. Notice which job you drop in a bad week, because that's the one to hire for.
 
-Don't plan to hold both for long. Charity Majors recommends [moving between the roles over a career](https://charity.wtf/p/the-engineer-manager-pendulum) instead of trying to do both at once. I agree with her.
+If you have a choice, don't hold both for long. Charity Majors recommends [moving between the roles over a career](https://charity.wtf/p/the-engineer-manager-pendulum) instead of trying to do both at once. I agree with her.
 
 ---
 
