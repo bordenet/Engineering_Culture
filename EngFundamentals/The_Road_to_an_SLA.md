@@ -169,7 +169,7 @@ Example:
 Commitment: 99.9% API availability during business hours
 Measurement: Monthly rolling window, business hours (8 AM - 6 PM local time)
 Exclusions: Scheduled maintenance with 48-hour notice
-Remedy: 10% service credit for each 0.1% below target, up to 100% of the monthly fee
+Remedy: 10% service credit for each full 0.1 percentage point below target, up to 100% of the monthly fee
 ```
 
 ## The Buffer Zone: Why SLOs Should Exceed SLAs

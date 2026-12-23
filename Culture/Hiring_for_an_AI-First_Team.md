@@ -6,13 +6,13 @@ If you aren't fluent in AI by now, you aren't competitive for an engineering job
 
 Fluent doesn't mean knowing a lot of tools. It means you can say what you handed over, what you kept, and how you checked the result. We can teach you our tools. The habit of checking the work has to be there already. ([Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are) covers why it matters to the rest of the team.)
 
-Ask every candidate the same five questions, and allow about an hour. Real work from anywhere counts, including side projects and open source, so nobody needs an employer that allows AI. Say all of this in the job posting.
+Ask every candidate the same five questions, and allow about an hour. Real work from anywhere counts, including side projects and open source, so nobody needs an employer that allows AI. Say all of this in the job posting, the AI ban included.
 
-Every answer gets a yes or a no. **A yes means the candidate made a decision and can tell you how they checked it.** To pass, they need at least four yeses, and questions 2 and 5 have to be among them. Those two show whether someone checks the work and owns the call.
+Every answer gets a yes or a no. **A yes means the candidate made a decision and can name a check that could have shown them wrong.** To pass, they need at least four yeses, and questions 2 and 5 have to be among them. Those two show whether someone checks the work and owns the call.
 
-Two people interview and score separately, after the follow-up question. Some answers will sit on the line, and that's a judgment. Write down what the candidate said, and settle any difference from the notes. Candidates can change names and numbers to protect an employer.
+Two people interview and score separately, after the follow-up question. Some answers will sit on the line. Write down what the candidate said, and settle any difference from the notes. Candidates can change identifying details to protect an employer.
 
-Structure helps. A [major re-analysis of hiring research](https://www.siop.org/tip-article/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/) found that structured interviews predict job performance better, on average, than any other method it compared. The results also varied a good deal from one interview to the next, so treat these questions, and my pass mark, as a starting point.
+Structure helps. A [major re-analysis of hiring research](https://www.siop.org/tip-article/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/) found that structured interviews predict job performance better, on average, than any other method it compared. Results varied a good deal between interviews, so treat these questions, and my pass mark, as a starting point.
 
 ## 1. Something you built
 
@@ -28,19 +28,19 @@ Structure helps. A [major re-analysis of hiring research](https://www.siop.org/t
 
 **Ask:** "When did it give you an answer that looked right and wasn't? How did you find out?"
 
-**Yes:** "Some of the new tests passed because they'd stopped checking anything. A green run couldn't show me which ones, so I broke the code on purpose to see which tests failed. We do that for every batch now."
+**Yes, for the story:** "Some of the new tests passed because they'd stopped checking anything. A green run couldn't show me which ones, so I broke the code on purpose to see which tests failed. We do that for every batch now."
 
 **No:** "It makes mistakes all the time, so you have to be careful."
 
 **Follow up:** Hand every candidate the same short piece of agent output with one mistake in it, one you haven't published, and ask what they'd check. "It promises one line per order. I'd give it two rows with the same order number, and two lines out would prove it wrong."
 
-These questions are public, so some stories will be rehearsed. This part can't be. A yes here takes a real mistake from their own work, however badly nerves spoil the telling, and a check that could prove this output wrong. It doesn't have to be the mistake you planted.
+These questions are public, so some stories will be rehearsed. This part can't be, so replace it if it leaks. A yes takes both: a real mistake from their own work, however badly nerves spoil the telling, and a check that could prove this output wrong. It doesn't have to be the mistake you planted.
 
 ## 3. Something you learned
 
 **Ask:** "What do you understand better than you did a year ago because you had AI to work with?"
 
-**Yes:** "How our database picks an index. I stopped taking its advice until I could predict the answer myself. I'd guess, then look at the plan it chose. Now I'm usually right, and I fixed two slow reports without help."
+**Yes:** "How our database picks an index. I stopped taking its advice until I could predict the answer myself. I'd guess, then look at the database's plan. Now I'm usually right, and I fixed two slow reports without help."
 
 **No:** "I've learned so much. It's like having an expert on call."
 
@@ -56,7 +56,7 @@ These questions are public, so some stories will be rehearsed. This part can't b
 
 **Follow up:** "Where would somebody new get stuck, and how do you know?"
 
-A brilliant setup that nobody else can use is the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem. Someone who has worked alone can still get a yes, if they've followed their own instructions on a clean machine and fixed what was missing.
+A brilliant setup that nobody else can use is the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem. Someone who has worked alone can still get a yes, if they've followed their own instructions on a clean machine and fixed anything missing.
 
 ## 5. A decision that was yours
 
@@ -78,9 +78,9 @@ Have your interviewers score these two before their first real candidate, and ta
 
 ## Before each new opening
 
-Give the questions and follow-ups to a current model and read its answers. If one of them would get a yes, rewrite the follow-up. Once people have been in the job for six months, compare their scores with how they're doing, and rework the question that misled you most. This set dates from December 2026.
+Give the questions to a current model, so your interviewers know what an invented story sounds like. Rewrite any follow-up that wouldn't expose one. Once people have been in the job for six months, compare their scores with how they're doing, and rework the question that misled you most. This set dates from December 2026.
 
-Candidates answer all of this without an assistant, unless you've agreed on one as an accommodation. That covers the exercise too, and the scoring stays the same. [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md) explains that choice.
+Candidates answer all of this without an assistant, unless you've agreed on one as an accommodation. That includes question 2's follow-up, and the scoring stays the same. [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md) explains that choice.
 
 ---
 

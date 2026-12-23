@@ -42,17 +42,17 @@ And they're owed the benefit of the doubt. A long pause and a glance to the side
 
 Write this policy with an expiry date and make somebody renew it every six months, on the evidence. The renewal question is this: can two interviewers now watch the same person work with an assistant and agree, for good reasons, on whether that person was directing the work or going along with it?
 
-You can test that without risking anyone's job prospects. Ask eight people at your company to volunteer, some who are very good with AI and some who are new to it, and promise that the results will never touch a performance review. A small team will have to borrow some of the eight, and probably the interviewers, from the team next door. If you can't borrow them, the ban stays for now.
+You can test that without risking anyone's job prospects. Ask eight people at your company to volunteer, some who are very good with AI and some who are new to it, and promise that the results will never touch a performance review. A small team will have to borrow some of them, and probably the interviewers, from the team next door. If you can't, the ban stays.
 
-Start by asking each volunteer about their recent work with AI, and have their leads write down the score they expect, and why. Then each volunteer does the same short exercise with the same assistant. Two interviewers who don't work with them score it separately, with the same [yes or no](./Hiring_for_an_AI-First_Team.md): did this person make the decisions and check the result?
+Start by asking each volunteer about their recent work with AI, and have their leads write down the score they expect, and why. Then each volunteer does the same short exercise with the same assistant. Two interviewers who don't work with them score it separately, with the same [yes or no](./Hiring_for_an_AI-First_Team.md): did this person make a decision, and run a check that could have shown them wrong?
 
 It passes when all three of these are true:
 
 1. The two interviewers give the same score to at least seven of the eight.
-2. The scores fit what the leads wrote down. Two interviewers can agree and both be wrong.
+2. Where they agree, the leads expected the same score, with one exception at most. Two interviewers can agree and both be wrong.
 3. Watching showed them something about how people direct or check an assistant that the first conversation had missed.
 
-Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot, the only round with an assistant in it. For your next few openings, add one short exercise with an assistant, scored separately by two interviewers who have no say in the hire, and tell every candidate beforehand that it won't count for or against them. Write down what you'd count as worth seeing. Decide from the rounds you already have, and open the exercise scores afterward. When the policy next comes up for renewal, read them together. If the two interviewers agreed, and they saw what you were looking for where the other rounds didn't, lift the ban.
+If it fails, the ban stays. Those numbers are my judgment, and eight people can't prove much, so a pass only earns a pilot, the one round with an assistant in it. For your next few openings, add one short exercise with an assistant, scored separately by two interviewers who have no say in the hire, and tell every candidate beforehand that it won't count for or against them. Write down what you'd count as worth seeing. Decide from the rounds you already have, and open the exercise scores afterward. When the policy next comes up for renewal, read them together. If the two interviewers agreed, and they saw what you were looking for where the other rounds didn't, lift the ban. If you can't tell, keep it.
 
 I expect a great deal about this work to change by the end of 2027, and I expect this ban to be part of it. I'll be glad to delete it.
 

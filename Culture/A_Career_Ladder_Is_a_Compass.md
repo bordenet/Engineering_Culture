@@ -42,7 +42,7 @@ Some ladders have picked up a line like this in the last couple of years. Take i
 
 ## One year, read both ways
 
-Take a hypothetical year. The engineer who knows a partner integration best wrote three design documents for complex features, and redid one of them after support saw it. They shipped one large feature late, and spent the spring on a complaint from that partner that nobody could pin down. It turned out to be three separate faults, and two other engineers fixed two of them from this engineer's notes.
+Take a hypothetical year. The engineer who knows a partner integration best wrote three clear design documents for complex features, and redid one of them because support first saw it when it was finished. They shipped one large feature late, and spent the spring on a complaint from that partner that nobody could pin down. It turned out to be three separate faults, and two other engineers fixed two of them from this engineer's notes.
 
 | Line | Old wording | New wording |
 |:--|:--|:--|
