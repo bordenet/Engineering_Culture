@@ -1,309 +1,116 @@
 # What vs. How: The Critical Distinction in Engineering Leadership
 
-*Why confusing outcomes with implementation kills projects before they start*
+*Why confusing outcomes with implementation kills projects before they start, and why it's easier than ever to do*
 
-Engineering projects often fail not because of technical incompetence, but because teams commit to an implementation before they have a clear, shared understanding of the problem.
+A product manager opens the Monday meeting by sharing their screen. Over the weekend, with the help of a coding agent, they built a new login page. It has single sign-on, it looks great, and it works. "Can we ship this by the end of the month?"
 
-This distinction determines whether your team builds the right thing, builds it efficiently, and adapts when circumstances change.
+It's an impressive piece of work, and everyone in the room starts talking about identity providers. Twenty minutes later somebody asks what was wrong with the old login page.
 
-Understanding when to focus on "what" versus "how" prevents wasted effort and misaligned solutions.
+In my observation, a lot of engineering disasters begin this way: a solution (the "how") arrives dressed as a problem (the "what"). The team builds it beautifully, then discovers that it doesn't solve the thing that was hurting. What's new is that the solution can now arrive already running.
 
-## Why This Distinction Matters
+## The What: The Outcome You Want
 
-In my observation, most engineering disasters start the same way: someone presents a solution (the "how") disguised as a problem statement (the "what"). The team rallies around the proposed solution, builds it beautifully, and then discovers it doesn't actually solve the real problem.
+**The "what" is the outcome, and it leaves the solution open.** What problem are we solving, for whom, and how will we know it's solved?
 
-Misaligning what and how can cost months of development time and sometimes kill entire products.
+For the login page, it turns out to be this:
 
-## Table of Contents
+> Reduce customer support tickets about login by 40% by the end of the second quarter.
 
-- [The What: Defining Outcomes](#the-what-defining-outcomes)
-- [The How: Choosing Methods](#the-how-choosing-methods)  
-- [Why Engineers Confuse Them](#why-engineers-confuse-them)
-- [The Decision Framework](#the-decision-framework)
-- [Common Anti-Patterns](#common-anti-patterns)
-- [Practical Implementation](#practical-implementation)
-- [Leading Through What vs. How](#leading-through-what-vs-how)
+Compare that with the version the team was handed:
 
-## The What: Defining Outcomes
+> Build single sign-on with OAuth 2.0 and integrate it with our services.
 
-**The "What" is the desired outcome, not the solution.** It answers: What problem are we solving? What value are we creating? What does success look like?
+The second one is a "how." It may even be the right one. You can't tell, because nothing in it says what would be better afterward.
 
-### What Good "What" Looks Like
+The same swap happens all over engineering:
 
-- **Problem-focused**: Starts with customer or business pain points
-- **Measurable**: Includes specific success criteria
-- **Solution-agnostic**: Doesn't prescribe the implementation approach
-- **Time-bound**: Has clear deadlines and milestones
+| A "how" in disguise | The "what" behind it |
+|:--|:--|
+| Implement Kubernetes with GitOps | Cut deployment time from 2 hours to 15 minutes, with no downtime |
+| Migrate to microservices | Let product teams ship without coordinating database changes |
+| Build a real-time dashboard | Spot system problems before customers do |
 
-**Example of clear "What":**
-> "Reduce customer support ticket volume for login issues by 40% within Q2, improving customer satisfaction and reducing operational costs."
+A good "what" has a number, a date, and room for more than one answer.
 
-**Not:**
-> "Build a single sign-on system using OAuth 2.0 and integrate it with our [microservices architecture](../EngFundamentals/SOA_and_Microservices.md)."
+## A Prototype Is a Great Question
 
-The second example is a "how" disguised as a "what" - it prescribes the solution before we've fully understood the problem.
+Should the product manager have stayed away from the keyboard? I hope not. A working prototype can show in thirty seconds what a requirements document struggles to explain in five pages. It lets people react to something real, and it's a wonderful development that anyone with an idea can now make one.
 
-### Engineering-Specific Examples
+Treat it as a question. "Is this the experience customers need?" is something you can take to five customers this afternoon. When the team does, three of them say they already know their password. They're locked out because the reset email takes ten minutes to arrive, and by then they've asked for two more.
 
-**Good "What" Statements:**
-- "Reduce deployment time from 2 hours to 15 minutes while maintaining zero-downtime deployments"
-- "Enable product teams to ship features independently without coordinating database migrations"
-- "Provide real-time system health visibility to prevent outages before they impact customers"
+Single sign-on wouldn't have touched that. The prototype still did its job. It got the team in front of customers on Monday.
 
-**Bad "What" Statements (Actually "How" in Disguise):**
-- "Implement Kubernetes with Helm charts and GitOps workflows"
-- "Migrate to microservices using event sourcing and CQRS patterns"  
-- "Build a React dashboard with GraphQL APIs and Redis caching"
+## The How: Several Ways to Get There
 
-Notice how the good examples focus on business outcomes, while the bad examples jump straight to technical solutions.
+Now that the "what" is clear, look for more than one way to reach it. For the login tickets, there are at least three:
 
-## The How: Choosing Methods
+1. **Fix the reset flow.** Send the email right away, and write error messages that say what to do next. About a week, with little risk.
+2. **Add single sign-on.** This helps large customers most, and it's several weeks of integration and support work, whoever writes the code.
+3. **Do the first now and plan the second.** Measure what's left after the reset fix, then decide.
 
-**The "How" is your implementation strategy.** It answers: What technologies will we use? What architecture patterns? What's our delivery approach?
+Agents make this step much better than it used to be. You can ask for five approaches, with the trade-offs of each, and have rough versions of two of them by tomorrow. Teams used to settle for the first workable idea because exploring a second one was expensive.
 
-### What Good "How" Looks Like
+When you choose, take the constraints in order: what the business needs, what the team can support, what the existing systems allow, and then what you'd enjoy building. Most of us feel the pull to start from the bottom of that list. New technology is fun, and curiosity is much of what makes engineers good. It just works better when it's pointed at the problem.
 
-- **Multiple options considered**: Explores different approaches before settling on one
-- **Justified choices**: Explains why this approach fits the specific context
-- **Constraint-aware**: Acknowledges team capabilities, timeline, and existing systems
-- **Adaptable**: Can change if circumstances shift or better options emerge
+## Tell the Agent the What
 
-### The Hierarchy of Constraints
+The distinction also decides how much good you get from an agent.
 
-Good "how" decisions consider constraints in order of importance:
+"Add single sign-on to the login page" will get you single sign-on. The agent has no reason to mention the slow email. Try this instead:
 
-1. **Business constraints**: Timeline, budget, compliance requirements
-2. **Team constraints**: Skills, experience, capacity
-3. **Technical constraints**: Existing systems, performance requirements, scalability needs
-4. **Preference constraints**: Technology choices, architectural patterns
+> Customers are opening too many support tickets about login. We want 40% fewer by the end of June. Here are last month's tickets and the login code. What's causing them, and what are our options? Stop there, so we can choose one together.
 
-Too many teams invert this hierarchy, leading with their preferred technologies rather than business needs.
+Now you've given it a problem, and there's a fair chance it finds the email queue before you do. Put the limits in as well: what has to stay the same, what you can't spend, and which customers can't be disrupted.
 
-### Engineering Implementation Examples
+Write those down somewhere the next person and the next agent can both read. An instruction with no reason behind it gets followed right up to the point where it stops making sense, and a reader who only has the "how" can't tell when that is.
 
-**For the login issue "What" above, good "How" options might include:**
+## Who Holds Which Part
 
-**Option 1: Quick Win Approach**
-- Improve error messages and add password reset flow
-- Add basic monitoring and alerting
-- Timeline: 2 weeks, minimal risk
+Product usually owns the "what," and engineering usually owns the "how." With prototypes flying in both directions, it pays to be clear about where one ends.
 
-**Option 2: Comprehensive Solution**  
-- Implement SSO with existing identity provider
-- Add multi-factor authentication
-- Timeline: 8 weeks, higher complexity
+If a product manager needs customers to get a reset email quickly, "it should arrive within thirty seconds, even on Monday mornings" is a requirement. "Use a Redis queue" is a design. The first leaves engineers free to find the simplest answer, and they're the ones who'll be paged about it. If a requirement shows up with a design inside, ask kindly what the design is meant to achieve. There's usually a good reason in there.
 
-**Option 3: Hybrid Approach**
-- Start with quick wins for immediate impact
-- Plan SSO implementation for next quarter
-- Timeline: 2 weeks immediate, 6 weeks follow-up
+It goes the other way, too. When engineers say "customers don't need that," they've stepped into the "what," and they should bring evidence like anyone else.
 
-Notice how each "how" maps back to the same "what" but with different trade-offs.
+## Keeping Them in Order
 
-## Why Engineers Confuse Them
+Before the technical discussion starts, ask:
 
-Understanding why smart people consistently mix up what and how helps you avoid the trap:
-
-### The Solution-First Mindset
-Engineers are trained to solve problems. When presented with a challenge, our instinct is to immediately start designing solutions. This makes us jump to "how" before fully understanding "what."
-
-**The pattern**: 
-1. Someone mentions a problem
-2. An engineer immediately thinks of a technical solution
-3. The solution becomes the goal
-4. The original problem gets forgotten or distorted
-
-### The Technology Fascination
-We love learning new technologies. When Kubernetes, GraphQL, or the latest framework captures our attention, we start looking for problems that justify using them.
-
-**Result**: Projects that exist primarily to explore technology rather than solve business problems.
-
-### The Complexity Bias
-Complex solutions feel more professional and intellectually satisfying than simple ones. This leads to over-engineering, building sophisticated systems to solve problems that could be fixed with configuration changes.
-
-### The Certainty Illusion
-"How" feels concrete and actionable. "What" can feel vague and political. Teams gravitate toward discussing implementation details because it feels like progress, even when they're building the wrong thing.
-
-## The Decision Framework
-
-Here's a practical approach for keeping what and how in proper order:
-
-### Step 1: Define Success Criteria (What)
-Before any technical discussion, write down:
-- What problem are we solving?
-- How will we know we've succeeded?
-- Who benefits and how?
+- What problem are we solving, and who has it?
 - What happens if we do nothing?
+- How will we know it worked, and when will we look?
+- What are two other ways to get the same result?
 
-**Avoid the meeting that starts with**: "We need to migrate to microservices..."  
-**Instead, start with**: "Our deployment process is blocking teams from shipping..."
+Then build something, measure it against the first three answers, and change the "how" if it isn't getting you there. Sometimes what you learn changes the "what" as well. That's healthy, provided you say so and write down the new one.
 
-### Step 2: Validate the Problem (Still What)
-- Talk to people who have this problem
-- Measure the current state
-- Understand the costs of the status quo
-- Confirm the problem is worth solving
+The more of the "how" your agents can take on, the more rides on that list. It's the part they'll be working from.
 
-### Step 3: Generate Options (How)
-Only after steps 1-2, brainstorm implementation approaches:
-- What are 3 different ways to solve this?
-- What are the trade-offs of each approach?
-- What constraints do we need to consider?
-
-### Step 4: Choose and Commit (How)
-Select the approach that best fits your constraints and context. Document why you chose this approach over alternatives.
-
-### Step 5: Build and Measure (How + What)
-Implement your chosen solution and measure against your original success criteria. Be prepared to adjust the "how" if you're not achieving the "what."
-
-## Common Anti-Patterns
-
-These patterns kill projects repeatedly:
-
-### Anti-Pattern 1: The Solution in Search of a Problem
-**Symptom**: "We should use GraphQL for our new API"  
-**Problem**: Starting with technology choice instead of user needs  
-**Fix**: "Our mobile team is struggling with over-fetching data. Let's explore options."
-
-### Anti-Pattern 2: The False Urgency
-**Symptom**: "We need to start migrating to microservices immediately"  
-**Problem**: Creating urgency around implementation without establishing why  
-**Fix**: "Our deployment bottlenecks are costing us X days per quarter. Here's how we'll address them."
-
-### Anti-Pattern 3: The Vague Business Case
-**Symptom**: "This will improve performance"  
-**Problem**: Unmeasurable outcomes that can't be validated  
-**Fix**: "This will reduce page load time from 3 seconds to under 1 second for 80% of users."
-
-### Anti-Pattern 4: The Technology Resume Building
-**Symptom**: Choosing technologies based on what engineers want to learn  
-**Problem**: Optimizing for individual growth over business needs  
-**Fix**: Match technology choices to problem requirements and team capabilities
-
-### Anti-Pattern 5: The Perfectionist Trap
-**Symptom**: "We need to get the architecture right before we can build anything"  
-**Problem**: Over-designing based on hypothetical future requirements  
-**Fix**: Start with the simplest solution that addresses current needs, then evolve
-
-## Practical Implementation
-
-### For Individual Contributors
-
-**In meetings, ask these questions:**
-- What problem are we trying to solve?
-- How will we measure success?
-- What are alternative approaches?
-- Why is this approach better than simpler options?
-
-**When writing design docs:**
-1. Start with problem statement and success criteria
-2. Explore multiple implementation options
-3. Justify your chosen approach
-4. Include measurement plan
-
-See [Project Planning: A Practical Guide to Documents](Project_Planning_Mechanisms:_Documents.md) for specific guidance on which document types best capture "what" vs "how" decisions.
-
-### For Engineering Managers
-
-**Use the "What vs. How" lens to evaluate proposals:**
-- Is this solving a real business problem?
-- Are we considering multiple implementation approaches?
-- Do we have clear success metrics?
-- Can we start simpler and evolve?
-
-**In planning sessions:**
-- Demand clear problem statements before discussing solutions
-- Push back on technology-first proposals
-- Ask for measurement plans, not just delivery plans
-
-### For Senior Leaders
-
-**Set organizational expectations:**
-- All project proposals must start with problem definition
-- Technical decisions require business justification
-- Teams must consider multiple implementation approaches
-- Success is measured by outcomes, not outputs
-
-**Create incentives:**
-- Reward teams that solve problems simply
-- Celebrate when teams change approach based on new information
-- Measure and share the business impact of engineering work
-
-## Leading Through What vs. How
-
-### The Art of Productive Tension
-
-Great engineering leaders create productive tension between what and how:
-
-- **Push back on solutions** that don't have clear problem statements
-- **Challenge assumptions** about why certain approaches are necessary
-- **Demand measurement plans** for all significant engineering investments
-- **Celebrate pivots** when teams discover better ways to achieve their goals
-
-### Building the Right Culture
-
-Teams that excel at this distinction share common practices:
-
-**They start meetings with problem context**, not solution proposals  
-**They measure business impact**, not just technical metrics  
-**They treat architecture as a means**, not an end  
-**They're comfortable changing approach** when they learn new information
-
-### The Leadership Mindset
-
-As an engineering leader, your job is to:
-
-1. **Protect the "what"** from being diluted by implementation details
-2. **Enable great "how" decisions** by providing context and constraints
-3. **Create space for iteration** between what and how as you learn
-4. **Model the behavior** by always leading with problem statements
-
-The most successful engineering organizations have leaders who are equally comfortable challenging vague problem statements and pushing back on over-engineered solutions.
-
-## The Bottom Line
-
-Separating what from how isn't academic. It's the difference between building systems that matter and building impressive solutions to problems that don't exist.
-
-**Master the "what" first**: Clear problem definitions, measurable outcomes, validated user needs. Without this foundation, even perfect execution leads to beautiful failures.
-
-**Optimize the "how"**: Once you're solving the right problem, choose the simplest approach that meets your constraints. You can always evolve toward sophistication as you learn.
-
-**Stay connected**: Regularly check that your "how" is still serving your "what." The best teams pivot implementation approaches while staying locked on their desired outcomes.
-
-Lead with what, then figure out how.
+So lead with what, and then figure out how. And in the next Monday meeting, be the one who asks about the old login page in the first minute instead of the twentieth.
 
 ## Additional Reading
 
-### Essential Framework Connections
-- **[The PR-FAQ Mechanism](The_PR-FAQ.md)** - Amazon's approach to defining "what" before exploring "how"
-- **[The One-Pager](The_One-Pager.md)** - Distilling both what and how into clear, actionable summaries
-- **[People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md)** - Why technology choices (the "how") should serve people and process needs (the "what")
-
-### Recommended Books
-- **[Working Backwards](https://www.workingbackwards.com/)** by Colin Bryar - Amazon's systematic approach to separating customer needs from implementation details
-- **[The Lean Startup](http://theleanstartup.com/)** by Eric Ries - Build-measure-learn cycles that keep "how" aligned with "what"
-- **[Escaping the Build Trap](https://melissaperri.com/book)** by Melissa Perri - Product management principles that apply to engineering leadership
+- **[The PR-FAQ Mechanism](./The_PR-FAQ.md)** - Amazon's approach to defining "what" before exploring "how"
+- **[The One-Pager](./The_One-Pager.md)** - Getting both what and how onto a single page
+- **[Working Backwards](https://www.workingbackwards.com/)** by Colin Bryar and Bill Carr - Starting from the customer and working back to the implementation
+- **[Escaping the Build Trap](https://melissaperri.com/book)** by Melissa Perri - What happens when shipping becomes the goal
 
 ---
 
 ## 🧭 Navigation
 
-**🏠 [Engineering Culture](../README.md)** → **📂 [SDLC](../README.md#sdlc)** → **📄 Understanding What vs How**
+**🏠 [Engineering Culture](../README.md)** → **📂 [SDLC](../README.md#sdlc)** → **📄 What vs. How**
 
 **Quick Links:** [🔝 Back to Top](#what-vs-how-the-critical-distinction-in-engineering-leadership) | [📚 Additional Reading](#additional-reading) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
-**Related in This Series:**
-- [Mechanisms: Building Self-Correcting Systems](./Mechanisms:_Building_Self-Correcting_Systems.md) - *Framework for systematic improvement*
-- [Project Planning Documents](./Project_Planning_Mechanisms:_Documents.md) - *Choosing the right documentation approach*
-- [The PR-FAQ Mechanism](./The_PR-FAQ.md) - *Amazon's "what before how" approach*
-
 **Related Topics:**
-- [People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) - *Getting organizational priorities right*
-- [Professional Writing Tips](../Culture/Professional_Writing_Tips.md) - *Clear communication of what vs how*
+- [What Should We Estimate When Code Is Cheap?](./What_to_Estimate_When_Code_Is_Cheap.md) - *One feature, nine working days, and half a day of coding*
+- [The PR-FAQ Mechanism](./The_PR-FAQ.md) - *Working backwards from the customer*
+- [The One-Pager](./The_One-Pager.md) - *A forcing function for clarity*
+- [People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) - *Getting the order right*
 
 ---
 
-*Have hard-won lessons about separating what from how? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
+*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
 
 ***
 
