@@ -14,7 +14,7 @@ So take the failed payments out. They keep going out the old way, and the summar
 
 **A cleanup of duplicate customer records.** A job finds records that look like the same customer and merges them. Turn it off, and the merging stops. The merged records stay merged. By then invoices have gone out on them, and customers have changed their addresses. Restoring last night's backup would wipe out everyone else's changes too.
 
-So the first version merges nothing. It lists the pairs it would merge, and people who know the customers check a sample. The second version links the two records and keeps both originals, and the team practices splitting a pair before it links a real one. The invoices still can't be unsent, so those wait until the links have held up for a month.
+So the first version merges nothing. It lists the pairs it would merge, and people who know the customers check a sample. The second version links the two records and keeps both originals, and the team practices splitting a pair before it links a real one. The invoices still can't be unsent, so those wait until the people who know the customers have checked a month of links.
 
 Jeff Bezos calls decisions you can walk back [two-way doors](https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm) and argues for making them quickly. Most releases have both kinds of door in them, and a flag only tells you about one.
 

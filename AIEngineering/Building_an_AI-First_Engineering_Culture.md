@@ -14,7 +14,7 @@ Run an open survey the team can see. Ask: *How often do you use AI tools? For wh
 
 Here's an uncomfortable reality: when you detect an unfixable gap in productivity due to non-adopters, it's time for an honest, likely difficult conversation with the engineer. This isn't about punishing people who learn differently. It's about recognizing that some gaps won't close with training or encouragement. Leaders need to watch for these signals early. Productivity problems that go undetected by leaders can sink team morale and hurt the product.
 
-I now explicitly hire for AI fluency. Not "AI expertise," but fluency. Can candidates describe how they use AI in their current work? Do they reach for prompting or default to manual approaches? For me, AI fluency is now the bar for getting hired, and a signal of adaptability: candidates should be able to explain when AI improves their work and when it does not. See [five questions for that](../Culture/Hiring_for_an_AI-First_Team.md), and [why I'd leave the assistant out of the interview](../Culture/Why_Ban_AI_in_Interviews_Today.md).
+I now explicitly hire for AI fluency. Not "AI expertise," but fluency. It's the bar for getting hired, and [Hiring for an AI-First Team](../Culture/Hiring_for_an_AI-First_Team.md) says what I mean by it and how I test for it. It's also a signal of adaptability: candidates should be able to explain when AI improves their work and when it does not. I still [leave the assistant out of the interview](../Culture/Why_Ban_AI_in_Interviews_Today.md).
 
 **Identify friction points.** Where do engineers spend time on repetitive work? PR descriptions. Test boilerplate. Documentation. Commit messages. Changelogs. Release notes. These are your targets.
 

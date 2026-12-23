@@ -22,15 +22,15 @@ The second is a "how." It may even be the right one. You can't tell, because not
 
 The same swap happens all over engineering. "Migrate to microservices" is a "how." The "what" behind it might be to let product teams ship without coordinating database changes, and there's more than one way to get that.
 
-A good "what" has a starting point, a target with a reason behind it, and a date. It also needs a second measure, because the first can be met badly. Tickets fall when the help link is hard to find. The five-minute measure catches that, as long as you count everyone who was locked out and not only the ones who wrote in.
+A good "what" has a starting point, a target with a reason behind it, and a date. It also needs a second measure, because the first can be met badly. Tickets fall when the help link is hard to find. The five-minute measure catches that, as long as you time everyone from their first failed login to their next good one, and not only the people who wrote in.
 
 ## A Prototype Is a Question
 
 The product manager was right to build the page. A working prototype gives people something to react to, and anyone with an idea can now make one. The mistake would be to treat it as the answer.
 
-As a question, it's useful the same day. The team shows it to five customers. Three of them say they already know their password. They were locked out because the reset email took ten minutes to arrive, and by then they'd asked for two more. The team counts last month's tickets, and 240 of the 500 mention that email.
+As a question, it's useful the same day. The team shows it to five customers. Three of them say they don't mind having a password. They were locked out because the reset email took ten minutes to arrive, and by then they'd asked for two more. The team counts last month's tickets, and 240 of the 500 mention that email.
 
-Single sign-on wouldn't have fixed it. The prototype got the team in front of customers, and that did. (Before a prototype reaches all of your customers, read [Bias for Action](../Culture/Bias_for_Action.md).)
+Single sign-on wouldn't have made that email any faster. The prototype got the team in front of customers, and that did. (Before a prototype reaches all of your customers, read [Bias for Action](../Culture/Bias_for_Action.md).)
 
 ## The How: Several Ways to Get There
 
@@ -42,13 +42,13 @@ With the "what" settled, look for more than one way to reach it.
 
 Don't settle for the first workable idea, now that trying two is affordable. Choose between them on what customers get, what it costs, and what your team can support. If the strongest argument for an option is the technology in it, read [The People-Process-Technology Triad](../Culture/People_-_Process_-_Technology_Triad.md) first.
 
-Product usually owns the "what" and engineering usually owns the "how," which is also how [planning documents](./Project_Planning_Mechanisms:_Documents.md#the-golden-rules) divide up. "The reset email should arrive within thirty seconds, even on Monday mornings" is a requirement. "Use a Redis queue" is a design, and the engineers who'll be paged about it should choose it. Either side can cross the line if it brings evidence.
+Product usually owns the "what" and engineering usually owns the "how," which is also how [planning documents](./Project_Planning_Mechanisms:_Documents.md#the-golden-rules) divide up. "The reset email should arrive within thirty seconds, even on Monday mornings" is a requirement. "Use a Redis queue" is a design, and that's engineering's to choose. Either side can question the other's choice if it brings evidence.
 
 ## Give the Agent the What, Too
 
 "Add single sign-on to the login page" will get you single sign-on. Nothing in that request invites the agent to mention the slow email. This does:
 
-> Customers open about 500 login tickets a month, and we want 300 by the end of June. Here are last month's tickets and the login code. What would you try, and what would each option cost us?
+> Customers open about 500 login tickets a month, and we want 300 by the end of June, with half of locked-out customers back in within five minutes. Here are last month's tickets and the login code. What would you try, and what would each option cost us?
 
 Add the limits: what has to stay the same, what you can't spend, and which customers can't be disrupted. Include the reasons, and keep them [where your agents will read them](../AIEngineering/The_Evolution_of_AI-First_Thinking.md#human-ai-feedback-loops). An agent that knows only the "how" can't tell you when it has stopped making sense.
 

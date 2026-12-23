@@ -8,13 +8,13 @@ Those two pull against each other, and I chose them both. The live rounds show m
 
 ## What I give up
 
-I don't get to watch a candidate direct an assistant, check its work, or overrule it. That's a large part of the job now. I can ask about it, and every candidate has to pass [five questions](./Hiring_for_an_AI-First_Team.md) that do, but hearing about a skill is weaker evidence than seeing it.
+I don't get to watch a candidate direct an assistant, check its work, or overrule it. That's a large part of the job now. I can ask about it, and every candidate has to meet the bar on [five questions](./Hiring_for_an_AI-First_Team.md) that do, but hearing about a skill is weaker evidence than seeing it.
 
 ## What I get
 
 [Ask Better Questions](./Ask_Better_Questions.md) describes the person I'm trying to hire: someone who uses AI with intellectual curiosity, to get better at what they do, and still owns the result. The alternative is to abdicate, to pass the problem along, accept what comes back, and let the responsibility go with it. Good people drift into that when they're tired or rushed. From the outside, on a good day, the two can produce exactly the same code.
 
-An interview is my one chance to tell them apart before we've made each other any promises. If a candidate and a very capable assistant hand me a clean design for a rate limiter, I've learned that the pair of them can design a rate limiter. I can't tell which of them noticed the hard part. I came to find out what this person notices, what they wonder about, and what they'd stand behind.
+An interview is my one chance to tell them apart before we've made each other any promises. If a candidate and a very capable assistant hand me a clean design for a rate limiter, I've learned that the pair of them can design a rate limiter. I can't tell which of them noticed the hard part. I came to find out what this person notices, what they wonder about, and what they'd stand behind. That doesn't prove they'll bring it to their work with AI every day. It does tell me they have it.
 
 It should be possible to score that with the assistant in the room. Until two interviewers can do it and agree with each other, a candidate's livelihood is a poor thing to practice on.
 
@@ -42,15 +42,17 @@ And they're owed the benefit of the doubt. A long pause and a glance to the side
 
 Write this policy with an expiry date and make somebody renew it every six months, on the evidence. The renewal question is this: can two interviewers now watch the same person work with an assistant and agree, for good reasons, on whether that person was directing the work or going along with it?
 
-You can test that without risking anyone's job prospects. Ask eight people at your company to volunteer, some who are very good with AI and some who are new to it, and promise that the results will never touch a performance review. A small team will have to borrow some of the eight, and probably the interviewers, from the team next door. If it can't, the ban stays for now. Each volunteer does the same short exercise with the same assistant. Two interviewers who don't work with them score separately, using the [strong, mixed, and weak key](./Hiring_for_an_AI-First_Team.md), on what each person asked for, checked, and threw away.
+You can test that without risking anyone's job prospects. Ask eight people at your company to volunteer, some who are very good with AI and some who are new to it, and promise that the results will never touch a performance review. A small team will have to borrow some of the eight, and probably the interviewers, from the team next door. If you can't borrow them, the ban stays for now.
+
+Start by asking each volunteer about their recent work with AI, and have their leads write down what they expect to see. Then each volunteer does the same short exercise with the same assistant. Two interviewers who don't work with them score it separately with the [strong, mixed, and weak key](./Hiring_for_an_AI-First_Team.md), going by what each person did.
 
 It passes when all three of these are true:
 
 1. The two interviewers give the same score to at least seven of the eight, and are never two levels apart.
-2. The scores fit what their own leads already know about how those people work. Two interviewers can agree and both be wrong.
-3. Watching showed them something about how people direct or check an assistant that a conversation about past work had missed.
+2. The scores fit what the leads wrote down. Two interviewers can agree and both be wrong.
+3. Watching showed them something about how people direct or check an assistant that the first conversation had missed.
 
-Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot, the only round with an assistant in it. For your next few openings, add one short exercise with an assistant, and tell every candidate beforehand that it won't count for or against them. Decide from the rounds you already have, and open the exercise scores afterward. Lift the ban when those scores keep showing you something that mattered and that the other rounds missed.
+Those numbers are my judgment, and eight people can't prove much. So the next step is a pilot, the only round with an assistant in it. For your next few openings, add one short exercise with an assistant, and tell every candidate beforehand that it won't count for or against them. Write down what you'd count as worth seeing. Decide from the rounds you already have, and open the exercise scores afterward. When the policy next comes up for renewal, read them together. If the exercise showed you what you were looking for and the other rounds didn't, lift the ban.
 
 I expect a great deal about this work to change by the end of 2027, and I expect this ban to be part of it. I'll be glad to delete it.
 

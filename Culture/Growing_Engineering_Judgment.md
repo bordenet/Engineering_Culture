@@ -24,7 +24,7 @@ You'll be wrong sometimes, in front of people. Say what you expected, say what h
 
 The skill underneath all of this is noticing what you don't know yet and caring enough to go and find out. Go ask for the finance file.
 
-*P.S. for your manager: none of this happens in the gaps between tickets. Give this engineer something real to own, with a cost of failure you can live with. Set aside a few hours a month for the senior engineer who'll be answering the phone, and take them out of the plan now, while it's easy. When a prediction turns out wrong, be curious about it in public. The rest of the team is watching to see whether it's safe to write one down.*
+*P.S. for your manager: none of this happens in the gaps between tickets. Give this engineer something real to own, with a cost of failure you can live with. Set aside a few hours a month for the senior engineer who'll be answering the phone, and take those hours out of the plan now, while it's easy. When a prediction turns out wrong, be curious about it in public. The rest of the team is watching to see whether it's safe to write one down.*
 
 ---
 

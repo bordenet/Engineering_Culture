@@ -40,7 +40,7 @@ Where do questions like those come from? Experience, mostly, and your team has a
 
 Do this only for incidents that resulted from a code regression, where something worked, a code change was merged, and then it didn't. Those come with a diff that a reviewer could have stopped. Leave out capacity problems, vendor outages, configuration mistakes, and operator error, where there was no code change to catch. Our retry limit qualifies.
 
-Pick ten, if you have that many, and set two of them aside before you start. For each one, check out the code as it was just before the merge, so the agent can't read the fix or the write-up. Give your reviewer agent what a reviewer had that day, and nothing written since. Run it a few times, because the answers will vary. Then compare what it said with the COE. Did it raise the actual failure? Would it have stopped the merge, or was it the ninth comment?
+Pick ten, if you have that many, and set two of them aside before you start. For each one, check out the code as it was just before the merge, without the later history. Then give your reviewer agent the proposed change and whatever else a reviewer had that day, and nothing written since. Run it a few times, because the answers will vary. Then compare what it said with the COE. Did it raise the actual failure? Would it have stopped the merge, or was it the ninth comment?
 
 The misses are the useful part. For each one, write down the question that would have caught it. "What happens when this dependency is slow instead of down?" does more for your reviewer agent than "be careful with retries." [Add the question to its instructions](../AIEngineering/The_Evolution_of_AI-First_Thinking.md#human-ai-feedback-loops) and run the set again, with some harmless changes mixed in to make sure it hasn't started objecting to everything. Then try the two you set aside. They'll help you tell a better reviewer from one that has learned your answers.
 
@@ -52,7 +52,7 @@ Keep the set, because you'll want it again. In [an October 2026 study](https://a
 
 By now the engineer has real options. Leave the limit at three and add backoff. Go to five, but cap total retries so a slow API doesn't get buried. Leave the client alone and find out why the API is slow. An agent can lay out the trade-offs. Unless somebody has told it, it won't know that the biggest traffic day of the year is next week, or that the API team is halfway through a migration.
 
-The engineer knows both, so the engineer decides, and writes the decision down in a form the team can [reopen later](./Disagree_and_Commit.md). Save this for changes that behave differently under stress or are hard to undo.
+The engineer knows both, so the engineer decides, and writes the decision down in a form the team can [reopen later](./Disagree_and_Commit.md). Save this for changes that behave differently under stress or are [hard to undo](./Bias_for_Action.md).
 
 Then, when somebody in an incident review asks about the retry limit, the answer is "That was my call, and here's why." Agents may have done the digging, the arguing, and most of the typing. Nobody has to wonder who owns it. That's the person I try to hire, and it's the reason behind [Why I'd Ban AI in Interviews Today](./Why_Ban_AI_in_Interviews_Today.md).
 

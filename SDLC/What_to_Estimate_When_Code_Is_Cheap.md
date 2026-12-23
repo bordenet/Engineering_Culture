@@ -4,7 +4,7 @@
 
 An agent cuts the coding on a feature from three days to half a day. The customer gets it about 22% sooner.
 
-This is why, for a data export that needs a security decision. The numbers are made up to show the arithmetic.
+The table shows why, for a data export that needs a security decision. The numbers are made up to show the arithmetic.
 
 | Step | Working days |
 |:--|--:|
@@ -24,7 +24,7 @@ A planning meeting that debates whether this is a three or a five is mostly talk
 
 When someone asks when it will be ready, answer from history. Take the last twenty comparable items and measure each one from the day somebody started to the day a customer could use it. If 17 of the 20 took eleven days or fewer, say exactly that: "Seventeen of our last twenty like this were done within eleven days." The review queue is already in there, along with the week that security was away.
 
-It's a small record, so give people the count and leave it at that. If something has changed since then, ask which rows it changed. For a team that adopted agents in September, July's coding times are history. July's security queue may still be the best evidence you have.
+It's a small record, so give people the count and leave it at that. Look at what's still stuck in the queue, too, because finished items can't show you that. If something has changed since then, ask which rows it changed. For a team that adopted agents in September, July's coding times are history. July's security queue may still be the best evidence you have.
 
 ## Keep the argument that estimating used to start
 

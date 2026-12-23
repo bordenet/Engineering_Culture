@@ -38,7 +38,7 @@ It may still end with a no. Say Orders decides that its own process is good enou
 
 That's fine for a shared format. It isn't fine for the list of customers that's three years out of date, because a customer who's missing from it can be broken without warning. A team can decline your standard. It can't quietly accept that risk for the whole company. Take it to the person who can, with the cost of fixing it, and let them decide in the open.
 
-Here that's the director, who gives Orders a month to fix the list and lets it keep its own format. You set out to change three teams. You have two on a shared standard, and customers of all three will hear before something they use goes away.
+Here that's the director, who gives Orders a month to fix the list and lets it keep its own format. You set out to change three teams. You have two on a shared standard, and the third is fixing the list that worried you most.
 
 ---
 

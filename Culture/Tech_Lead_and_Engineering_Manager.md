@@ -11,7 +11,7 @@ That sounds clear until a project runs late. Then each of them assumes that a de
 | Which design to use | Tech lead | The engineers building it |
 | Whether to build it or buy it | Manager | Tech lead, the engineers |
 | Whether it's technically ready | Tech lead | The engineers, manager |
-| When customers get it | Product manager | Tech lead, manager |
+| When customers get it, once it's ready | Product manager | Tech lead, manager |
 | Who works on it | Manager | Tech lead, and the engineer |
 | What gets dropped to make room | Manager | Product manager, tech lead |
 | How someone is doing | Manager | Tech lead |
@@ -25,7 +25,7 @@ Your answers may differ. What matters is one name in the middle column, and that
 
 **Who works on it.** The tech lead sees who would finish fastest. The manager also sees who needs the practice and who has carried the last three deadlines. When they disagree, the manager decides and tells the tech lead what it will cost the schedule.
 
-**What agents may merge.** This is the newest row. Agents can merge low-risk changes, as long as a person decides which kinds qualify and answers for the list. That's a judgment about technical risk, so it belongs to the tech lead: small dependency updates that the tests cover and a rollback would undo, perhaps, and nothing that touches payments. It also changes what several people do all day, which is why the manager has to be heard first. Everything off the list waits for a human reviewer.
+**What agents may merge.** This is the newest row. Agents can merge low-risk changes, as long as a person decides which kinds qualify and answers for the list. That's a judgment about technical risk, so it belongs to the tech lead: small dependency updates that the tests cover and that [leave nothing behind after a rollback](./Bias_for_Action.md), perhaps, and nothing that touches payments. It also changes what several people do all day, which is why the manager has to be heard first. Everything off the list waits for a human reviewer.
 
 ## Two views of the same late project
 

@@ -31,13 +31,13 @@ Check your motives first. If you're venting, scoring a point, or building a file
 
 Then test your draft. Ask an agent which words are observations and which are guesses. It will probably flag "you were bored." Leave out names and private details unless your company has approved the tool for them, and have the conversation yourself.
 
-Within a day or two is best, in private, while you both remember it. "Can I give you some feedback about this morning?" takes five seconds, and it lets him say "yes, but after lunch."
+Within a day or two is best, in private, while you both remember it. "Can I give you some feedback about this morning?" takes five seconds, and it leaves room for "yes, but after lunch."
 
 ## Then Ask
 
 Three sentences in, stop talking and find out what you've missed. The Center for Creative Leadership adds a fourth step, [asking about intent](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/), and it's the most valuable one.
 
-"What was going on for you?" is a good way to put it. Maybe he was typing because a customer was down and he'd been asked to keep an eye on it. That doesn't change what happened to Sarah. It changes what you'd both do about it. He could say so at the start of the meeting next time, or skip the meeting and give the customer his full attention.
+"What was going on for you?" is a good way to put it. Maybe the engineer was typing because a customer was down and he'd been asked to keep an eye on it. That doesn't change what happened to Sarah. It changes what you'd both do about it. He could say so at the start of the meeting next time, or skip the meeting and give the customer his full attention.
 
 Agree on one thing to try, and say how you'll help.
 
