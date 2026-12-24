@@ -16,8 +16,6 @@ I don't get to watch a candidate direct an assistant, check its work, or overrul
 
 An interview is my best chance to tell them apart before making an offer. If a candidate and a very capable assistant hand me a clean design for a rate limiter, I can't tell which of them noticed the hard part. Without the assistant, I'll know the candidate can, even if I can't prove they'll do it every day.
 
-It should be possible to score that with the assistant in the room. I won't practice on people who need the job until two interviewers can do it and agree with each other.
-
 ## The case against me
 
 The strongest objection is that I'm testing people under conditions they'll never work in. In October 2025, Meta made that argument for a [pilot of interviews with an AI assistant built in](https://coderpad.io/blog/hiring-developers/ai-in-the-interview-is-not-cheating-it-is-the-job-according-to-meta/), as told by the company that supplies the software. In May 2026, Google was [reported to be running one](https://careers.northeastern.edu/blog/2026/05/13/googles-ai-assisted-coding-interview-2026-guide/), too. They may well be right before I am. They also run enough interviews to find out whether the scores mean anything, which a team that hires six people a year doesn't.
@@ -38,15 +36,9 @@ Make the interview worth their time, too. Reciting an algorithm from memory says
 
 If you suspect a hidden assistant, remember that a long pause and a glance to the side can also be nerves, a second language, or a page of careful notes. Ask another question about what they just said. Write down what you heard and leave your suspicions out of it.
 
-## Ending it
+## Why "today"
 
-Give this policy an expiry date and make somebody renew it every six months, on the evidence. The question is whether two interviewers can watch someone work with an assistant and agree on whether that person was directing the work or going along with it.
-
-You can test that without risking anyone's job prospects. Ask eight colleagues to volunteer, with a range of AI experience, and promise that the results will never touch a performance review. Have their leads write down the score they expect. Each volunteer does the same short exercise with the same assistant, and two interviewers who don't work with them score it separately, using the [yes or no](./Hiring_for_an_AI-First_Team.md) from the hiring questions.
-
-It passes if the interviewers agree on at least seven of the eight, and the leads expected those scores with one exception at most. That's my judgment, and eight people can't prove much, so a pass only earns a pilot: one extra exercise in real interviews, scored by people with no say in the hire, with candidates told that it doesn't count. If it shows you something the other rounds missed, lift the ban. Otherwise, keep it and try again in six months.
-
-I expect a great deal about this work to change by the end of 2027, and I expect this ban to be part of it. I'll be glad to delete it.
+The ban is in deliberate tension with hiring for AI fluency, and it's my answer for today. AI is getting much better every few months, and I expect a lot about this work to change by the end of 2027. I see a day in the not too distant future when all of this will need to be reconsidered, this ban included.
 
 ---
 
