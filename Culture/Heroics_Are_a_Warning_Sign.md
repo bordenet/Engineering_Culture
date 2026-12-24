@@ -4,31 +4,19 @@
 
 At iStreamPlanet, some people tried to [shoulder all the production alarms themselves](../EngFundamentals/How_to_Construct_a_Useful_Dashboard.md#phase-5-implement-production-alerting). They burned out, the alarms kept coming, and the underlying problems didn't get fixed any faster. What helped was spreading the load and tuning relentlessly, and some of those same people helped lead us there.
 
-Teams review failures. A rescue usually gets a thank-you message, so whatever made it necessary is still there the next time. Review the rescue too.
+Teams review failures. A rescue usually gets a thank-you message, so whatever made it necessary is still there the next time. Review the rescue too, the way you'd review [any other incident](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#blameless-post-incident-review).
 
-## Write it up like an incident
+## What a rescue costs
 
-Use roughly the shape of a [COE](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#blameless-post-incident-review). The incident under review is that the system needed a hero.
+When a system needs one particular expert to recover it, customers are depending on that person being available. The quick fix tends to stay in place, what the expert knows doesn't get written down, and they can't take a vacation without worrying about it. Google's SRE book names [what too much repeated work like this leads to](https://sre.google/sre-book/eliminating-toil/): burnout, stalled careers, and good people leaving.
 
-| Section | What to write |
-|:--|:--|
-| What happened | The timeline, who stepped in, whether they were on call, and how they found out |
-| What went well | What customers were spared, and a thank-you by name. Say how the person will get the time back. |
-| What went wrong | What the on-call engineer tried, and where the runbook ran out. "Restart the services" is a typical entry, with no mention of the order they have to start in. |
-| Where we got lucky | Google's [example postmortem](https://sre.google/sre-book/example-postmortem/) has this heading. Use it for anything that depended on one person seeing a message. |
-| Impact | The customer impact, and the cost to the rescuer: how many times this has happened in the past year, and what work it interrupted |
-| Why it took a hero | Usually one person had the knowledge, and neither they nor the team had noticed how rare it was. |
+The same risk builds up in ordinary working hours when only one engineer understands the team's agent setup. That's the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem, and it needs the same attention.
 
-The rescuer's cost belongs in there because it adds up. Google's SRE book names [what too much repeated work like this leads to](https://sre.google/sre-book/eliminating-toil/): burnout, stalled careers, and good people leaving.
+## What to do instead
 
-## Then take four actions
+Share the on-call load across the team, with enough people to cover it and time for a proper handoff. Write runbooks that somebody other than the author can use, and let people practice with them on past incidents or in a test environment, so that their first try isn't during an outage. Where the same repair keeps coming back, automate it.
 
-1. Write down what the rescuer knew, without giving them homework. An agent can turn the commands, logs, and chat messages into a timeline and a draft runbook, and flag every step where the reason isn't clear. The rescuer only has to answer those questions.
-2. Have somebody else do it. Recreate the failure in a test environment, and let the on-call engineer work from the new runbook while the rescuer watches without helping. Fix whatever gets in the way, whether that's the runbook, their access, or the environment.
-3. Remove the need for it. If services have to start in a certain order, make each one wait for the ones it depends on. If a retry can ship an order twice, have the receiver ignore an ID it has already seen. Give this to a named engineer other than the rescuer, with a date, and take something else out of the plan to make room.
-4. Look for the next one. Ask each person on the team whose vacation makes them nervous. Count the daytime rescues, too: the [only person who can repair the team's agent setup](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf), and the reviewer who reads twice their share because so much more code is being written.
-
-Go through the review with the team and start with what went well. When the third action is finished, thank that engineer in front of the team as well. Prevention is harder to see than a rescue, so a leader has to point it out.
+Then look at what the team rewards. If rescues get more recognition than the work that makes them unnecessary, change that. Thank the rescuer, and thank the engineer who fixed the cause just as publicly. Prevention is harder to see than a rescue, so a leader has to point it out.
 
 ---
 
