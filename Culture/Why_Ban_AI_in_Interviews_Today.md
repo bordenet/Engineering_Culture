@@ -4,37 +4,33 @@
 
 I want to hire people who use AI every day. I also want AI banned from the interview: every live round, from the first phone screen to the last conversation.
 
-Those two pull against each other, and I chose them both. The live rounds show me what a person notices, questions, and decides without help. A conversation about their past work tells me how they use AI.
+It's a deliberate tension. The live rounds show me what a person notices, questions, and decides without help, and a conversation about their past work tells me how they use AI.
 
 ## What I give up
 
-I don't get to watch a candidate direct an assistant, check its work, or overrule it. That's a large part of the job now. I can ask about it, and every candidate has to meet the bar on [five questions](./Hiring_for_an_AI-First_Team.md) that do, but hearing about a skill is weaker evidence than seeing it.
+I don't get to watch a candidate direct an assistant, check its work, or overrule it, and that's a large part of the job now. I can ask about it, and [Hiring for an AI-First Team](./Hiring_for_an_AI-First_Team.md) has the questions, but hearing about a skill is weaker evidence than seeing it.
+
+The strongest objection is that I'm testing people under conditions they'll never work in. In October 2025, Meta made that argument for a [pilot of interviews with an AI assistant built in](https://coderpad.io/blog/hiring-developers/ai-in-the-interview-is-not-cheating-it-is-the-job-according-to-meta/), as told by the company that supplies the software. In May 2026, Google was [reported to be running one](https://careers.northeastern.edu/blog/2026/05/13/googles-ai-assisted-coding-interview-2026-guide/), too.
 
 ## What I get
 
-[Ask Better Questions](./Ask_Better_Questions.md) describes the person I'm trying to hire: someone who uses AI with intellectual curiosity, to get better at what they do, and still owns the result. The alternative is to abdicate, to pass the problem along, accept what comes back, and let the responsibility go with it. Good people drift into that when they're tired or rushed. From the outside, on a good day, the two can produce exactly the same code.
+[Ask Better Questions](./Ask_Better_Questions.md) describes the person I'm trying to hire: someone who uses AI with intellectual curiosity, to get better at what they do, and still owns the result. The alternative is to abdicate, to pass the problem along, accept what comes back, and let the responsibility go with it. Good people drift into that when they're tired or rushed, and on a good day the two can produce exactly the same code.
 
-An interview is my one chance to tell them apart before we've made each other any promises. If a candidate and a very capable assistant hand me a clean design for a rate limiter, I've learned that the pair of them can design a rate limiter. I can't tell which of them noticed the hard part. I came to find out what this person notices, what they wonder about, and what they'd stand behind. That doesn't prove they'll bring it to their work with AI every day. It does tell me they have it.
+An interview is my best chance to tell them apart before making an offer. If a candidate and a very capable assistant hand me a clean design for a rate limiter, I can't tell which of them noticed the hard part. Without the assistant, I'll know the candidate can, even if I can't prove they'll do it every day.
 
-## The case against me
+Others would allow a little: syntax, say, but no design. A complete ban fits in one sentence and leaves nothing to interpret.
 
-The strongest objection is that I'm testing people under conditions they'll never work in. In October 2025, Meta made that argument for a [pilot of interviews with an AI assistant built in](https://coderpad.io/blog/hiring-developers/ai-in-the-interview-is-not-cheating-it-is-the-job-according-to-meta/), as told by the company that supplies the software. In May 2026, Google was [reported to be running one](https://careers.northeastern.edu/blog/2026/05/13/googles-ai-assisted-coding-interview-2026-guide/), too. They may well be right before I am. A company that runs thousands of interviews can find out whether its scores mean anything. A team that hires six people a year has much less to learn from.
+## How to run it
 
-Others would allow a little: syntax, say, but no design. I like the instinct, but it punishes the wrong person. The careful candidate stays well back from the line and looks slow, while someone else reads the rule generously. A complete ban fits in one sentence, and nobody has to guess where the line is.
+Tell candidates about the ban before they apply, and tell them why.
 
-## What candidates are owed
+Some assistive technology includes AI, employers in the United States have [legal duties](https://www.eeoc.gov/laws/guidance/job-applicants-and-ada) here, and the ban doesn't override them. Settle that with your HR or legal partner beforehand, so that interviewers don't have to improvise.
 
-Candidates should hear about it before they apply, along with the reason and what we'll miss because of it. I'd say something close to this:
+Be as candid about your own use. If you use AI to sort applications or summarize notes, say so, and have a person make the decision.
 
-> We use AI all day here, and we'd like you to leave it out of our conversations. We know that's an odd thing to ask. It means we won't see how you work with it, so please tell us. We'd like to get to know how you think first. If you need an accommodation, let us know at any point and we'll work it out together.
+Make the interview worth their time, too. Reciting an algorithm from memory says little about the job. Solve something together, with the documentation open, and change a requirement halfway through.
 
-The accommodation is a real offer. Some assistive technology includes AI, employers in the United States have [legal duties](https://www.eeoc.gov/laws/guidance/job-applicants-and-ada) here, and the ban doesn't override them. Settle that with your HR or legal partner beforehand, so that no interviewer has to improvise.
-
-They're owed the same candor from us. If we use AI to sort applications or summarize notes, we should say so, and a person should make the decision.
-
-They're also owed an interview worth having. Reciting an algorithm from memory says little about the job. Solve something together, with the documentation open, and change a requirement halfway through.
-
-And they're owed the benefit of the doubt. A long pause and a glance to the side might be a hidden assistant. It might be nerves, a second language, or a page of careful notes. Ask one more question about what they just said, and then another. Write down what you heard and leave your suspicions out of it.
+If you suspect a hidden assistant, write down what you see. You're gathering evidence at every phase of the interview process to learn what you can, and this is no different.
 
 ## Why "today"
 
@@ -50,12 +46,12 @@ The ban is in deliberate tension with hiring for AI fluency, and it's my answer 
 
 **Related Topics:**
 - [Ask Better Questions](./Ask_Better_Questions.md) - *Why every piece of agent output needs a person's name on it, and what that person owes the team*
-- [Hiring for an AI-First Team](./Hiring_for_an_AI-First_Team.md) - *Five structured questions, and the bar for passing them*
+- [Hiring for an AI-First Team](./Hiring_for_an_AI-First_Team.md) - *Five questions for candidates, and what a strong answer sounds like*
 - [Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md) - *From assessment through scaling*
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about AI in interviews? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

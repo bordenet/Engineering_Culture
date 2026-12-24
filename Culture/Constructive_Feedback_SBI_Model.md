@@ -17,9 +17,9 @@ Here's the same feedback, using SBI:
 
 > "In this morning's planning meeting, while Sarah was explaining the database problem, you interrupted her twice and then started typing. When she asked if you had questions, you said 'it's fine' without looking up. She stopped partway through, and we never got to the performance requirements."
 
-**Situation** is the when and where. One sentence is enough, as long as you're both picturing the same moment. "Lately" isn't a moment.
+**Situation** is the when and where. One sentence is enough, as long as you're both picturing the same moment. "Lately" is too vague.
 
-**Behavior** is what a camera would have recorded. Interrupting twice is on the tape. "You were bored" isn't, and neither is "you don't respect Sarah." Once you guess at a motive, the conversation becomes about whether your guess is right, and the other person knows a lot more about that than you do.
+**Behavior** is what a camera would have recorded. It would show the two interruptions. "You were bored" and "you don't respect Sarah" are guesses. Once you guess at a motive, the conversation becomes about whether your guess is right, and the other person knows a lot more about that than you do.
 
 **Impact** is what happened as a result, as far as you know. Keep it to what you observed. "She stopped partway through" is something you both saw. If the story also slipped to next sprint, say so, but don't pin it on the interruption until you've heard what else was going on. "You completely derailed everything" invites an argument about "completely."
 
@@ -35,9 +35,9 @@ Within a day or two is best, in private, while you both remember it. "Can I give
 
 ## Then Ask
 
-Three sentences in, stop talking and find out what you've missed. The Center for Creative Leadership adds a fourth step, [asking about intent](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/), and it's the most valuable one.
+Three sentences in, stop talking and find out what you've missed. The Center for Creative Leadership adds a fourth step, [asking about intent](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/).
 
-"What was going on for you?" is a good way to put it. Maybe the engineer was typing because a customer was down and he'd been asked to keep an eye on it. That doesn't change what happened to Sarah. It changes what you'd both do about it. He could say so at the start of the meeting next time, or skip the meeting and give the customer his full attention.
+"What was going on for you?" is a good way to put it. The engineer may have been dealing with something urgent, or he may not have realized how it looked. Sarah was still cut off, but now you both know what to change. If it was a customer issue, he could say so at the start of the meeting next time, or skip the meeting.
 
 Agree on one thing to try, and say how you'll help.
 
@@ -45,7 +45,7 @@ Agree on one thing to try, and say how you'll help.
 
 A week later there's another planning meeting, and he does what he said he'd do. Tell him the same day, in the same form:
 
-> "In planning today, you told us at the start that you were watching the customer issue. When Sarah got to the hard part, you closed the laptop and asked her two questions. We settled the performance requirements in ten minutes."
+> "In planning today, you told us at the start that you were watching the customer issue. When Sarah got to the performance requirements, you closed the laptop and asked her questions, and we settled them before the meeting ended."
 
 Now he knows exactly what to do again. "Great meeting, thanks" would have been pleasant, and he'd have had to guess.
 
@@ -59,7 +59,7 @@ Suppose the same engineer brings a design to review. It's long, well written, an
 
 > "In today's design review, when Sarah asked why the numbers refresh hourly, you said you'd have to check. We couldn't tell whether customers would be acting on old numbers, so we didn't approve it."
 
-The team needed an answer and didn't get one, and that would be true however the document was written. Asked what was going on, he may say that he'd questioned the agent about everything except that. Next time he can bring the two or three choices that matter most, with his reasons.
+The team needed an answer and didn't get one, and that would be true however the document was written. Ask what was going on, as before, and agree on one thing to try. He could bring the two or three choices that matter most next time, with his reasons.
 
 ## Additional Reading
 
@@ -83,7 +83,7 @@ The team needed an answer and didn't get one, and that would be true however the
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about giving feedback? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

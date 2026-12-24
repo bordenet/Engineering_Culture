@@ -20,17 +20,19 @@ By hand, the total would have been eleven and a half days. Doubling the coding s
 
 A planning meeting that debates whether this is a three or a five is mostly talking about the second row.
 
+For a real comparison, when we [rebuilt Telepathy.ai's stack](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#the-compounding-effect) around an LLM-native architecture, architecture and design took a few weeks, and we had end-to-end scenarios running within three weeks of implementation.
+
 ## Forecast from finished work
 
 When someone asks when it will be ready, answer from history. Take the last twenty comparable items and measure each one from the day somebody started to the day a customer could use it. If 17 of the 20 took eleven days or fewer, say exactly that: "Seventeen of our last twenty like this were done within eleven days." The review queue is already in there, along with the week that security was away.
 
-It's a small record, so give people the count and leave it at that. Look at what's still stuck in the queue, too, because finished items can't show you that. If something has changed since then, ask which rows it changed. For a team that adopted agents in September, July's coding times are history. July's security queue may still be the best evidence you have.
+It's a small record, so give people the count and leave it at that. Look at what's still stuck in the queue, too, because finished items can't show you that. If something has changed since then, ask which rows it changed. If your team adopted agents in September, throw out July's coding times and keep July's wait for security, unless that has changed too.
 
-## Keep the argument that estimating used to start
+## Keep the argument that estimating starts
 
-Pointing sessions do one thing well. Somebody says two, somebody else says eight, and the eight knows something. Ask for that directly. "What would make this take three times as long?" turns up the customer with four million deliveries, and an engineer can try an export that size the same day. "Who outside the team has to say yes?" turns up security.
+Pointing sessions do one thing especially well. Somebody says two, somebody else says eight, and the eight knows something. Ask for that directly. "What would make this take three times as long?" gets people talking about data volumes and odd customers, and an engineer with an agent can test the worst case the same day. "Who outside the team has to say yes?" gets the security review on the calendar early.
 
-If points still start that conversation on your team, keep them, and give everyone else the record above. Don't turn velocity into a target. When one five-point story takes an hour with an agent and the next takes three days, adding up the points won't give anyone a date. Ron Jeffries, who may have invented story points, has [said that he's sorry if he did](https://ronjeffries.com/articles/019-01ff/story-points/Index.html).
+If points start that conversation on your team, keep them. Don't turn velocity into a target.
 
 ## Watch the queue
 
@@ -38,7 +40,7 @@ Faster coding can make the total worse. If everyone produces changes several tim
 
 ## Measure your own speedup
 
-Fill in the table for the last feature you shipped. It takes about an hour, and nobody can give you a reliable figure for your team from outside.
+Fill in the table for the last feature you shipped. It takes about an hour, and you won't find a reliable figure for your team in anyone else's study.
 
 The researchers are finding it hard, too. METR, a research group, [watched 16 experienced open-source developers](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) in early 2025 and found that their tasks took 19% *longer* with AI. In February 2026 it [said](https://metr.org/blog/2026-02-24-uplift-update/) that AI was probably speeding developers up more by then, but that its new data was only very weak evidence of how much. One reason was that so many of them declined to work without AI.
 
@@ -56,7 +58,7 @@ The researchers are finding it hard, too. METR, a research group, [watched 16 ex
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about forecasting? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

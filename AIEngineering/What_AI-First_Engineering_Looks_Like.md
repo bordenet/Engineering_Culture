@@ -62,7 +62,7 @@ AI-First doesn't mean AI-always. Know when to reach for something else:
 
 **When human judgment is central.** Ethical decisions, personnel matters, customer trust situations. These require human accountability. AI can provide information, but humans must own the decision.
 
-That said, "human judgment required" doesn't mean "AI excluded." Code review is a good example. A human reviewer should have the final say on everything outside [the short list agents may merge alone](../Culture/Tech_Lead_and_Engineering_Manager.md), but running [multi-agent AI reviewers](https://github.com/bordenet/superpowers-plus/blob/main/skills/engineering/code-review-battery/skill.md) in parallel can catch things humans miss: subtle race conditions, overlooked edge cases, security patterns buried in a large diff. The AI doesn't replace the human reviewer there. It makes sure they're not the only line of defense.
+That said, "human judgment required" doesn't mean "AI excluded." Code review is a good example. A human reviewer should have the final say on everything outside the low-risk changes that a person has cleared agents to merge, but running [multi-agent AI reviewers](https://github.com/bordenet/superpowers-plus/blob/main/skills/engineering/code-review-battery/skill.md) in parallel can catch things humans miss: subtle race conditions, overlooked edge cases, security patterns buried in a large diff. The AI doesn't replace the human reviewer there. It makes sure they're not the only line of defense.
 
 ---
 
