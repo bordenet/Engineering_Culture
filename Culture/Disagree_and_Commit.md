@@ -16,21 +16,7 @@ Some disagreements can't be tested. An engineer may believe that a team gets str
 
 Settle who decides before the argument starts. [Tech Lead and Engineering Manager](./Tech_Lead_and_Engineering_Manager.md) has a table for that. In the same letter, Bezos warns that when a real difference in objectives isn't escalated, the default way of resolving it is exhaustion.
 
-## Write one page
-
-Whoever decides should write it down that day and put it in the repository, where the team and its agents will both read it.
-
-> **Decision:** Buy the flag service.
->
-> **Why:** We have a payments deadline in the spring, and building flags would use up time we need for it.
->
-> **Main objection:** Checkout depends on the vendor when a server starts. We'll save the last known flags and fall back to them.
->
-> **What we gave up:** Control over the library and the price.
->
-> **Reopen if:** The price rises by more than half, or the vendor causes two checkout incidents.
-
-The last line matters most. It tells the people who lost the argument what evidence would bring it back, so they can commit without pretending to be persuaded. It also stops an agent from proposing an in-house flag service a month later.
+Whoever decides should then write down the decision and the reasons for it.
 
 ## What committing looks like now
 
