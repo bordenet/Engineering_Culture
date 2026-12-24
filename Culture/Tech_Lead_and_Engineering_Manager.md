@@ -13,7 +13,6 @@ That sounds clear until a project runs late. Then each of them assumes that a de
 | Who works on it | Manager | Tech lead, and the engineer |
 | What gets dropped to make room | Manager | Product manager, tech lead |
 | How someone is doing | Manager | Tech lead |
-| Which kinds of change agents may merge alone | Tech lead | Manager |
 
 Your answers may differ. What matters is one name in the middle column, and that the people on the right get their say before the decision is made.
 
@@ -22,8 +21,6 @@ Your answers may differ. What matters is one name in the middle column, and that
 **Whether it's technically ready.** The tech lead can say that a new search index returns wrong results for names with accents, and that it isn't ready until that's fixed. Whether customers can live with ties coming back in a different order is a product question, so bring the product manager some examples.
 
 **Who works on it.** The tech lead usually knows who would finish fastest. That has to be weighed against who needs the practice and who has carried the last three deadlines. When the two disagree, the manager decides and tells the tech lead what it will cost the schedule.
-
-**What agents may merge.** This is the newest row. Agents can merge low-risk changes, as long as a person decides which kinds qualify and answers for the list. That's a judgment about technical risk, so it belongs to the tech lead: small dependency updates that the tests cover and that [leave nothing behind after a rollback](./Bias_for_Action.md), perhaps, and nothing that touches payments. It also changes what several people do all day, which is why the manager has to be heard first. Put the list in the repository's own rules, so that no agent decides for itself what's on it. Everything else waits for a human reviewer.
 
 ## When a project runs late
 
