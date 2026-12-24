@@ -2,53 +2,45 @@
 
 *How a team commits to a decision that some of them argued against*
 
-**A Tuesday in January.** The team needs feature flags. Nadia wants to buy a service. Theo wants to build a small one. They've worked together for three years and they like each other, which helps.
+"Have Backbone; Disagree and Commit" is one of Amazon's [leadership principles](https://www.aboutamazon.com/about-us/leadership-principles). Leaders are obligated to challenge a decision they disagree with, even when that's uncomfortable or exhausting. Once the decision is made, they commit wholly.
 
-"We'll regret depending on a vendor," says Theo.
+Teams get into trouble when they keep only half of it. Some skip the argument and mistake silence for agreement. Others go on arguing after the decision, in side conversations and in the code.
 
-"We'll regret maintaining our own," says Nadia.
+Jeff Bezos described doing both halves himself in his [2016 letter to shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders). The Amazon Studios team wanted to make a particular show. He doubted it would be interesting enough, thought it would be complicated to produce, and didn't like the business terms. The team saw it differently. He wrote back that he disagreed and committed, and that he hoped it would become the most watched thing Amazon had ever made.
 
-Both statements are probably true. Neither gives the other person anything to work with.
+## Argue with something people can check
 
-**Wednesday.** Theo tries again, and this time he's specific. Checkout evaluates about thirty flags on every request. If the vendor is slow, checkout is slow.
+Take a common argument: buy a feature flag service, or build one? "We'll regret depending on a vendor" and "we'll regret maintaining our own" are both predictions, and a team can trade them all afternoon. "Checkout evaluates about thirty flags on every request, so a slow vendor makes checkout slow" can be tested against a trial account this week. Agents have made that kind of test cheap enough that there's little reason to argue from instinct.
 
-Nadia can do something with that. So can Theo, who has an agent build a load test against the vendor's trial account while he's in another meeting. The results surprise them both. Checkout is fine, because the vendor's library keeps the flags in memory. But if the vendor can't be reached when a server starts, that server comes up with every flag set to its default. In production, that would switch off two features that customers pay for.
+Some disagreements can't be tested. An engineer may believe that a team gets stronger by running its own infrastructure, which is a view about what kind of team to be. The person deciding should hear it that way and answer it.
 
-Theo was wrong about the danger he'd described, and in chasing it he found one that nobody had thought of. Nadia's plan is better than it was on Tuesday because Theo didn't like it.
+Settle who decides before the argument starts. [Tech Lead and Engineering Manager](./Tech_Lead_and_Engineering_Manager.md) has a table for that. In the same letter, Bezos warns that when a real difference in objectives isn't escalated, the default way of resolving it is exhaustion.
 
-**Thursday.** The three of them agreed at the start that their manager, Ana, would make this call. She asks each of them what would change their mind. She doesn't ask them to agree. Theo also thinks a team gets stronger by running its own infrastructure, and no load test is going to settle that, so she hears it as what it is: a view about what kind of team to be. She shares some of it.
+## Write one page
 
-She chooses the vendor. There's a payments deadline in the spring, and she doesn't want to spend any of the time until then building flags.
+Whoever decides should write it down that day and put it in the repository, where the team and its agents will both read it.
 
-Then she writes a page. It says what they chose and why, what Theo found, what they gave up, and what would make her reconsider: a price increase of more than half, or two incidents at checkout that start with the vendor. It goes in the repository, where people will find it, and where the team's agents will read it before one of them helpfully proposes building a small in-house flag service.
+> **Decision:** Buy the flag service.
+>
+> **Why:** We have a payments deadline in the spring, and building flags would use up time we need for it.
+>
+> **Main objection:** Checkout depends on the vendor when a server starts. We'll save the last known flags and fall back to them.
+>
+> **What we gave up:** Control over the library and the price.
+>
+> **Reopen if:** The price rises by more than half, or the vendor causes two checkout incidents.
 
-**Friday.** Theo has a bad afternoon. He made a good argument and it lost.
+The last line matters most. It tells the people who lost the argument what evidence would bring it back, so they can commit without pretending to be persuaded. It also stops an agent from proposing an in-house flag service a month later.
 
-He also has a free weekend and a very capable coding agent, and it occurs to him that he could have his version running by Sunday night. It would have taken him six weeks once. He's fairly sure it would be elegant.
+## What committing looks like now
 
-He thinks about what it would say to Nadia if he walked in with it on Monday, and he goes hiking.
+Committing used to get some help from the cost of the alternative. Building the losing option took weeks, so it rarely happened. An engineer with a coding agent can now have it running by Monday morning, and that reopens the argument without any new evidence. A team that allows it ends up with an [architecture that agreed to disagree](./Understanding_Conways_Law.md#anti-pattern-6-agree-to-disagree-architecture).
 
-**Monday.** Ana asks Theo to design what happens when the vendor can't be reached. She's asking because he understands the problem better than anyone. She also knows that it's easier to get behind a plan when part of it is yours.
+Give the person who lost the argument a real part of the work, preferably the part they were worried about. They probably understand that risk better than anyone else on the team. When somebody outside asks what they think, they can still be honest: "I argued for building it. We bought it, and I'm making sure it can't take checkout down."
 
-At lunch, somebody from another team asks him what he thinks of the vendor. "I argued for building it," he says. "We went with the vendor, and I'm making sure it can't take checkout down."
+## Reopening it
 
-**Week six.** The vendor's library doesn't work with one of their older services. This is the sort of thing Theo had meant on that first Tuesday. He could point that out. He fixes the library instead, and asks Nadia to review it.
-
-**March.** The vendor has an outage, and two of the team's servers happen to restart in the middle of it. Theo's fallback starts them with the last saved flags. Checkout stays up, but for forty minutes it honors a discount that ended that morning. The outage was the vendor's, so Ana writes it on the page: one.
-
-**April.** An update to the vendor's library slows checkout for an hour. That makes two, and the page says what happens at two.
-
-Theo brings her the two incident reviews and a proposal. He leaves out the part where he saw it coming.
-
-Ana says it for him. "You raised this in January and I weighed it differently. I'm glad you did, and I'm glad we wrote it down."
-
-They reopen the decision. Nadia, as it happens, now thinks they should build it. Theo has spent three months inside the vendor's library and isn't so sure.
-
----
-
-Jeff Bezos made "disagree and commit" widely known in his [2016 letter to shareholders](https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders), and he points out there that sometimes it's the boss who has to do it.
-
-Wednesday's load test settled one question. It couldn't settle Theo's larger worry, about depending on a vendor at all. The page is what kept that one alive. It said in advance what would count as evidence, so Theo could commit completely without pretending to agree, and Ana could change her mind without anyone having lost. If Theo had spent that weekend building, they might have ended up with an [architecture that agreed to disagree](./Understanding_Conways_Law.md#anti-pattern-6-agree-to-disagree-architecture).
+When the conditions on the page are met, reopen the decision and start from the page. The person who made the call should be the one to raise it, and should credit whoever saw it coming. A bad week with the vendor doesn't count unless the page says it does.
 
 ---
 
@@ -60,12 +52,12 @@ Wednesday's load test settled one question. It couldn't settle Theo's larger wor
 
 **Related Topics:**
 - [Bias for Action When Trying Is Cheap](./Bias_for_Action.md) - *Find what survives a rollback, then move fast on everything else*
-- [Leading Without Authority](./Leading_Without_Authority.md) - *Getting three teams to change when none of them report to you*
+- [Leading Without Authority](./Leading_Without_Authority.md) - *Getting other teams to change when they don't report to you*
 - [Avoiding Weasel Words](./Weasel_Words.md) - *Saying what you mean*
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about losing an argument and committing anyway? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

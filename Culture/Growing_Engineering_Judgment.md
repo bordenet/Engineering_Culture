@@ -1,30 +1,34 @@
 # Growing Engineering Judgment When AI Writes the Code
 
-*A letter to an engineer about two years in, with a note for their manager*
+*How to get the practice that writing everything by hand used to give you*
 
-Hello,
+Early in my post-Amazon career, I joined a startup that transcoded live broadcasts for major US networks. When something went wrong, we'd hear that "the source is good," and more than once it wasn't. Operators were going by video thumbnails, and packet loss and jitter weren't being measured. ([Weasel Words](./Weasel_Words.md#why-this-matters-a-story-from-live-broadcast) has the whole story.) What we needed was somebody asking, "How do we know?"
 
-You'd like to become the person people go to when something is wrong and nobody knows why. Agents write most of your code now, and you may be wondering whether that path is still open to you.
+Engineers used to pick up that habit slowly, by writing production code by hand and living with the results. Agents write much of the code now, and I wouldn't go back. It does mean that engineers early in their careers, and their managers, have to arrange practice that used to come with the job.
 
-It is. The old parts of it still work: own something, ask someone who knows, explain what you did. What has changed is that you have to arrange them for yourself.
+## Own something whole
 
-The engineers whose judgment you trust got a good part of it by accident. They spent years writing production code by hand, and the slowness of it left a lot of time for wondering why the last person had done it that way. They shipped something, watched it misbehave in a way they hadn't imagined, and carried that around with them afterward.
+Ask for something that other people rely on, and keep it for six months. The nightly file that finance opens every morning is about the right size. An agent can add a second currency to it in an afternoon. Somebody still has to decide what happens when an exchange rate is missing: stop the file, use yesterday's rate, or leave a gap. Talk to the people in finance before you choose, tell them what you chose, and be around when they close the month.
 
-You have much less typing to do, which is a gift, and I wouldn't give it back. It does mean that you'll have to go and get on purpose what came to them along the way. When you're learning something for the first time, [write the first one by hand](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#when-not-to-use-ai).
+When you're learning something for the first time, [write the first one by hand](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#when-not-to-use-ai).
 
-Begin by owning something small, all the way through. I don't mean a ticket. Ask for a whole thing that other people rely on, such as the nightly file your finance team opens every morning, and ask to keep it for six months. An agent can add a second currency to that file in an afternoon. It will also leave you with a question it can't settle alone: when an exchange rate is missing, should the file stop, go out with yesterday's rate, or go out with a gap? Go and sit with the people in finance until you know which of those would ruin their morning. Then choose, tell them what you chose, and be there when month-end arrives. That decision will teach you more than the code did.
+## Predict before you prompt
 
-Before you ask an agent what to do, write down what you'd do. Two or three sentences are plenty. Include what you think will go wrong first. You'll be tempted to skip this, because the agent's answer is ninety seconds away and it's likely to be good. But if you read its answer first, it's easy to find yourself agreeing, and you may never learn what you would have missed. Keep those notes somewhere, and read them again after a month of real use. You'll see where your instincts are reliable and where they're only confident.
+Before you ask an agent what to do, write down what you'd do and what you think will go wrong first. Two or three sentences are plenty. If you read the agent's answer first, you'll probably agree with it and never learn what you would have missed. Read your notes again after a month of real use and see which predictions held up.
 
-Use the agent as a teacher as well as a pair of hands. It will explain the same idea five different ways without sighing. Anthropic [ran an experiment](https://www.anthropic.com/research/AI-assistance-coding-skills) in which 52 engineers, most of them early in their careers, learned an unfamiliar library. Those with an AI assistant scored 50% on a quiz afterward, against 67% for those who worked by hand. What interests me is the spread inside the first group. People who asked the assistant to explain things, or who questioned the code it gave them, generally did well. People who passed the whole problem over generally didn't. The study was small, with a quiz straight afterward, and each of those styles describes only two to seven people. The habit still seems worth copying. When something works and you don't know why, stay there for ten more minutes.
+## Ask it to explain
 
-Find one person who has been doing this for a long time, and ask what worries them about your design. Ask that instead of whether it's correct. "What would you be nervous about?" gets you the story of the time yesterday's rate went out on the day a currency dropped nine percent, and the phone call that followed.
+Anthropic [ran an experiment](https://www.anthropic.com/research/AI-assistance-coding-skills) in which 52 engineers, most of them junior, learned an unfamiliar library. Those with an AI assistant averaged 50% on a quiz afterward, against 67% for those who worked by hand. Within the AI group, people who asked for explanations or questioned the code they were given generally did well, and people who handed over the whole problem generally didn't. The study was small, the quiz came straight afterward, and each style of use describes only two to seven people. I'd still copy the habit. When something works and you don't know why, spend ten more minutes finding out.
+
+## Ask what worries people
+
+Find someone who has been doing this for a long time and ask what worries them about your design. "Is this right?" tends to get a quick yes. Asking about worries is more likely to get you a story about something that broke.
 
 You'll be wrong sometimes, in front of people. Say what you expected, say what happened, and fix it.
 
-The skill underneath all of this is noticing what you don't know yet and caring enough to go and find out. Go ask for the finance file.
+## If you manage this engineer
 
-*P.S. for your manager: none of this happens in the gaps between tickets. Give this engineer something real to own, with a cost of failure you can live with. Set aside a few hours a month for the senior engineer who'll be answering the phone, and take those hours out of the plan now, while it's easy. When a prediction turns out wrong, be curious about it in public. The rest of the team is watching to see whether it's safe to write one down.*
+None of this happens in the gaps between tickets. Give them something real to own, with a cost of failure you can live with. Set aside a few hours a month for the senior engineer who'll be answering questions, and take those hours out of the plan now. When a prediction turns out wrong, be curious about it in public. The rest of the team is deciding whether it's safe to write one down.
 
 ---
 
@@ -41,7 +45,7 @@ The skill underneath all of this is noticing what you don't know yet and caring 
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about growing engineers? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

@@ -4,7 +4,7 @@
 
 A team can build a solution beautifully and leave the problem exactly where it was. It happens when a solution (the "how") arrives dressed as a problem (the "what"), and everyone starts work before anyone notices.
 
-These days the solution may arrive already running. Say a product manager spends a weekend with a coding agent and brings a new login page to the Monday meeting. It has single sign-on, it looks great, and it works. "Can we ship this by the end of the month?" The room starts comparing identity providers, and nobody has asked what was wrong with the old login page.
+These days the solution may arrive already running. Here's an invented example that runs through the rest of this page. A product manager spends a weekend with a coding agent and brings a new login page to the Monday meeting. It has single sign-on, it looks great, and it works. "Can we ship this by the end of the month?" The room starts comparing identity providers before anyone asks what was wrong with the old login page.
 
 ## The What: The Outcome You Want
 
@@ -28,9 +28,7 @@ A good "what" has a starting point, a target with a reason behind it, and a date
 
 The product manager was right to build the page. A working prototype gives people something to react to, and anyone with an idea can now make one. The mistake would be to treat it as the answer.
 
-As a question, it's useful the same day. The team shows it to five customers. Three of them say they don't mind having a password. They were locked out because the reset email took ten minutes to arrive, and by then they'd asked for two more. The team counts last month's tickets, and 240 of the 500 mention that email.
-
-Single sign-on wouldn't have made that email any faster. The prototype got the team in front of customers, and that did. (Before a prototype reaches all of your customers, read [Bias for Action](../Culture/Bias_for_Action.md).)
+As a question, it's useful the same day. The team shows it to five customers, and some of them would rather talk about the old page. The password reset email is slow, so they ask for another one, and then another. The team goes back through last month's tickets and finds that email in a lot of them. Single sign-on wouldn't have made it any faster. (Before a prototype reaches all of your customers, read [Bias for Action](../Culture/Bias_for_Action.md).)
 
 ## The How: Several Ways to Get There
 
@@ -46,7 +44,7 @@ Product usually owns the "what" and engineering usually owns the "how," which is
 
 ## Give the Agent the What, Too
 
-"Add single sign-on to the login page" will get you single sign-on. Nothing in that request invites the agent to mention the slow email. This does:
+"Add single sign-on to the login page" will get you single sign-on, and probably no mention of the slow email. Give the agent the problem:
 
 > Customers open about 500 login tickets a month, and we want 300 by the end of June, with half of locked-out customers back in within five minutes. Here are last month's tickets and the login code. What would you try, and what would each option cost us?
 
@@ -54,9 +52,9 @@ Add the limits: what has to stay the same, what you can't spend, and which custo
 
 ## Finish the Story
 
-The team takes the third option. The reset fix ships in the second week of May. In June there are 290 login tickets, and 56% of locked-out customers are back in within five minutes. Both targets are met.
+The team takes the third option and ships the reset fix in May. June ends at 340 tickets, down from 500 and short of the target, and a little under half of locked-out customers are back in within five minutes.
 
-So is single sign-on dead? The remaining tickets say no. Several of the largest customers can't remove a departing employee's access in one place, and that worries their security teams. That's a different problem with a different owner, and it deserves its own "what." The weekend prototype is a good start on the "how."
+Because the "what" had numbers in it, the team can see that the first "how" helped and wasn't enough. The next step is to read the remaining tickets, before anyone reopens the weekend prototype. If large customers turn out to be struggling with accounts and passwords across hundreds of employees, single sign-on may be the right "how" after all.
 
 ## Additional Reading
 
@@ -80,7 +78,7 @@ So is single sign-on dead? The remaining tickets say no. Several of the largest 
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about separating what from how? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

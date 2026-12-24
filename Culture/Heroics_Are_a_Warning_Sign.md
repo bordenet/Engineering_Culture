@@ -2,57 +2,33 @@
 
 *What a rescue tells you about the system that needed one*
 
-At iStreamPlanet, the people who [took on all the alarms themselves](../EngFundamentals/How_to_Construct_a_Useful_Dashboard.md#phase-5-implement-production-alerting) burned out.
+At iStreamPlanet, some people tried to [shoulder all the production alarms themselves](../EngFundamentals/How_to_Construct_a_Useful_Dashboard.md#phase-5-implement-production-alerting). They burned out, the alarms kept coming, and the underlying problems didn't get fixed any faster. What helped was spreading the load and tuning relentlessly, and some of those same people helped lead us there.
 
-Teams review failures. A rescue usually gets a thank-you message, so the thing that made it necessary is still there the next time. Review the rescue too. This fictional one uses roughly the shape of a [COE](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#blameless-post-incident-review), and the incident under review is that it took a hero.
+Teams review failures. A rescue usually gets a thank-you message, so whatever made it necessary is still there the next time. Review the rescue too.
 
----
+## Write it up like an incident
 
-**What happened**
+Use roughly the shape of a [COE](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md#blameless-post-incident-review). The incident under review is that the system needed a hero.
 
-At 9:14 p.m. on Saturday, the order system stopped sending orders to the warehouse. Elena, who wasn't on call, saw the alert at dinner. She recognized the pattern, restarted three services in a particular order, and cleared a stuck queue by hand. Orders were moving again at 1:50 a.m.
+| Section | What to write |
+|:--|:--|
+| What happened | The timeline, who stepped in, whether they were on call, and how they found out |
+| What went well | What customers were spared, and a thank-you by name. Say how the person will get the time back. |
+| What went wrong | What the on-call engineer tried, and where the runbook ran out. "Restart the services" is a typical entry, with no mention of the order they have to start in. |
+| Where we got lucky | Google's [example postmortem](https://sre.google/sre-book/example-postmortem/) has this heading. Use it for anything that depended on one person seeing a message. |
+| Impact | The customer impact, and the cost to the rescuer: how many times this has happened in the past year, and what work it interrupted |
+| Why it took a hero | Usually one person had the knowledge, and neither they nor the team had noticed how rare it was. |
 
-**What went well**
+The rescuer's cost belongs in there because it adds up. Google's SRE book names [what too much repeated work like this leads to](https://sre.google/sre-book/eliminating-toil/): burnout, stalled careers, and good people leaving.
 
-Elena did. She gave up her evening, and customers got their orders because of it. Her manager thanked her on Monday and told her to take Tuesday off.
+## Then take four actions
 
-**What went wrong**
+1. Write down what the rescuer knew, without giving them homework. An agent can turn the commands, logs, and chat messages into a timeline and a draft runbook, and flag every step where the reason isn't clear. The rescuer only has to answer those questions.
+2. Have somebody else do it. Recreate the failure in a test environment, and let the on-call engineer work from the new runbook while the rescuer watches without helping. Fix whatever gets in the way, whether that's the runbook, their access, or the environment.
+3. Remove the need for it. If services have to start in a certain order, make each one wait for the ones it depends on. If a retry can ship an order twice, have the receiver ignore an ID it has already seen. Give this to a named engineer other than the rescuer, with a date, and take something else out of the plan to make room.
+4. Look for the next one. Ask each person on the team whose vacation makes them nervous. Count the daytime rescues, too: the [only person who can repair the team's agent setup](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf), and the reviewer who reads twice their share because so much more code is being written.
 
-Sam was on call. Sam did everything the runbook said. The runbook says "restart the services" and doesn't mention that the order matters.
-
-**Where we got lucky**
-
-Elena looked at her phone. If she'd left it in her coat, Sam had nobody else to call. Google's [example postmortem](https://sre.google/sre-book/example-postmortem/) has a heading for luck, and this is what it's for.
-
-**Impact**
-
-Orders were stuck for 4 hours and 36 minutes. Elena has been the unofficial backup for this system for two years, and each rescue takes her off the project she was hired to lead. Google's book is blunt about where [too much repeated work like this](https://sre.google/sre-book/eliminating-toil/) leads: burnout, stalled careers, and good people leaving.
-
-**Why it took a hero**
-
-The knowledge was in one place. Nobody hid it, and Elena would happily have told anyone who asked. She didn't know that it was unusual, and the rest of the team didn't know there was a question.
-
-**Actions**
-
-1. *Get it out of her head without giving her homework.* On Monday morning, an agent turns the commands, logs, and chat messages into a timeline and a draft runbook, and marks every step where it can't tell why she did something. Elena answers those. There are six. One of the answers is "because the queue refills from the cache, so if you clear it first, you'll ship everything twice," which nobody could have found in a log.
-
-   Owner: Elena, for thirty minutes. Due Wednesday.
-
-2. *Have Sam do it.* Same failure, test environment, a quiet afternoon. Elena may watch and may not touch the keyboard. Wherever Sam gets stuck, fix the runbook, the access, or the test environment.
-
-   Owner: Sam. Due next Thursday.
-
-3. *Make the order stop mattering.* Two changes. Each service waits for the ones it depends on instead of failing when they aren't up yet. The warehouse checks every order's ID and ignores one it already has, so sending an order twice does no harm. If that works, the order stops mattering and most of the runbook can go.
-
-   Owner: one engineer, by name, who isn't Elena. Two weeks, starting Monday. The returns report moves back two weeks to make room, and the product manager has agreed. It's done when Sam has restarted the three services in all six orders in the test environment, and killed each one partway through, with no order lost and none shipped twice.
-
-4. *Find the next one.* Ask everybody whose vacation makes them nervous. Count the daytime rescues, too: the [only person who can repair the team's agent setup](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf), and the reviewer who reads twice their share because so much more is being written.
-
-   Owner: the engineering manager. Due at the next one-on-ones.
-
----
-
-Read the review out to the team, and start with what went well. When action 3 is done, thank that engineer in front of the same people. It won't make as good a story as Saturday night, so tell it on purpose.
+Go through the review with the team and start with what went well. When the third action is finished, thank that engineer in front of the team as well. Prevention is harder to see than a rescue, so a leader has to point it out.
 
 ---
 
@@ -65,11 +41,11 @@ Read the review out to the team, and start with what went well. When action 3 is
 **Related Topics:**
 - [Mechanisms: Building Self-Correcting Systems](../SDLC/Mechanisms:_Building_Self-Correcting_Systems.md) - *Turning good intentions into systems*
 - [The Myth of Hypercare](./The_Myth_of_Hypercare.md) - *Ownership after launch*
-- [Growing Engineering Judgment When AI Writes the Code](./Growing_Engineering_Judgment.md) - *A letter to an engineer about two years in, with a note for their manager*
+- [Growing Engineering Judgment When AI Writes the Code](./Growing_Engineering_Judgment.md) - *How to get the practice that writing everything by hand used to give you*
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about on-call? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

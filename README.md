@@ -33,7 +33,7 @@ Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis),
 * [Understanding Conway's Law: Why Team Structure Determines System Architecture](Culture/Understanding_Conways_Law.md) - *How organizational design shapes the systems you build - and what to do about it*
 
 ### People and careers
-* [Growing Engineering Judgment When AI Writes the Code](Culture/Growing_Engineering_Judgment.md) - *A letter to an engineer about two years in, with a note for their manager*
+* [Growing Engineering Judgment When AI Writes the Code](Culture/Growing_Engineering_Judgment.md) - *How to get the practice that writing everything by hand used to give you*
 * [Hiring for an AI-First Team](Culture/Hiring_for_an_AI-First_Team.md) - *Five structured questions, and the bar for passing them*
 * [Why I'd Ban AI in Interviews Today](Culture/Why_Ban_AI_in_Interviews_Today.md) - *I hire for AI fluency, and I'd still leave the assistant outside*
 * [A Career Ladder Is a Compass](Culture/A_Career_Ladder_Is_a_Compass.md) - *What to do with the lines that AI has made too easy to satisfy*
@@ -42,7 +42,7 @@ Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis),
 
 ### Leading and deciding
 * [Ask Better Questions: Using Agents Without Losing Ownership](Culture/Ask_Better_Questions.md) - *Why every piece of agent output needs a person's name on it, and what that person owes the team*
-* [Leading Without Authority](Culture/Leading_Without_Authority.md) - *Getting three teams to change when none of them report to you*
+* [Leading Without Authority](Culture/Leading_Without_Authority.md) - *Getting other teams to change when they don't report to you*
 * [Disagree and Commit](Culture/Disagree_and_Commit.md) - *How a team commits to a decision that some of them argued against*
 * [Bias for Action When Trying Is Cheap](Culture/Bias_for_Action.md) - *Find what survives a rollback, then move fast on everything else*
 

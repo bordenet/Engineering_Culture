@@ -21,21 +21,21 @@ Your answers may differ. What matters is one name in the middle column, and that
 
 ## The rows that cause trouble
 
-**Ready, and released.** These get treated as one decision, and they need different knowledge. The tech lead can say that a new search index returns wrong results for names with accents, and that it isn't ready until that's fixed. Whether customers can live with ties coming back in a different order is a product question. Ask it with ten examples.
+**Ready, and released.** These get treated as one decision, and they need different knowledge. The tech lead can say that a new search index returns wrong results for names with accents, and that it isn't ready until that's fixed. Whether customers can live with ties coming back in a different order is a product question, so bring the product manager some examples.
 
-**Who works on it.** The tech lead sees who would finish fastest. The manager also sees who needs the practice and who has carried the last three deadlines. When they disagree, the manager decides and tells the tech lead what it will cost the schedule.
+**Who works on it.** The tech lead usually knows who would finish fastest. That has to be weighed against who needs the practice and who has carried the last three deadlines. When the two disagree, the manager decides and tells the tech lead what it will cost the schedule.
 
 **What agents may merge.** This is the newest row. Agents can merge low-risk changes, as long as a person decides which kinds qualify and answers for the list. That's a judgment about technical risk, so it belongs to the tech lead: small dependency updates that the tests cover and that [leave nothing behind after a rollback](./Bias_for_Action.md), perhaps, and nothing that touches payments. It also changes what several people do all day, which is why the manager has to be heard first. Put the list in the repository's own rules, so that no agent decides for itself what's on it. Everything else waits for a human reviewer.
 
-## Two views of the same late project
+## When a project runs late
 
-Say the search project is three weeks late and the engineer running it has gone quiet. The tech lead asks what's wrong with the results. She finds one bug, one open question, and a design review, her own, that never asked for a comparison with the old index. The manager asks what's going on with the engineer. It turns out that he found the problem two weeks ago and thought he needed an answer before he could raise it.
+Say the search project is three weeks late and the engineer running it has gone quiet. The tech lead's instinct is to look at the design and the code, and the manager's is to talk to the engineer. They need both. The code may show what's wrong without showing that the engineer has been stuck on it for two weeks and didn't want to raise it without an answer.
 
-The bug explains why the project is late, and the silence explains why nobody knew. They should compare notes every week, while things are going well, so that neither has to guess.
+Compare notes every week, including the weeks when things are going well.
 
 ## When one person does both
 
-On a small team it's often one person, and it's hard. Technical work goes best in long, quiet stretches. Managing goes best when people feel free to interrupt you.
+On a small team it's often one person, and it's hard. The technical work needs long, quiet stretches, and people have to feel free to interrupt their manager.
 
 If you hold both for now, say which one is talking: "I'm asking as your manager." Hand the technical decisions on one project to a senior engineer, and don't take them back. Notice which job you drop in a bad week, because that's the one to hire for.
 
@@ -50,13 +50,13 @@ If you have a choice, don't hold both for long. Charity Majors recommends [movin
 **Quick Links:** [🔝 Back to Top](#tech-lead-and-engineering-manager-two-jobs-one-team) | [💬 Feedback](https://github.com/bordenet/Engineering_Culture/issues/new)
 
 **Related Topics:**
-- [Leading Without Authority](./Leading_Without_Authority.md) - *Getting three teams to change when none of them report to you*
+- [Leading Without Authority](./Leading_Without_Authority.md) - *Getting other teams to change when they don't report to you*
 - [A Career Ladder Is a Compass](./A_Career_Ladder_Is_a_Compass.md) - *What to do with the lines that AI has made too easy to satisfy*
 - [People-Process-Technology Triad](./People_-_Process_-_Technology_Triad.md) - *Getting the order right*
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about splitting these two roles? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 

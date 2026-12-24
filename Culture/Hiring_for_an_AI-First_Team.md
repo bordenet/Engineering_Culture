@@ -4,9 +4,9 @@
 
 If you aren't fluent in AI by now, you aren't competitive for an engineering job on my team, full stop. That goes for every level.
 
-Fluent doesn't mean knowing a lot of tools. It means you can say what you handed over, what you kept, and how you checked the result. We can teach you our tools. The habit of checking the work has to be there already. ([Building an AI-First Engineering Culture](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are) covers why it matters to the rest of the team.)
+By fluent, I mean that you can say what you handed over, what you kept, and how you checked the result. We can teach you our tools, but the habit of checking the work has to be there already. At Telepathy.ai, [an open survey](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#assess-where-you-are) put over half the team on the lowest rung of AI use while a handful were already delegating, and closing that gap mattered more than speeding up the top performers. I'd rather not hire into it.
 
-Ask every candidate the same five questions, and allow about an hour. Real work from anywhere counts, including side projects and open source, so nobody needs an employer that allows AI. Say all of this in the job posting, the AI ban included.
+Ask every candidate the same five questions, and allow about an hour. Real work from anywhere counts, including side projects and open source, so candidates don't need an employer that allows AI. Say all of this in the job posting, the AI ban included.
 
 Every answer gets a yes or a no. **A yes means the candidate made a decision and can name a check that could have shown them wrong.** To pass, they need at least four yeses, and questions 2 and 5 have to be among them. Those two show whether someone checks the work and owns the call.
 
@@ -18,9 +18,9 @@ Structure helps. A [major re-analysis of hiring research](https://www.siop.org/t
 
 **Ask:** "Tell me about something you built recently where AI did a good share of the work."
 
-**Yes:** "We moved 2,000 tests to a new framework. I had it do forty first, from the messiest corner of the suite, and read every one. It had quietly dropped three checks, so I made it list what each test checked, before and after. I kept the payment tests myself, because a silent mistake there costs customers money."
+**Yes:** They kept part of the work for themselves and can say why. They checked early output closely enough to change how they did the rest.
 
-**No:** "It wrote about 90% of the code, and we finished early."
+**No:** You hear what percentage of the code it wrote, or how early they finished, and nothing about a check.
 
 **Follow up:** "What did you see early on that changed how you did the rest?"
 
@@ -28,21 +28,21 @@ Structure helps. A [major re-analysis of hiring research](https://www.siop.org/t
 
 **Ask:** "When did it give you an answer that looked right and wasn't? How did you find out?"
 
-**Yes, for the story:** "Some of the new tests passed because they'd stopped checking anything. A green run couldn't show me which ones, so I broke the code on purpose to see which tests failed. We do that for every batch now."
+**Yes, for the story:** They describe a specific mistake in their own work and how they caught it. Tests that passed because they had stopped checking anything would be a good one.
 
 **No:** "It makes mistakes all the time, so you have to be careful."
 
-**Follow up:** Hand every candidate the same short piece of agent output with one mistake in it, one you haven't published, and ask what they'd check. "It promises one line per order. I'd give it two rows with the same order number, and two lines out would prove it wrong."
+**Follow up:** Hand every candidate the same short piece of agent output with one mistake in it, one you haven't published, and ask what they'd check.
 
-These questions are public, so some stories will be rehearsed. This part can't be, so replace it if it leaks. A yes takes both: a real mistake from their own work, however badly nerves spoil the telling, and a check that could prove this output wrong. It doesn't have to be the mistake you planted.
+These questions are public, so some stories will be rehearsed. The follow-up is much harder to rehearse, so replace it if it leaks. A yes takes both parts: a real mistake from their own work, however badly nerves spoil the telling, and a check that could prove this output wrong. It doesn't have to be the mistake you planted.
 
 ## 3. Something you learned
 
 **Ask:** "What do you understand better than you did a year ago because you had AI to work with?"
 
-**Yes:** "How our database picks an index. I stopped taking its advice until I could predict the answer myself. I'd guess, then look at the database's plan. Now I'm usually right, and I fixed two slow reports without help."
+**Yes:** They name one thing, and they tested their own understanding of it. Someone who learned how their database picks an index might have started predicting the query plan before looking at it.
 
-**No:** "I've learned so much. It's like having an expert on call."
+**No:** They're enthusiastic about learning, and there's no subject.
 
 **Follow up:** "Explain it to me." Then change one detail and ask what would happen.
 
@@ -50,31 +50,31 @@ These questions are public, so some stories will be rehearsed. This part can't b
 
 **Ask:** "Who else works differently because of something you figured out? If you've worked alone, what have you written that a new teammate could start from?"
 
-**Yes:** "Our tester. I gave her my steps for the migration and watched her run a batch without helping, because I wanted to know what I'd left out. She got stuck on the rollback, so I rewrote that part. She runs them all now."
+**Yes:** They watched somebody follow their instructions, saw where that person got stuck, and fixed it.
 
 **No:** "I posted my setup in the team channel."
 
 **Follow up:** "Where would somebody new get stuck, and how do you know?"
 
-A brilliant setup that nobody else can use is the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem. Someone who has worked alone can still get a yes, if they've followed their own instructions on a clean machine and fixed anything missing.
+A brilliant setup that only its owner can use is the [Lone Wolf](../AIEngineering/What_AI-First_Engineering_Looks_Like.md#the-lone-wolf) problem. Someone who has worked alone can still get a yes, if they've followed their own instructions on a clean machine and fixed anything missing.
 
 ## 5. A decision that was yours
 
 **Ask:** "Tell me about a time you overruled it, or it talked you out of something."
 
-**Yes:** "It wanted to cache customer permissions for an hour. I said no, because when somebody leaves, their access has to end right away. I removed a test user to see what the cache would do, and they could still get in 52 minutes later."
+**Yes:** They can say what it recommended, why they went the way they did, and what they tried to find out whether they were wrong. Refusing to cache customer permissions, because access has to end when somebody leaves, is the kind of reason to listen for.
 
 **No:** "We went with what it suggested, and it worked out fine."
 
 **Follow up:** "What would have had to be different for you to decide the other way?"
 
-## Two answers that are easy to misjudge
+## Answers that are easy to misjudge
 
-**Polished, and a no:** "I treat AI as a junior partner. On the migration I defined clear guardrails, validated its output at every stage, and we shipped three weeks early." Every phrase is right, and there's nothing in it you could check. Ask what one of the guardrails stopped. If the answer is another principle, it's still a no.
+A polished answer can still be a no. The candidate talks about guardrails, about validating output at every stage, and about shipping early, and there's nothing in it you could check. Ask what one of the guardrails stopped. If you get another principle, score it a no.
 
-**Clumsy, and a yes:** "It was kind of a mess, honestly. The date tests all passed and I didn't believe it, so I set the clock to February 29 and half of them should've failed. They didn't. So I did the date ones by hand." There's a doubt, a check, a result, and a decision, all in one untidy answer.
+Watch for the clumsy answer that deserves a yes, too. The candidate rambles and apologizes, and somewhere in the middle mentions that the tests passed, they didn't believe it, and they tried a case that should have failed. That's the check you're listening for.
 
-Have your interviewers score these two before their first real candidate, and talk about any difference.
+Keep one of each from your own interviews, with the identifying details removed. Have new interviewers score both before their first real candidate, and talk about any difference.
 
 ## Before each new opening
 
@@ -97,7 +97,7 @@ Candidates answer all of this without an assistant, unless you've agreed on one 
 
 ---
 
-*Seen this go differently on your team? [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) and tell me about it.*
+*Have hard-won lessons about interviewing for AI fluency? I'd love to hear them. [Open an issue](https://github.com/bordenet/Engineering_Culture/issues/new) to share.*
 
 ***
 
