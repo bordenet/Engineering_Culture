@@ -24,12 +24,6 @@ Tell your own manager early what you're trying to do, how much time it will take
 
 You'll need it when priorities collide. If helping you means a team's migration slips by a week, that week isn't yours to grant. Write down both costs, the slipped week and the risk to customers, fairly enough that the team agrees with every word. Then let the managers decide.
 
-## Accept a no
-
-Expect weeks of this, most of them spent waiting for gaps in other people's calendars, and it may still end with a no. [Ask what would change their mind](./Disagree_and_Commit.md), and carry on with the teams that said yes.
-
-Escalate only when the no creates a risk that the team can't accept on the company's behalf. If its list of affected customers is years out of date, some of them will be broken without warning, whatever format the notice takes. Take that to somebody who can accept the risk, along with the cost of fixing it, and leave the rest of the team's process alone.
-
 ---
 
 ## 🧭 Navigation

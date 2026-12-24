@@ -34,7 +34,7 @@ Several of the AI essays draw on [genesis](https://github.com/bordenet/genesis),
 
 ### People and careers
 * [Growing Engineering Judgment When AI Writes the Code](Culture/Growing_Engineering_Judgment.md) - *How to get the practice that writing everything by hand used to give you*
-* [Hiring for an AI-First Team](Culture/Hiring_for_an_AI-First_Team.md) - *Five structured questions, and the bar for passing them*
+* [Hiring for an AI-First Team](Culture/Hiring_for_an_AI-First_Team.md) - *Five questions for candidates, and what a strong answer sounds like*
 * [Why I'd Ban AI in Interviews Today](Culture/Why_Ban_AI_in_Interviews_Today.md) - *I hire for AI fluency, and I'd still leave the assistant outside*
 * [A Career Ladder Is a Compass](Culture/A_Career_Ladder_Is_a_Compass.md) - *What to do with the lines that AI has made too easy to satisfy*
 * [Constructive Feedback: The SBI Model](Culture/Constructive_Feedback_SBI_Model.md) - *How to give feedback that develops people instead of triggering their defenses*

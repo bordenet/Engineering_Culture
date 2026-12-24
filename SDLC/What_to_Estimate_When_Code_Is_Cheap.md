@@ -28,11 +28,11 @@ When someone asks when it will be ready, answer from history. Take the last twen
 
 It's a small record, so give people the count and leave it at that. Look at what's still stuck in the queue, too, because finished items can't show you that. If something has changed since then, ask which rows it changed. If your team adopted agents in September, throw out July's coding times and keep July's wait for security, unless that has changed too.
 
-## Keep the argument that estimating used to start
+## Keep the argument that estimating starts
 
-Pointing sessions do one thing well. Somebody says two, somebody else says eight, and the eight knows something. Ask for that directly. "What would make this take three times as long?" gets people talking about data volumes and odd customers, and an engineer with an agent can test the worst case the same day. "Who outside the team has to say yes?" gets the security review on the calendar early.
+Pointing sessions do one thing especially well. Somebody says two, somebody else says eight, and the eight knows something. Ask for that directly. "What would make this take three times as long?" gets people talking about data volumes and odd customers, and an engineer with an agent can test the worst case the same day. "Who outside the team has to say yes?" gets the security review on the calendar early.
 
-If points still start that conversation on your team, keep them, and give everyone else the record above. Don't turn velocity into a target. When one five-point story takes an hour with an agent and the next takes three days, adding up the points won't give anyone a date. Ron Jeffries, who may have invented story points, has [said that he's sorry if he did](https://ronjeffries.com/articles/019-01ff/story-points/Index.html).
+If points start that conversation on your team, keep them. Don't turn velocity into a target.
 
 ## Watch the queue
 

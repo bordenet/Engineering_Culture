@@ -9,24 +9,24 @@ Here's that test applied to an invented team of eight, which has already bent Sc
 | Meeting | Now | After | What changes |
 |:--|--:|--:|:--|
 | Planning, 1 hour | 8 | 4 | Starts from a backlog an agent has prepared |
-| Standup, three times, 20 minutes | 8 | 2 | Five minutes, surprises only |
+| Standup, three times, 20 minutes | 8 | 6 | 15 minutes, without reading out the board |
 | Refinement, 90 minutes | 12 | 3 | Two people for half an hour, then everyone for 15 minutes |
 | Demo, 1 hour | 8 | 9 | Someone from support joins |
 | Retrospective, 1 hour every two weeks | 4 | 4 | Starts from evidence |
 | Reading the agents' summaries | 0 | 2 | New work, and easy to forget |
-| **Total** | **40** | **24** | |
+| **Total** | **40** | **28** | |
 
-That's 16 hours a week back, on paper. Put your own meetings in the first column before you believe it, and count the reading.
+That's 12 hours a week back, on paper. Put your own meetings in the first column before you believe it, and count the reading.
 
-## Shrink standup and refinement
-
-Most of a standup is a report of what's already on the board. An agent can write that, as long as the board is accurate. Keep the part it can't see: what you're about to change, what you're unsure of, and whom you need. "I'm changing how we store customer addresses" is worth interrupting eight people for, because one of them may be reading from that column. When everyone runs several agents, two people can collide before lunch on work that neither has mentioned.
+## Shrink refinement
 
 Refinement splits in two. An agent drafts the stories, the acceptance criteria, and the edge cases, and two people who know the area correct them. Everyone else needs only the questions those two couldn't answer. If the question is "how big is it?", read [What Should We Estimate When Code Is Cheap?](./What_to_Estimate_When_Code_Is_Cheap.md) first.
 
 There's a cost. New engineers learn how a system fits together by listening to refinement. Give them one of the two reviewer seats, in rotation.
 
-## Protect planning, the demo, and the retrospective
+## Protect standup, planning, the demo, and the retrospective
+
+**Standup** gets shorter once you stop reading out the board. An agent can write that part, as long as the board is accurate. Keep what it can't see: what you're about to change, what you're unsure of, and whom you need. "I'm changing how we store customer addresses" is worth interrupting eight people for, because one of them may be reading from that column. When everyone runs several agents, two people can collide before lunch on work that neither has mentioned.
 
 **Planning** gets shorter when the backlog arrives ready. The decisions get harder, though. Limited capacity used to settle a lot of arguments, and with more ideas looking affordable, the team has to say no more often. The [Scrum Guide](https://www.scrumguides.org/scrum-guide.html) starts with why the sprint is valuable. Start your half hour there, too.
 
@@ -36,7 +36,7 @@ There's a cost. New engineers learn how a system fits together by listening to r
 
 ## Change one thing at a time
 
-Change one or two meetings, wait a month, and ask what people miss. If they no longer know what anyone is working on, put the meeting back. Teams spread over many time zones will want more of this in writing. New teams should keep the longer standup while their members learn how to work together.
+Change one or two meetings, wait a month, and ask what people miss. If they no longer know what anyone is working on, put the meeting back. Teams spread over many time zones will want more of this in writing.
 
 ---
 

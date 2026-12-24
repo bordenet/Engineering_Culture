@@ -35,7 +35,7 @@ Within a day or two is best, in private, while you both remember it. "Can I give
 
 ## Then Ask
 
-Three sentences in, stop talking and find out what you've missed. The Center for Creative Leadership adds a fourth step, [asking about intent](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/), and it's the most valuable one.
+Three sentences in, stop talking and find out what you've missed. The Center for Creative Leadership adds a fourth step, [asking about intent](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/).
 
 "What was going on for you?" is a good way to put it. The engineer may have been dealing with something urgent, or he may not have realized how it looked. Sarah was still cut off, but now you both know what to change. If it was a customer issue, he could say so at the start of the meeting next time, or skip the meeting.
 

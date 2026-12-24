@@ -9,9 +9,7 @@ That sounds clear until a project runs late. Then each of them assumes that a de
 | Decision | Decides | Must be heard |
 |:--|:--|:--|
 | Which design to use | Tech lead | The engineers building it |
-| Whether to build it or buy it | Manager | Tech lead, the engineers |
 | Whether it's technically ready | Tech lead | The engineers, manager |
-| When customers get it, once it's ready | Product manager | Tech lead, manager |
 | Who works on it | Manager | Tech lead, and the engineer |
 | What gets dropped to make room | Manager | Product manager, tech lead |
 | How someone is doing | Manager | Tech lead |
@@ -21,7 +19,7 @@ Your answers may differ. What matters is one name in the middle column, and that
 
 ## The rows that cause trouble
 
-**Ready, and released.** These get treated as one decision, and they need different knowledge. The tech lead can say that a new search index returns wrong results for names with accents, and that it isn't ready until that's fixed. Whether customers can live with ties coming back in a different order is a product question, so bring the product manager some examples.
+**Whether it's technically ready.** The tech lead can say that a new search index returns wrong results for names with accents, and that it isn't ready until that's fixed. Whether customers can live with ties coming back in a different order is a product question, so bring the product manager some examples.
 
 **Who works on it.** The tech lead usually knows who would finish fastest. That has to be weighed against who needs the practice and who has carried the last three deadlines. When the two disagree, the manager decides and tells the tech lead what it will cost the schedule.
 
@@ -37,9 +35,7 @@ Compare notes every week, including the weeks when things are going well.
 
 On a small team it's often one person, and it's hard. The technical work needs long, quiet stretches, and people have to feel free to interrupt their manager.
 
-If you hold both for now, say which one is talking: "I'm asking as your manager." Hand the technical decisions on one project to a senior engineer, and don't take them back. Notice which job you drop in a bad week, because that's the one to hire for.
-
-If you have a choice, don't hold both for long. Charity Majors recommends [moving between the roles over a career](https://charity.wtf/p/the-engineer-manager-pendulum) instead of trying to do both at once. I agree with her.
+If you hold both, say which one is talking: "I'm asking as your manager." Hand the technical decisions on one project to a senior engineer, and don't take them back.
 
 ---
 

@@ -12,7 +12,7 @@ People still deserve to know which direction to walk in, so keep the ladder and 
 
 To check that one, a manager has to ask a question: who did you talk to, and what did you change, or decide to keep, because of it? An engineer designing a returns page might spend two afternoons with the support team before writing anything. The document that comes out of it might be shorter, and the design will be better for it.
 
-Here are three more lines, edited the same way.
+Here are two more lines, edited the same way.
 
 ---
 
@@ -32,14 +32,6 @@ Size used to be a rough stand-in for difficulty, and it's a poor one when a larg
 
 ---
 
-> ~~Demonstrates mastery of AI tools.~~
->
-> *(deleted)*
-
-Some ladders have picked up a line like this in the last couple of years. Take it out. Fluency is the [bar for getting hired](./Hiring_for_an_AI-First_Team.md), so a promotion should be about [what came of it](../AIEngineering/Building_an_AI-First_Engineering_Culture.md#scale-through-mechanisms), and the other three lines already ask for that. If someone's results are falling behind because they won't use AI, have that conversation about the results.
-
----
-
 ## One year, read both ways
 
 Take a hypothetical year. The engineer who knows a partner integration best wrote three clear design documents for complex features, and redid one of them because support first saw it when it was finished. They shipped one large feature late. They also spent much of the spring on a vague complaint from that partner, and wrote it up well enough that other engineers could take on some of the fixes.
@@ -51,8 +43,6 @@ Take a hypothetical year. The engineer who knows a partner integration best wrot
 | Expertise | Met. Knows the partner integration better than anyone. | Met. Other engineers have fixed it from this engineer's notes. |
 
 A manager can do more with the new wording. It says this engineer can be trusted with a harder problem, and should spend more time with the people their designs affect. The late feature still matters, so find out why it was late. And don't make a promotion case, for or against, out of a single year.
-
-Then ask who else had the chance. This engineer happened to be on call the week the complaint came in. Somebody just as capable may have spent the year on an unpopular migration. Look there for the same kinds of evidence, and give that person the next vague problem.
 
 ## Making the change
 

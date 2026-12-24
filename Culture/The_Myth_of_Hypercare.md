@@ -16,7 +16,7 @@ That definition assumes that extra attention is only needed right after a releas
 
 If you need "hypercare" to properly support your customers, your operational standards are already too low.
 
-When I joined iStreamPlanet, it handled live video transcoding for nationally televised broadcasts and had [zero useful metrics](../EngFundamentals/What_Dashboards_are_Good_For.md): just crash dumps and poorly structured logs. Extra people on watch after a release would have been staring at those same logs. Once we had dashboards we could trust, we could see which services were in trouble and where to dig.
+When I joined iStreamPlanet, it handled live video transcoding for nationally televised broadcasts and had [zero useful metrics](../EngFundamentals/What_Dashboards_are_Good_For.md): just crash dumps and poorly structured logs. Once we had dashboards we could trust, we could see which services were in trouble and where to dig.
 
 So instrument first. Ship every feature with metrics, logs, and traces, alerts for anything customers would notice, a runbook for the common failures, and an error budget that says when feature work must yield to stability. Planning an elaborate hypercare period while shipping code with minimal instrumentation is backwards. Fix the instrumentation, not the support model.
 

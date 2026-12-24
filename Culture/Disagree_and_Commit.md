@@ -36,11 +36,11 @@ The last line matters most. It tells the people who lost the argument what evide
 
 Committing used to get some help from the cost of the alternative. Building the losing option took weeks, so it rarely happened. An engineer with a coding agent can now have it running by Monday morning, and that reopens the argument without any new evidence. A team that allows it ends up with an [architecture that agreed to disagree](./Understanding_Conways_Law.md#anti-pattern-6-agree-to-disagree-architecture).
 
-Give the person who lost the argument a real part of the work, preferably the part they were worried about. They probably understand that risk better than anyone else on the team. When somebody outside asks what they think, they can still be honest: "I argued for building it. We bought it, and I'm making sure it can't take checkout down."
+Give the person who lost the argument a real part of the work, preferably the part they were worried about. They probably understand that risk better than anyone else on the team.
 
 ## Reopening it
 
-When the conditions on the page are met, reopen the decision and start from the page. The person who made the call should be the one to raise it, and should credit whoever saw it coming. A bad week with the vendor doesn't count unless the page says it does.
+Reopen a decision when it's hurting customers or the business, or when the facts have changed. Take what's new to the person who made the call, along with what you'd do differently. Leave "I told you so" out of it.
 
 ---
 
